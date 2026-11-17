@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anki Từ Vựng Minna no Nihongo (Bài 1 - Bài 6)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --accent-bg: #eef2ff;
+      --success: #059669;
+      --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --primary: #818cf8;
+        --primary-hover: #6366f1;
+        --accent-bg: rgba(99, 102, 241, 0.16);
+        --success: #34d399;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, 'Yu Gothic UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 24px 16px 60px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .toolbar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    button, select, input {
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+    .pill {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.15s;
+    }
+    .pill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.15s;
+    }
+    .btn:hover {
+      border-color: var(--primary);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+    .btn-success {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+    select, input[type="text"] {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+    }
+    .flashcard-wrap {
+      perspective: 1000px;
+      margin-bottom: 16px;
+    }
+    .flashcard {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      min-height: 270px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      cursor: pointer;
+      user-select: none;
+      position: relative;
+      transition: transform 0.15s ease;
+    }
+    .flashcard:active {
+      transform: scale(0.995);
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 12px;
+      border-radius: 999px;
+      background: var(--accent-bg);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .card-main {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin: 4px 0;
+    }
+    .card-sub {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .card-meaning {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+      width: 80%;
+    }
+    .hint {
+      position: absolute;
+      bottom: 12px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .guide {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+      font-size: 0.92rem;
+    }
+    .guide h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .guide ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+    th, td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    th {
+      background: var(--accent-bg);
+      color: var(--primary);
+      font-weight: 700;
+    }
+    tr:hover td {
+      background: rgba(99, 102, 241, 0.04);
+    }
+    .speak-mini {
+      border: none;
+      background: var(--accent-bg);
+      color: var(--primary);
+      border-radius: 6px;
+      padding: 4px 8px;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Anki Từ Vựng Minna no Nihongo (Bài 1 - Bài 6)</h1>
+      <p>Tổng cộng <strong id="totalCount">310</strong> từ vựng chuẩn • Học thử Flashcard &amp; Xuất file Import Anki chuẩn 1-click</p>
+    </header>
+
+    <div class="toolbar">
+      <div class="row">
+        <div class="pills" id="lessonPills">
+          <button class="pill active" data-lesson="all">Tất cả</button>
+          <button class="pill" data-lesson="1">Bài 1</button>
+          <button class="pill" data-lesson="2">Bài 2</button>
+          <button class="pill" data-lesson="3">Bài 3</button>
+          <button class="pill" data-lesson="4">Bài 4</button>
+          <button class="pill" data-lesson="5">Bài 5</button>
+          <button class="pill" data-lesson="6">Bài 6</button>
+        </div>
+        <input type="text" id="searchInput" placeholder="Tìm kana, kanji hoặc nghĩa..." />
+      </div>
+      <div class="row">
+        <div>
+          <label for="cardMode"><strong>Kiểu thẻ Anki:</strong></label>
+          <select id="cardMode">
+            <option value="kanji_front">Mặt trước: Kanji (hoặc Kana) → Mặt sau: Kana + Nghĩa</option>
+            <option value="jp_front">Mặt trước: Kana + Kanji → Mặt sau: Nghĩa tiếng Việt</option>
+            <option value="vi_front">Mặt trước: Nghĩa tiếng Việt → Mặt sau: Kana + Kanji</option>
+          </select>
+        </div>
+        <button class="btn btn-success" id="exportBtn">⬇ Xuất file Import Anki (.txt)</button>
+      </div>
+    </div>
+
+    <div class="flashcard-wrap">
+      <div class="flashcard" id="flashcard">
+        <div class="badge" id="cardBadge">Bài 1 • 1 / 310</div>
+        <div id="cardBody"></div>
+        <div class="hint">Nhấp vào thẻ hoặc nhấn phím Space để lật • Phím ← / → để chuyển thẻ</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn" id="prevBtn">← Trước</button>
+      <button class="btn btn-primary" id="flipBtn">Lật thẻ (Space)</button>
+      <button class="btn" id="speakBtn">🔊 Phát âm</button>
+      <button class="btn" id="shuffleBtn">🔀 Xáo trộn</button>
+      <button class="btn" id="nextBtn">Sau →</button>
+    </div>
+
+    <div class="guide">
+      <h3>📌 Hướng dẫn đưa vào Anki (Desktop &amp; AnkiDroid) chỉ trong 3 bước:</h3>
+      <ol>
+        <li>Chọn bài học &amp; kiểu thẻ bạn muốn ở thanh công cụ phía trên, rồi bấm <strong>"⬇ Xuất file Import Anki (.txt)"</strong> (hoặc dùng ngay file <code>anki_import_bai_1_den_6.txt</code> đã tạo sẵn cùng thư mục).</li>
+        <li>Mở <strong>Anki</strong> trên máy tính → chọn <strong>File → Import...</strong> (hoặc nhấn <code>Ctrl + Shift + I</code>) và chọn file <code>.txt</code> vừa tải.</li>
+        <li>Anki sẽ tự nhận bộ thẻ <code>Minna no Nihongo::Tu vung Bai 1-6</code>, tự bật HTML và tự gắn tag <code>Bai_1</code> → <code>Bai_6</code>. Nhấn <strong>Import</strong> là hoàn tất!</li>
+      </ol>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 75px;">Bài</th>
+            <th>Hiragana / Katakana</th>
+            <th>Chữ Hán (Kanji)</th>
+            <th>Nghĩa tiếng Việt</th>
+            <th style="width: 70px;">Nghe</th>
+          </tr>
+        </thead>
+        <tbody id="vocabTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const VOCAB_DATA = [{"lesson": 1, "stt": 1, "kana": "わたし", "kanji": "", "meaning": "tôi"}, {"lesson": 1, "stt": 2, "kana": "わたしたち", "kanji": "", "meaning": "chúng tôi, chúng ta"}, {"lesson": 1, "stt": 3, "kana": "あなた", "kanji": "", "meaning": "bạn, anh, chị, ông, bà"}, {"lesson": 1, "stt": 4, "kana": "あのひと", "kanji": "あの人", "meaning": "người kia, người đó"}, {"lesson": 1, "stt": 5, "kana": "あのかた", "kanji": "あの方", "meaning": "vị kia (cách nói lịch sự của あのひと)"}, {"lesson": 1, "stt": 6, "kana": "みなさん", "kanji": "皆さん", "meaning": "các anh chị, các ông bà, các bạn, quý vị"}, {"lesson": 1, "stt": 7, "kana": "～さん", "kanji": "", "meaning": "anh, chị, ông, bà (hậu tố lịch sự)"}, {"lesson": 1, "stt": 8, "kana": "～ちゃん", "kanji": "", "meaning": "(hậu tố thêm vào sau tên của trẻ em thay cho ～さん)"}, {"lesson": 1, "stt": 9, "kana": "～くん", "kanji": "～君", "meaning": "(hậu tố thêm vào sau tên của bé trai)"}, {"lesson": 1, "stt": 10, "kana": "～じん", "kanji": "～人", "meaning": "người (nước) ～"}, {"lesson": 1, "stt": 11, "kana": "せんせい", "kanji": "先生", "meaning": "thầy, cô giáo (không dùng cho nghề của mình)"}, {"lesson": 1, "stt": 12, "kana": "きょうし", "kanji": "教師", "meaning": "giáo viên (nói về nghề nghiệp của mình)"}, {"lesson": 1, "stt": 13, "kana": "がくせい", "kanji": "学生", "meaning": "học sinh, sinh viên"}, {"lesson": 1, "stt": 14, "kana": "かいしゃいん", "kanji": "会社員", "meaning": "nhân viên công ty"}, {"lesson": 1, "stt": 15, "kana": "しゃいん", "kanji": "社員", "meaning": "nhân viên công ty (dùng kèm tên công ty)"}, {"lesson": 1, "stt": 16, "kana": "ぎんこういん", "kanji": "銀行員", "meaning": "nhân viên ngân hàng"}, {"lesson": 1, "stt": 17, "kana": "いしゃ", "kanji": "医者", "meaning": "bác sĩ"}, {"lesson": 1, "stt": 18, "kana": "けんきゅうしゃ", "kanji": "研究者", "meaning": "nhà nghiên cứu"}, {"lesson": 1, "stt": 19, "kana": "エンジニア", "kanji": "", "meaning": "kỹ sư"}, {"lesson": 1, "stt": 20, "kana": "だいがく", "kanji": "大学", "meaning": "đại học, trường đại học"}, {"lesson": 1, "stt": 21, "kana": "びょういん", "kanji": "病院", "meaning": "bệnh viện"}, {"lesson": 1, "stt": 22, "kana": "でんき", "kanji": "電気", "meaning": "điện, đèn điện"}, {"lesson": 1, "stt": 23, "kana": "だれ（どなた）", "kanji": "誰（どなた）", "meaning": "ai (vị nào)"}, {"lesson": 1, "stt": 24, "kana": "—さい", "kanji": "—歳", "meaning": "— tuổi"}, {"lesson": 1, "stt": 25, "kana": "なんさい（おいくつ）", "kanji": "何歳", "meaning": "mấy tuổi, bao nhiêu tuổi"}, {"lesson": 1, "stt": 26, "kana": "はい", "kanji": "", "meaning": "vâng, dạ"}, {"lesson": 1, "stt": 27, "kana": "いいえ", "kanji": "", "meaning": "không"}, {"lesson": 1, "stt": 28, "kana": "しつれいですが", "kanji": "失礼ですが", "meaning": "xin lỗi,..."}, {"lesson": 1, "stt": 29, "kana": "おなまえは？", "kanji": "お名前は？", "meaning": "Tên anh/chị là gì?"}, {"lesson": 1, "stt": 30, "kana": "はじめまして。", "kanji": "初めまして。", "meaning": "Rất vui được làm quen (chào lần đầu gặp)"}, {"lesson": 1, "stt": 31, "kana": "どうぞよろしく［おねがいします］。", "kanji": "どうぞよろしく［お願いします］。", "meaning": "Rất mong được sự giúp đỡ của anh/chị / Rất vui được làm quen"}, {"lesson": 1, "stt": 32, "kana": "こちらは～さんです。", "kanji": "", "meaning": "Đây là anh/chị/ông/bà ～"}, {"lesson": 1, "stt": 33, "kana": "～からきました。", "kanji": "～から来ました。", "meaning": "(Tôi) đến từ ～"}, {"lesson": 1, "stt": 34, "kana": "アメリカ", "kanji": "", "meaning": "Mỹ"}, {"lesson": 1, "stt": 35, "kana": "イギリス", "kanji": "", "meaning": "Anh"}, {"lesson": 1, "stt": 36, "kana": "インド", "kanji": "", "meaning": "Ấn Độ"}, {"lesson": 1, "stt": 37, "kana": "インドネシア", "kanji": "", "meaning": "Indonesia"}, {"lesson": 1, "stt": 38, "kana": "かんこく", "kanji": "韓国", "meaning": "Hàn Quốc"}, {"lesson": 1, "stt": 39, "kana": "タイ", "kanji": "", "meaning": "Thái Lan"}, {"lesson": 1, "stt": 40, "kana": "ちゅうごく", "kanji": "中国", "meaning": "Trung Quốc"}, {"lesson": 1, "stt": 41, "kana": "ドイツ", "kanji": "", "meaning": "Đức"}, {"lesson": 1, "stt": 42, "kana": "にほん", "kanji": "日本", "meaning": "Nhật Bản"}, {"lesson": 1, "stt": 43, "kana": "フランス", "kanji": "", "meaning": "Pháp"}, {"lesson": 1, "stt": 44, "kana": "ブラジル", "kanji": "", "meaning": "Braxin"}, {"lesson": 2, "stt": 1, "kana": "これ", "kanji": "", "meaning": "cái này, đây (gần người nói)"}, {"lesson": 2, "stt": 2, "kana": "それ", "kanji": "", "meaning": "cái đó, đó (gần người nghe)"}, {"lesson": 2, "stt": 3, "kana": "あれ", "kanji": "", "meaning": "cái kia, kia (xa cả hai người)"}, {"lesson": 2, "stt": 4, "kana": "この～", "kanji": "", "meaning": "～ này"}, {"lesson": 2, "stt": 5, "kana": "その～", "kanji": "", "meaning": "～ đó"}, {"lesson": 2, "stt": 6, "kana": "あの～", "kanji": "", "meaning": "～ kia"}, {"lesson": 2, "stt": 7, "kana": "ほん", "kanji": "本", "meaning": "sách"}, {"lesson": 2, "stt": 8, "kana": "じしょ", "kanji": "辞書", "meaning": "từ điển"}, {"lesson": 2, "stt": 9, "kana": "ざっし", "kanji": "雑誌", "meaning": "tạp chí"}, {"lesson": 2, "stt": 10, "kana": "しんぶん", "kanji": "新聞", "meaning": "báo"}, {"lesson": 2, "stt": 11, "kana": "ノート", "kanji": "", "meaning": "vở"}, {"lesson": 2, "stt": 12, "kana": "てちょう", "kanji": "手帳", "meaning": "sổ tay"}, {"lesson": 2, "stt": 13, "kana": "めいし", "kanji": "名刺", "meaning": "danh thiếp"}, {"lesson": 2, "stt": 14, "kana": "カード", "kanji": "", "meaning": "thẻ, cạc"}, {"lesson": 2, "stt": 15, "kana": "テレホンカード", "kanji": "", "meaning": "thẻ điện thoại"}, {"lesson": 2, "stt": 16, "kana": "えんぴつ", "kanji": "鉛筆", "meaning": "bút chì"}, {"lesson": 2, "stt": 17, "kana": "ボールペン", "kanji": "", "meaning": "bút bi"}, {"lesson": 2, "stt": 18, "kana": "シャープペンシル", "kanji": "", "meaning": "bút chì kim, bút chì bấm"}, {"lesson": 2, "stt": 19, "kana": "かぎ", "kanji": "", "meaning": "chìa khóa"}, {"lesson": 2, "stt": 20, "kana": "とけい", "kanji": "時計", "meaning": "đồng hồ"}, {"lesson": 2, "stt": 21, "kana": "かさ", "kanji": "傘", "meaning": "ô, dù"}, {"lesson": 2, "stt": 22, "kana": "かばん", "kanji": "", "meaning": "cặp sách, túi xách"}, {"lesson": 2, "stt": 23, "kana": "［カセット］テープ", "kanji": "", "meaning": "băng [cát-sét]"}, {"lesson": 2, "stt": 24, "kana": "テープレコーダー", "kanji": "", "meaning": "máy ghi âm"}, {"lesson": 2, "stt": 25, "kana": "テレビ", "kanji": "", "meaning": "ti vi"}, {"lesson": 2, "stt": 26, "kana": "ラジオ", "kanji": "", "meaning": "radio"}, {"lesson": 2, "stt": 27, "kana": "カメラ", "kanji": "", "meaning": "máy ảnh, camera"}, {"lesson": 2, "stt": 28, "kana": "コンピューター", "kanji": "", "meaning": "máy vi tính"}, {"lesson": 2, "stt": 29, "kana": "じどうしゃ", "kanji": "自動車", "meaning": "ô tô, xe hơi"}, {"lesson": 2, "stt": 30, "kana": "つくえ", "kanji": "机", "meaning": "cái bàn"}, {"lesson": 2, "stt": 31, "kana": "いす", "kanji": "", "meaning": "cái ghế"}, {"lesson": 2, "stt": 32, "kana": "チョコレート", "kanji": "", "meaning": "sô-cô-la"}, {"lesson": 2, "stt": 33, "kana": "コーヒー", "kanji": "", "meaning": "cà phê"}, {"lesson": 2, "stt": 34, "kana": "えいご", "kanji": "英語", "meaning": "tiếng Anh"}, {"lesson": 2, "stt": 35, "kana": "にほんご", "kanji": "日本語", "meaning": "tiếng Nhật"}, {"lesson": 2, "stt": 36, "kana": "～ご", "kanji": "～語", "meaning": "tiếng ～, ngôn ngữ ～"}, {"lesson": 2, "stt": 37, "kana": "なん", "kanji": "何", "meaning": "cái gì"}, {"lesson": 2, "stt": 38, "kana": "そう", "kanji": "", "meaning": "đúng vậy, phải"}, {"lesson": 2, "stt": 39, "kana": "ちがいます。", "kanji": "違います。", "meaning": "Không phải. / Sai rồi."}, {"lesson": 2, "stt": 40, "kana": "そうですか。", "kanji": "", "meaning": "Thế à. / Vậy à."}, {"lesson": 2, "stt": 41, "kana": "あのう", "kanji": "", "meaning": "à, ờ (ngập ngừng khi nói)"}, {"lesson": 2, "stt": 42, "kana": "ほんのきもちです。", "kanji": "ほんの気持ちです。", "meaning": "Chỉ là chút lòng thành thôi."}, {"lesson": 2, "stt": 43, "kana": "どうぞ。", "kanji": "", "meaning": "Xin mời."}, {"lesson": 2, "stt": 44, "kana": "どうも", "kanji": "", "meaning": "cảm ơn (ngắn gọn)"}, {"lesson": 2, "stt": 45, "kana": "どうもありがとうございます。", "kanji": "", "meaning": "Xin cảm ơn nhiều."}, {"lesson": 2, "stt": 46, "kana": "これからおせわになります。", "kanji": "これからお世話になります。", "meaning": "Từ nay rất mong nhận được sự giúp đỡ của anh/chị."}, {"lesson": 2, "stt": 47, "kana": "こちらこそ［よろしく］。", "kanji": "", "meaning": "Chính tôi mới phải nói câu đó (mong nhận được sự giúp đỡ)."}, {"lesson": 3, "stt": 1, "kana": "ここ", "kanji": "", "meaning": "chỗ này, đây (gần người nói)"}, {"lesson": 3, "stt": 2, "kana": "そこ", "kanji": "", "meaning": "chỗ đó, đó (gần người nghe)"}, {"lesson": 3, "stt": 3, "kana": "あそこ", "kanji": "", "meaning": "chỗ kia, kia (xa cả hai người)"}, {"lesson": 3, "stt": 4, "kana": "どこ", "kanji": "", "meaning": "chỗ nào, đâu"}, {"lesson": 3, "stt": 5, "kana": "こちら", "kanji": "", "meaning": "phía này, đằng này, hướng này (lịch sự của ここ)"}, {"lesson": 3, "stt": 6, "kana": "そちら", "kanji": "", "meaning": "phía đó, đằng đó, chỗ đó (lịch sự của そこ)"}, {"lesson": 3, "stt": 7, "kana": "あちら", "kanji": "", "meaning": "phía kia, đằng kia (lịch sự của あそこ)"}, {"lesson": 3, "stt": 8, "kana": "どちら", "kanji": "", "meaning": "phía nào, đằng nào, chỗ nào (lịch sự của どこ)"}, {"lesson": 3, "stt": 9, "kana": "きょうしつ", "kanji": "教室", "meaning": "lớp học, phòng học"}, {"lesson": 3, "stt": 10, "kana": "しょくどう", "kanji": "食堂", "meaning": "nhà ăn"}, {"lesson": 3, "stt": 11, "kana": "じむしょ", "kanji": "事務所", "meaning": "văn phòng, phòng làm việc"}, {"lesson": 3, "stt": 12, "kana": "かいぎしつ", "kanji": "会議室", "meaning": "phòng họp"}, {"lesson": 3, "stt": 13, "kana": "うけつけ", "kanji": "受付", "meaning": "bộ phận tiếp tân, phòng thường trực"}, {"lesson": 3, "stt": 14, "kana": "ロビー", "kanji": "", "meaning": "sảnh, tiền sảnh, hành lang chờ"}, {"lesson": 3, "stt": 15, "kana": "へや", "kanji": "部屋", "meaning": "căn phòng"}, {"lesson": 3, "stt": 16, "kana": "トイレ（おてあらい）", "kanji": "（お手洗い）", "meaning": "nhà vệ sinh, phòng vệ sinh, toa-lét"}, {"lesson": 3, "stt": 17, "kana": "かいだん", "kanji": "階段", "meaning": "cầu thang bộ"}, {"lesson": 3, "stt": 18, "kana": "エレベーター", "kanji": "", "meaning": "thang máy"}, {"lesson": 3, "stt": 19, "kana": "エスカレーター", "kanji": "", "meaning": "thang cuốn"}, {"lesson": 3, "stt": 20, "kana": "［お］くに", "kanji": "［お］国", "meaning": "đất nước (của anh/chị)"}, {"lesson": 3, "stt": 21, "kana": "かいしゃ", "kanji": "会社", "meaning": "công ty"}, {"lesson": 3, "stt": 22, "kana": "うち", "kanji": "", "meaning": "nhà"}, {"lesson": 3, "stt": 23, "kana": "でんわ", "kanji": "電話", "meaning": "máy điện thoại, điện thoại"}, {"lesson": 3, "stt": 24, "kana": "くつ", "kanji": "靴", "meaning": "giầy"}, {"lesson": 3, "stt": 25, "kana": "ネクタイ", "kanji": "", "meaning": "cà vạt"}, {"lesson": 3, "stt": 26, "kana": "ワイン", "kanji": "", "meaning": "rượu vang"}, {"lesson": 3, "stt": 27, "kana": "たばこ", "kanji": "", "meaning": "thuốc lá"}, {"lesson": 3, "stt": 28, "kana": "うりば", "kanji": "売り場", "meaning": "quầy bán (trong một bách hóa)"}, {"lesson": 3, "stt": 29, "kana": "ちか", "kanji": "地下", "meaning": "tầng hầm, dưới mặt đất"}, {"lesson": 3, "stt": 30, "kana": "—かい（—がい）", "kanji": "—階", "meaning": "— tầng"}, {"lesson": 3, "stt": 31, "kana": "なんがい", "kanji": "何階", "meaning": "tầng mấy"}, {"lesson": 3, "stt": 32, "kana": "—えん", "kanji": "—円", "meaning": "— yên"}, {"lesson": 3, "stt": 33, "kana": "いくら", "kanji": "", "meaning": "bao nhiêu tiền"}, {"lesson": 3, "stt": 34, "kana": "ひゃく", "kanji": "百", "meaning": "trăm"}, {"lesson": 3, "stt": 35, "kana": "せん", "kanji": "千", "meaning": "nghìn"}, {"lesson": 3, "stt": 36, "kana": "まん", "kanji": "万", "meaning": "vạn (mười nghìn)"}, {"lesson": 3, "stt": 37, "kana": "すみません", "kanji": "", "meaning": "Xin lỗi."}, {"lesson": 3, "stt": 38, "kana": "～でございます。", "kanji": "", "meaning": "là (thể lịch sự của ～です)"}, {"lesson": 3, "stt": 39, "kana": "［～を］みせてください。", "kanji": "［～を］見せてください。", "meaning": "Cho tôi xem [～]."}, {"lesson": 3, "stt": 40, "kana": "じゃ", "kanji": "", "meaning": "thế thì, vậy thì"}, {"lesson": 3, "stt": 41, "kana": "［～を］ください。", "kanji": "", "meaning": "Cho tôi [～]."}, {"lesson": 3, "stt": 42, "kana": "しんおおさか", "kanji": "新大阪", "meaning": "tên một nhà ga ở Osaka"}, {"lesson": 3, "stt": 43, "kana": "イタリア", "kanji": "", "meaning": "Ý"}, {"lesson": 3, "stt": 44, "kana": "スイス", "kanji": "", "meaning": "Thụy Sĩ"}, {"lesson": 4, "stt": 1, "kana": "おきます", "kanji": "起きます", "meaning": "dậy, thức dậy"}, {"lesson": 4, "stt": 2, "kana": "ねます", "kanji": "寝ます", "meaning": "ngủ, đi ngủ"}, {"lesson": 4, "stt": 3, "kana": "はたらきます", "kanji": "働きます", "meaning": "làm việc"}, {"lesson": 4, "stt": 4, "kana": "やすみます", "kanji": "休みます", "meaning": "nghỉ, nghỉ ngơi"}, {"lesson": 4, "stt": 5, "kana": "べんきょうします", "kanji": "勉強します", "meaning": "học"}, {"lesson": 4, "stt": 6, "kana": "おわります", "kanji": "終わります", "meaning": "xong, kết thúc, hết"}, {"lesson": 4, "stt": 7, "kana": "デパート", "kanji": "", "meaning": "bách hóa"}, {"lesson": 4, "stt": 8, "kana": "ぎんこう", "kanji": "銀行", "meaning": "ngân hàng"}, {"lesson": 4, "stt": 9, "kana": "ゆうびんきょく", "kanji": "郵便局", "meaning": "bưu điện"}, {"lesson": 4, "stt": 10, "kana": "としょかん", "kanji": "図書館", "meaning": "thư viện"}, {"lesson": 4, "stt": 11, "kana": "びじゅつかん", "kanji": "美術館", "meaning": "bảo tàng mỹ thuật"}, {"lesson": 4, "stt": 12, "kana": "いま", "kanji": "今", "meaning": "bây giờ"}, {"lesson": 4, "stt": 13, "kana": "—じ", "kanji": "—時", "meaning": "— giờ"}, {"lesson": 4, "stt": 14, "kana": "—ふん（—ぷん）", "kanji": "—分", "meaning": "— phút"}, {"lesson": 4, "stt": 15, "kana": "はん", "kanji": "半", "meaning": "rưỡi, nửa"}, {"lesson": 4, "stt": 16, "kana": "なんじ", "kanji": "何時", "meaning": "mấy giờ"}, {"lesson": 4, "stt": 17, "kana": "なんぷん", "kanji": "何分", "meaning": "mấy phút"}, {"lesson": 4, "stt": 18, "kana": "ごぜん", "kanji": "午前", "meaning": "trước mười hai giờ trưa, sáng"}, {"lesson": 4, "stt": 19, "kana": "ごご", "kanji": "午後", "meaning": "sau mười hai giờ trưa, chiều"}, {"lesson": 4, "stt": 20, "kana": "あさ", "kanji": "朝", "meaning": "buổi sáng, sáng"}, {"lesson": 4, "stt": 21, "kana": "ひる", "kanji": "昼", "meaning": "buổi trưa, trưa"}, {"lesson": 4, "stt": 22, "kana": "ばん（よる）", "kanji": "晩（夜）", "meaning": "buổi tối, đêm"}, {"lesson": 4, "stt": 23, "kana": "おととい", "kanji": "", "meaning": "hôm kia"}, {"lesson": 4, "stt": 24, "kana": "きのう", "kanji": "", "meaning": "hôm qua"}, {"lesson": 4, "stt": 25, "kana": "きょう", "kanji": "", "meaning": "hôm nay"}, {"lesson": 4, "stt": 26, "kana": "あした", "kanji": "", "meaning": "ngày mai"}, {"lesson": 4, "stt": 27, "kana": "あさって", "kanji": "", "meaning": "ngày kia"}, {"lesson": 4, "stt": 28, "kana": "けさ", "kanji": "", "meaning": "sáng nay"}, {"lesson": 4, "stt": 29, "kana": "こんばん", "kanji": "今晩", "meaning": "tối nay"}, {"lesson": 4, "stt": 30, "kana": "やすみ", "kanji": "休み", "meaning": "nghỉ, nghỉ phép, ngày nghỉ"}, {"lesson": 4, "stt": 31, "kana": "ひるやすみ", "kanji": "昼休み", "meaning": "nghỉ trưa"}, {"lesson": 4, "stt": 32, "kana": "まいあさ", "kanji": "毎朝", "meaning": "hàng sáng, mỗi sáng"}, {"lesson": 4, "stt": 33, "kana": "まいばん", "kanji": "毎晩", "meaning": "hàng tối, mỗi tối"}, {"lesson": 4, "stt": 34, "kana": "まいにち", "kanji": "毎日", "meaning": "hàng ngày, mỗi ngày"}, {"lesson": 4, "stt": 35, "kana": "げつようび", "kanji": "月曜日", "meaning": "thứ hai"}, {"lesson": 4, "stt": 36, "kana": "かようび", "kanji": "火曜日", "meaning": "thứ ba"}, {"lesson": 4, "stt": 37, "kana": "すいようび", "kanji": "水曜日", "meaning": "thứ tư"}, {"lesson": 4, "stt": 38, "kana": "もくようび", "kanji": "木曜日", "meaning": "thứ năm"}, {"lesson": 4, "stt": 39, "kana": "きんようび", "kanji": "金曜日", "meaning": "thứ sáu"}, {"lesson": 4, "stt": 40, "kana": "どようび", "kanji": "土曜日", "meaning": "thứ bảy"}, {"lesson": 4, "stt": 41, "kana": "にちようび", "kanji": "日曜日", "meaning": "chủ nhật"}, {"lesson": 4, "stt": 42, "kana": "なんようび", "kanji": "何曜日", "meaning": "thứ mấy"}, {"lesson": 4, "stt": 43, "kana": "ばんごう", "kanji": "番号", "meaning": "số (điện thoại, phòng...)"}, {"lesson": 4, "stt": 44, "kana": "なんばん", "kanji": "何番", "meaning": "số bao nhiêu, số mấy"}, {"lesson": 4, "stt": 45, "kana": "～から", "kanji": "", "meaning": "từ ～"}, {"lesson": 4, "stt": 46, "kana": "～まで", "kanji": "", "meaning": "đến ～"}, {"lesson": 4, "stt": 47, "kana": "～と～", "kanji": "", "meaning": "～ và ～ (dùng để nối hai danh từ)"}, {"lesson": 4, "stt": 48, "kana": "そちら", "kanji": "", "meaning": "nơi đó, bên đó"}, {"lesson": 4, "stt": 49, "kana": "たいへんですね。", "kanji": "大変ですね。", "meaning": "Anh/Chị vất vả quá."}, {"lesson": 4, "stt": 50, "kana": "えーと", "kanji": "", "meaning": "ừm, à (từ đệm khi đang suy nghĩ)"}, {"lesson": 4, "stt": 51, "kana": "おねがいします。", "kanji": "お願いします。", "meaning": "Nhờ anh/chị. / Xin vui lòng giúp đỡ."}, {"lesson": 4, "stt": 52, "kana": "かしこまりました。", "kanji": "", "meaning": "Tôi hiểu rồi ạ. / Vâng, được rồi ạ."}, {"lesson": 4, "stt": 53, "kana": "おといあわせのばんごう", "kanji": "お問い合わせの番号", "meaning": "số điện thoại bạn muốn hỏi"}, {"lesson": 4, "stt": 54, "kana": "どうもありがとうございました。", "kanji": "", "meaning": "Xin cám ơn ông/bà."}, {"lesson": 4, "stt": 55, "kana": "ニューヨーク", "kanji": "", "meaning": "New York"}, {"lesson": 4, "stt": 56, "kana": "ペキン", "kanji": "", "meaning": "Bắc Kinh"}, {"lesson": 4, "stt": 57, "kana": "ロンドン", "kanji": "", "meaning": "Luân Đôn (London)"}, {"lesson": 4, "stt": 58, "kana": "バンコク", "kanji": "", "meaning": "Băng Cốc"}, {"lesson": 4, "stt": 59, "kana": "ロサンゼルス", "kanji": "", "meaning": "Los Angeles"}, {"lesson": 5, "stt": 1, "kana": "いきます", "kanji": "行きます", "meaning": "đi"}, {"lesson": 5, "stt": 2, "kana": "きます", "kanji": "来ます", "meaning": "đến"}, {"lesson": 5, "stt": 3, "kana": "かえります", "kanji": "帰ります", "meaning": "về, trở về"}, {"lesson": 5, "stt": 4, "kana": "がっこう", "kanji": "学校", "meaning": "trường học"}, {"lesson": 5, "stt": 5, "kana": "スーパー", "kanji": "", "meaning": "siêu thị"}, {"lesson": 5, "stt": 6, "kana": "えき", "kanji": "駅", "meaning": "nhà ga"}, {"lesson": 5, "stt": 7, "kana": "ひこうき", "kanji": "飛行機", "meaning": "máy bay"}, {"lesson": 5, "stt": 8, "kana": "ふね", "kanji": "船", "meaning": "thuyền, tàu thủy"}, {"lesson": 5, "stt": 9, "kana": "でんしゃ", "kanji": "電車", "meaning": "tàu điện"}, {"lesson": 5, "stt": 10, "kana": "ちかてつ", "kanji": "地下鉄", "meaning": "tàu điện ngầm"}, {"lesson": 5, "stt": 11, "kana": "しんかんせん", "kanji": "新幹線", "meaning": "tàu siêu tốc Shinkansen"}, {"lesson": 5, "stt": 12, "kana": "バス", "kanji": "", "meaning": "xe buýt"}, {"lesson": 5, "stt": 13, "kana": "タクシー", "kanji": "", "meaning": "tắc-xi"}, {"lesson": 5, "stt": 14, "kana": "じてんしゃ", "kanji": "自転車", "meaning": "xe đạp"}, {"lesson": 5, "stt": 15, "kana": "あるいて", "kanji": "歩いて", "meaning": "đi bộ"}, {"lesson": 5, "stt": 16, "kana": "ひと", "kanji": "人", "meaning": "người"}, {"lesson": 5, "stt": 17, "kana": "ともだち", "kanji": "友達", "meaning": "bạn, bạn bè"}, {"lesson": 5, "stt": 18, "kana": "かれ", "kanji": "彼", "meaning": "anh ấy, bạn trai"}, {"lesson": 5, "stt": 19, "kana": "かのじょ", "kanji": "彼女", "meaning": "cô ấy, bạn gái"}, {"lesson": 5, "stt": 20, "kana": "かぞく", "kanji": "家族", "meaning": "gia đình"}, {"lesson": 5, "stt": 21, "kana": "ひとりで", "kanji": "一人で", "meaning": "một mình"}, {"lesson": 5, "stt": 22, "kana": "せんしゅう", "kanji": "先週", "meaning": "tuần trước"}, {"lesson": 5, "stt": 23, "kana": "こんしゅう", "kanji": "今週", "meaning": "tuần này"}, {"lesson": 5, "stt": 24, "kana": "らいしゅう", "kanji": "来週", "meaning": "tuần sau"}, {"lesson": 5, "stt": 25, "kana": "せんげつ", "kanji": "先月", "meaning": "tháng trước"}, {"lesson": 5, "stt": 26, "kana": "こんげつ", "kanji": "今月", "meaning": "tháng này"}, {"lesson": 5, "stt": 27, "kana": "らいげつ", "kanji": "来月", "meaning": "tháng sau"}, {"lesson": 5, "stt": 28, "kana": "きょねん", "kanji": "去年", "meaning": "năm ngoái"}, {"lesson": 5, "stt": 29, "kana": "ことし", "kanji": "今年", "meaning": "năm nay"}, {"lesson": 5, "stt": 30, "kana": "らいねん", "kanji": "来年", "meaning": "sang năm, năm sau"}, {"lesson": 5, "stt": 31, "kana": "—ねん", "kanji": "—年", "meaning": "— năm"}, {"lesson": 5, "stt": 32, "kana": "なんねん", "kanji": "何年", "meaning": "năm mấy"}, {"lesson": 5, "stt": 33, "kana": "—がつ", "kanji": "—月", "meaning": "tháng —"}, {"lesson": 5, "stt": 34, "kana": "なんがつ", "kanji": "何月", "meaning": "tháng mấy"}, {"lesson": 5, "stt": 35, "kana": "ついたち", "kanji": "1日", "meaning": "ngày mồng 1"}, {"lesson": 5, "stt": 36, "kana": "ふつか", "kanji": "2日", "meaning": "ngày mồng 2, 2 ngày"}, {"lesson": 5, "stt": 37, "kana": "みっか", "kanji": "3日", "meaning": "ngày mồng 3, 3 ngày"}, {"lesson": 5, "stt": 38, "kana": "よっか", "kanji": "4日", "meaning": "ngày mồng 4, 4 ngày"}, {"lesson": 5, "stt": 39, "kana": "いつか", "kanji": "5日", "meaning": "ngày mồng 5, 5 ngày"}, {"lesson": 5, "stt": 40, "kana": "むいか", "kanji": "6日", "meaning": "ngày mồng 6, 6 ngày"}, {"lesson": 5, "stt": 41, "kana": "なのか", "kanji": "7日", "meaning": "ngày mồng 7, 7 ngày"}, {"lesson": 5, "stt": 42, "kana": "ようか", "kanji": "8日", "meaning": "ngày mồng 8, 8 ngày"}, {"lesson": 5, "stt": 43, "kana": "ここのか", "kanji": "9日", "meaning": "ngày mồng 9, 9 ngày"}, {"lesson": 5, "stt": 44, "kana": "とおか", "kanji": "10日", "meaning": "ngày mồng 10, 10 ngày"}, {"lesson": 5, "stt": 45, "kana": "じゅうよっか", "kanji": "14日", "meaning": "ngày 14, 14 ngày"}, {"lesson": 5, "stt": 46, "kana": "はつか", "kanji": "20日", "meaning": "ngày 20, 20 ngày"}, {"lesson": 5, "stt": 47, "kana": "にじゅうよっか", "kanji": "24日", "meaning": "ngày 24, 24 ngày"}, {"lesson": 5, "stt": 48, "kana": "—にち", "kanji": "—日", "meaning": "ngày —, — ngày"}, {"lesson": 5, "stt": 49, "kana": "なんにち", "kanji": "何日", "meaning": "ngày mấy, mấy ngày"}, {"lesson": 5, "stt": 50, "kana": "いつ", "kanji": "", "meaning": "khi nào, bao giờ"}, {"lesson": 5, "stt": 51, "kana": "たんじょうび", "kanji": "誕生日", "meaning": "sinh nhật"}, {"lesson": 5, "stt": 52, "kana": "ふつう", "kanji": "普通", "meaning": "thông thường, tàu thường (dừng ở các ga)"}, {"lesson": 5, "stt": 53, "kana": "きゅうこう", "kanji": "急行", "meaning": "tàu tốc hành"}, {"lesson": 5, "stt": 54, "kana": "とっきゅう", "kanji": "特急", "meaning": "tàu đặc cấp"}, {"lesson": 5, "stt": 55, "kana": "つぎの", "kanji": "次の", "meaning": "tiếp theo"}, {"lesson": 5, "stt": 56, "kana": "どういたしまして", "kanji": "", "meaning": "không có gì, không dám"}, {"lesson": 5, "stt": 57, "kana": "—ばんせん", "kanji": "—番線", "meaning": "sân ga số —, tuyến tàu số —"}, {"lesson": 5, "stt": 58, "kana": "はかた", "kanji": "博多", "meaning": "một khu phố ở Fukuoka"}, {"lesson": 5, "stt": 59, "kana": "ふしみ", "kanji": "伏見", "meaning": "một khu phố ở Kyoto"}, {"lesson": 5, "stt": 60, "kana": "こうしえん", "kanji": "甲子園", "meaning": "một thị trấn ở Hyogo (nơi có sân vận động Koshien)"}, {"lesson": 6, "stt": 1, "kana": "たべます", "kanji": "食べます", "meaning": "ăn"}, {"lesson": 6, "stt": 2, "kana": "のみます", "kanji": "飲みます", "meaning": "uống"}, {"lesson": 6, "stt": 3, "kana": "すいます［たばこを～］", "kanji": "吸います", "meaning": "hút ［thuốc lá］"}, {"lesson": 6, "stt": 4, "kana": "みます", "kanji": "見ます", "meaning": "xem, nhìn, trông"}, {"lesson": 6, "stt": 5, "kana": "ききます", "kanji": "聞きます", "meaning": "nghe"}, {"lesson": 6, "stt": 6, "kana": "よみます", "kanji": "読みます", "meaning": "đọc"}, {"lesson": 6, "stt": 7, "kana": "かきます", "kanji": "書きます", "meaning": "viết, vẽ"}, {"lesson": 6, "stt": 8, "kana": "かいます", "kanji": "買います", "meaning": "mua"}, {"lesson": 6, "stt": 9, "kana": "とります［しゃしんを～］", "kanji": "撮ります", "meaning": "chụp ［ảnh］"}, {"lesson": 6, "stt": 10, "kana": "します", "kanji": "", "meaning": "làm, chơi"}, {"lesson": 6, "stt": 11, "kana": "あいます［ともだちに～］", "kanji": "会います", "meaning": "gặp ［bạn］"}, {"lesson": 6, "stt": 12, "kana": "ごはん", "kanji": "", "meaning": "cơm, bữa ăn"}, {"lesson": 6, "stt": 13, "kana": "あさごはん", "kanji": "朝ごはん", "meaning": "bữa sáng, cơm sáng"}, {"lesson": 6, "stt": 14, "kana": "ひるごはん", "kanji": "昼ごはん", "meaning": "bữa trưa, cơm trưa"}, {"lesson": 6, "stt": 15, "kana": "ばんごはん", "kanji": "晩ごはん", "meaning": "bữa tối, cơm tối"}, {"lesson": 6, "stt": 16, "kana": "パン", "kanji": "", "meaning": "bánh mì"}, {"lesson": 6, "stt": 17, "kana": "たまご", "kanji": "卵", "meaning": "trứng"}, {"lesson": 6, "stt": 18, "kana": "にく", "kanji": "肉", "meaning": "thịt"}, {"lesson": 6, "stt": 19, "kana": "さかな", "kanji": "魚", "meaning": "cá"}, {"lesson": 6, "stt": 20, "kana": "やさい", "kanji": "野菜", "meaning": "rau"}, {"lesson": 6, "stt": 21, "kana": "くだもの", "kanji": "果物", "meaning": "hoa quả, trái cây"}, {"lesson": 6, "stt": 22, "kana": "みず", "kanji": "水", "meaning": "nước"}, {"lesson": 6, "stt": 23, "kana": "おちゃ", "kanji": "お茶", "meaning": "trà, trà xanh"}, {"lesson": 6, "stt": 24, "kana": "こうちゃ", "kanji": "紅茶", "meaning": "trà đen, hồng trà"}, {"lesson": 6, "stt": 25, "kana": "ぎゅうにゅう", "kanji": "牛乳", "meaning": "sữa bò"}, {"lesson": 6, "stt": 26, "kana": "ミルク", "kanji": "", "meaning": "sữa"}, {"lesson": 6, "stt": 27, "kana": "ジュース", "kanji": "", "meaning": "nước hoa quả, nước trái cây"}, {"lesson": 6, "stt": 28, "kana": "ビール", "kanji": "", "meaning": "bia"}, {"lesson": 6, "stt": 29, "kana": "［お］さけ", "kanji": "［お］酒", "meaning": "rượu, rượu sake"}, {"lesson": 6, "stt": 30, "kana": "ビデオ", "kanji": "", "meaning": "video, băng video"}, {"lesson": 6, "stt": 31, "kana": "えいが", "kanji": "映画", "meaning": "phim, điện ảnh"}, {"lesson": 6, "stt": 32, "kana": "ＣＤ", "kanji": "", "meaning": "đĩa CD"}, {"lesson": 6, "stt": 33, "kana": "てがみ", "kanji": "手紙", "meaning": "bức thư"}, {"lesson": 6, "stt": 34, "kana": "レポート", "kanji": "", "meaning": "bản báo cáo"}, {"lesson": 6, "stt": 35, "kana": "しゃしん", "kanji": "写真", "meaning": "bức ảnh"}, {"lesson": 6, "stt": 36, "kana": "みせ", "kanji": "店", "meaning": "cửa hàng, tiệm"}, {"lesson": 6, "stt": 37, "kana": "レストラン", "kanji": "", "meaning": "nhà hàng"}, {"lesson": 6, "stt": 38, "kana": "にわ", "kanji": "庭", "meaning": "vườn"}, {"lesson": 6, "stt": 39, "kana": "しゅくだい", "kanji": "宿題", "meaning": "bài tập về nhà (～を します: làm bài tập về nhà)"}, {"lesson": 6, "stt": 40, "kana": "テニス", "kanji": "", "meaning": "quần vợt, tennis (～を します: chơi quần vợt)"}, {"lesson": 6, "stt": 41, "kana": "サッカー", "kanji": "", "meaning": "bóng đá (～を します: chơi bóng đá)"}, {"lesson": 6, "stt": 42, "kana": "［お］はなみ", "kanji": "［お］花見", "meaning": "việc ngắm hoa (～を します: ngắm hoa anh đào)"}, {"lesson": 6, "stt": 43, "kana": "なに", "kanji": "何", "meaning": "cái gì"}, {"lesson": 6, "stt": 44, "kana": "なん", "kanji": "何", "meaning": "cái gì (đứng trước âm t, d, n và lượng từ)"}, {"lesson": 6, "stt": 45, "kana": "いっしょに", "kanji": "", "meaning": "cùng nhau, cùng với"}, {"lesson": 6, "stt": 46, "kana": "ちょっと", "kanji": "", "meaning": "một chút, một lát, một ít"}, {"lesson": 6, "stt": 47, "kana": "いつも", "kanji": "", "meaning": "luôn luôn, lúc nào cũng"}, {"lesson": 6, "stt": 48, "kana": "ときどき", "kanji": "時々", "meaning": "thỉnh thoảng, đôi khi"}, {"lesson": 6, "stt": 49, "kana": "それから", "kanji": "", "meaning": "sau đó, tiếp theo"}, {"lesson": 6, "stt": 50, "kana": "ええ", "kanji": "", "meaning": "vâng, được (cách nói thân mật của はい)"}, {"lesson": 6, "stt": 51, "kana": "いいですね", "kanji": "", "meaning": "Được đấy nhỉ / Hay đấy nhỉ!"}, {"lesson": 6, "stt": 52, "kana": "わかりました", "kanji": "", "meaning": "Tôi hiểu rồi / Đồng ý rồi."}, {"lesson": 6, "stt": 53, "kana": "なんですか", "kanji": "何ですか", "meaning": "Có chuyện gì thế? / Cái gì đấy?"}, {"lesson": 6, "stt": 54, "kana": "じゃ、また［あした］", "kanji": "", "meaning": "Hẹn gặp lại ［ngày mai］ nhé!"}, {"lesson": 6, "stt": 55, "kana": "メキシコ", "kanji": "", "meaning": "Mê-hi-cô (Mexico)"}, {"lesson": 6, "stt": 56, "kana": "おおさかじょうこうえん", "kanji": "大阪城公園", "meaning": "Công viên lâu đài Osaka"}];
+
+    let currentLesson = 'all';
+    let searchQuery = '';
+    let filtered = [...VOCAB_DATA];
+    let currentIndex = 0;
+    let isFlipped = false;
+
+    const lessonPills = document.getElementById('lessonPills');
+    const searchInput = document.getElementById('searchInput');
+    const cardModeSelect = document.getElementById('cardMode');
+    const flashcard = document.getElementById('flashcard');
+    const cardBadge = document.getElementById('cardBadge');
+    const cardBody = document.getElementById('cardBody');
+    const vocabTableBody = document.getElementById('vocabTableBody');
+    const totalCount = document.getElementById('totalCount');
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function applyFilter() {
+      const q = searchQuery.trim().toLowerCase();
+      filtered = VOCAB_DATA.filter(item => {
+        const matchLesson = currentLesson === 'all' || String(item.lesson) === currentLesson;
+        const matchQuery = !q ||
+          item.kana.toLowerCase().includes(q) ||
+          item.kanji.toLowerCase().includes(q) ||
+          item.meaning.toLowerCase().includes(q);
+        return matchLesson && matchQuery;
+      });
+      currentIndex = 0;
+      isFlipped = false;
+      totalCount.textContent = filtered.length;
+      renderCard();
+      renderTable();
+    }
+
+    function renderCard() {
+      if (filtered.length === 0) {
+        cardBadge.textContent = 'Không tìm thấy từ nào';
+        cardBody.innerHTML = '<div class="card-sub">Hãy thử đổi bộ lọc hoặc từ khóa tìm kiếm.</div>';
+        return;
+      }
+      const item = filtered[currentIndex];
+      const mode = cardModeSelect.value;
+      cardBadge.textContent = `Bài ${item.lesson} • ${currentIndex + 1} / ${filtered.length}`;
+
+      const primaryJp = item.kanji || item.kana;
+      let frontHtml = '';
+      let backHtml = '';
+
+      if (mode === 'kanji_front') {
+        frontHtml = `<div class="card-main">${escapeHtml(primaryJp)}</div>`;
+        const kanjiNote = item.kanji ? `<div class="card-sub">Kanji: <strong>${escapeHtml(item.kanji)}</strong></div>` : '<div class="card-sub">(Không có Kanji)</div>';
+        backHtml = `
+          <div class="card-main" style="color: var(--primary);">${escapeHtml(item.kana)}</div>
+          ${kanjiNote}
+          <div class="card-meaning">${escapeHtml(item.meaning)}</div>
+        `;
+      } else if (mode === 'jp_front') {
+        const kanjiNote = item.kanji ? `<div class="card-sub" style="font-size: 1.5rem;">${escapeHtml(item.kanji)}</div>` : '';
+        frontHtml = `<div class="card-main">${escapeHtml(item.kana)}</div>${kanjiNote}`;
+        backHtml = `
+          <div class="card-main" style="font-size: 1.8rem;">${escapeHtml(item.kana)}</div>
+          ${kanjiNote}
+          <div class="card-meaning">${escapeHtml(item.meaning)}</div>
+        `;
+      } else {
+        frontHtml = `<div class="card-main" style="font-size: 1.8rem;">${escapeHtml(item.meaning)}</div>`;
+        const kanjiNote = item.kanji ? `<div class="card-sub" style="font-size: 1.4rem;">Kanji: <strong>${escapeHtml(item.kanji)}</strong></div>` : '';
+        backHtml = `
+          <div class="card-main" style="color: var(--primary);">${escapeHtml(item.kana)}</div>
+          ${kanjiNote}
+          <div class="card-meaning" style="font-size: 1.1rem; color: var(--muted);">${escapeHtml(item.meaning)}</div>
+        `;
+      }
+
+      cardBody.innerHTML = isFlipped ? backHtml : frontHtml;
+    }
+
+    function renderTable() {
+      vocabTableBody.innerHTML = filtered.map((item, idx) => `
+        <tr>
+          <td><span class="badge" style="margin:0;">Bài ${item.lesson}</span></td>
+          <td><strong>${escapeHtml(item.kana)}</strong></td>
+          <td>${item.kanji ? escapeHtml(item.kanji) : '<span style="color:var(--muted)">(Không có)</span>'}</td>
+          <td>${escapeHtml(item.meaning)}</td>
+          <td><button class="speak-mini" onclick="speakText('${item.kana.replace(/'/g, "\\'")}')">🔊</button></td>
+        </tr>
+      `).join('');
+    }
+
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const cleaned = text.replace(/[～—［］（）]/g, '');
+      const utter = new SpeechSynthesisUtterance(cleaned);
+      utter.lang = 'ja-JP';
+      utter.rate = 0.9;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function exportAnkiTxt() {
+      const mode = cardModeSelect.value;
+      const lines = [
+        '#separator:tab',
+        '#html:true',
+        '#deck:Minna no Nihongo::Tu vung Bai 1-6',
+        '#tags column:3'
+      ];
+
+      for (const item of filtered) {
+        const kana = escapeHtml(item.kana);
+        const kanji = escapeHtml(item.kanji);
+        const meaning = escapeHtml(item.meaning);
+        const primary = kanji || kana;
+
+        let frontInner = '';
+        let backInner = '';
+
+        if (mode === 'kanji_front') {
+          frontInner = `<div style="font-size: 40px; font-weight: 700; line-height: 1.3;">${primary}</div>`;
+          const kNote = kanji ? `<div style="font-size: 16px; opacity: 0.75; margin-top: 4px;">Kanji: <b>${kanji}</b></div>` : `<div style="font-size: 13px; opacity: 0.55; margin-top: 4px;">(Không có Kanji)</div>`;
+          backInner = `<div style="font-size: 28px; font-weight: 700; color: #4f46e5;">${kana}</div>${kNote}<hr style="border:none; border-top:1px solid rgba(148,163,184,0.35); margin:14px auto; width:65%;"><div style="font-size:21px; font-weight:600;">${meaning}</div>`;
+        } else if (mode === 'jp_front') {
+          const kNote = kanji ? `<div style="font-size: 22px; opacity: 0.8; margin-top: 6px;">${kanji}</div>` : '';
+          frontInner = `<div style="font-size: 36px; font-weight: 700;">${kana}</div>${kNote}`;
+          backInner = `<div style="font-size: 26px; font-weight: 700; color: #4f46e5;">${kana}</div>${kNote}<hr style="border:none; border-top:1px solid rgba(148,163,184,0.35); margin:14px auto; width:65%;"><div style="font-size:22px; font-weight:600;">${meaning}</div>`;
+        } else {
+          frontInner = `<div style="font-size: 28px; font-weight: 700; line-height: 1.4;">${meaning}</div>`;
+          const kNote = kanji ? `<div style="font-size: 20px; opacity: 0.8; margin-top: 6px;">Kanji: <b>${kanji}</b></div>` : '';
+          backInner = `<div style="font-size: 32px; font-weight: 700; color: #4f46e5;">${kana}</div>${kNote}<hr style="border:none; border-top:1px solid rgba(148,163,184,0.35); margin:14px auto; width:65%;"><div style="font-size:18px; opacity:0.8;">${meaning}</div>`;
+        }
+
+        const front = `<div style="font-family:'Segoe UI','Yu Gothic UI','Meiryo',sans-serif;text-align:center;padding:16px;"><div style="display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(99,102,241,0.15);color:#6366f1;margin-bottom:14px;">Minna no Nihongo • Bài ${item.lesson}</div>${frontInner}</div>`;
+        const back = `<div style="font-family:'Segoe UI','Yu Gothic UI','Meiryo',sans-serif;text-align:center;padding:12px;">${backInner}</div>`;
+        const tags = `Minna_No_Nihongo Bai_${item.lesson}`;
+
+        lines.push(`${front.replace(/\t|\r|\n/g, ' ')}\t${back.replace(/\t|\r|\n/g, ' ')}\t${tags}`);
+      }
+
+      const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      const suffix = currentLesson === 'all' ? 'bai_1_den_6' : `bai_${currentLesson}`;
+      a.download = `anki_import_${suffix}.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    lessonPills.addEventListener('click', (e) => {
+      if (!e.target.classList.contains('pill')) return;
+      document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+      e.target.classList.add('active');
+      currentLesson = e.target.dataset.lesson;
+      applyFilter();
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      applyFilter();
+    });
+
+    cardModeSelect.addEventListener('change', () => {
+      isFlipped = false;
+      renderCard();
+    });
+
+    flashcard.addEventListener('click', () => {
+      isFlipped = !isFlipped;
+      renderCard();
+    });
+
+    document.getElementById('flipBtn').addEventListener('click', () => {
+      isFlipped = !isFlipped;
+      renderCard();
+    });
+
+    document.getElementById('prevBtn').addEventListener('click', () => {
+      if (filtered.length === 0) return;
+      currentIndex = (currentIndex - 1 + filtered.length) % filtered.length;
+      isFlipped = false;
+      renderCard();
+    });
+
+    document.getElementById('nextBtn').addEventListener('click', () => {
+      if (filtered.length === 0) return;
+      currentIndex = (currentIndex + 1) % filtered.length;
+      isFlipped = false;
+      renderCard();
+    });
+
+    document.getElementById('shuffleBtn').addEventListener('click', () => {
+      for (let i = filtered.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [filtered[i], filtered[j]] = [filtered[j], filtered[i]];
+      }
+      currentIndex = 0;
+      isFlipped = false;
+      renderCard();
+      renderTable();
+    });
+
+    document.getElementById('speakBtn').addEventListener('click', () => {
+      if (filtered.length === 0) return;
+      speakText(filtered[currentIndex].kana);
+    });
+
+    document.getElementById('exportBtn').addEventListener('click', exportAnkiTxt);
+
+    document.addEventListener('keydown', (e) => {
+      if (document.activeElement === searchInput) return;
+      if (e.code === 'Space') {
+        e.preventDefault();
+        isFlipped = !isFlipped;
+        renderCard();
+      } else if (e.code === 'ArrowRight') {
+        document.getElementById('nextBtn').click();
+      } else if (e.code === 'ArrowLeft') {
+        document.getElementById('prevBtn').click();
+      }
+    });
+
+    applyFilter();
+  </script>
+</body>
+</html>

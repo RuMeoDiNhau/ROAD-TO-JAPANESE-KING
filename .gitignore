@@ -1,0 +1,22 @@
+# Archive plans and backup zips
+_Archive_Plans_And_Zips/
+04_Textbooks_Reference/
+03_Kanji/
+
+# IDE & Tooling
+.qodo/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
