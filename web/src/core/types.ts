@@ -111,7 +111,26 @@ export interface ReviewLogRecord {
   rating: ReviewRating;
   mode: "flashcard" | "typing" | "practice";
   isCorrect: boolean;
+  durationMs?: number;
   reviewedAt: string;
+}
+
+export type MemoryLevel = 1 | 2 | 3 | 4 | 5;
+
+export interface StudyNoteRecord {
+  cardId: string;
+  note: string;
+  flagged: boolean;
+  tags: string[];
+  updatedAt: string;
+}
+
+export interface MistakeRecord {
+  questionId: string;
+  lessonId: number;
+  sectionId: string;
+  wrongCount: number;
+  lastWrongAt: string;
 }
 
 export interface QuizAttemptRecord {
@@ -139,3 +158,16 @@ export interface BackupPayloadV1 {
   quizAttempts: QuizAttemptRecord[];
   dailyActivity: DailyActivityRecord[];
 }
+
+export interface BackupPayloadV2 {
+  schemaVersion: 2;
+  exportedAt: string;
+  srsCards: SrsCardRecord[];
+  reviewLogs: ReviewLogRecord[];
+  quizAttempts: QuizAttemptRecord[];
+  dailyActivity: DailyActivityRecord[];
+  studyNotes: StudyNoteRecord[];
+  mistakeQueue: MistakeRecord[];
+}
+
+export type BackupPayload = BackupPayloadV1 | BackupPayloadV2;

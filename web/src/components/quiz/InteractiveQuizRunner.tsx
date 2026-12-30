@@ -1,12 +1,15 @@
 "use client";
 
+import Link from "next/link";
 import React, { useState } from "react";
 import * as wanakana from "wanakana";
-import { Check, RotateCcw, X } from "lucide-react";
+import { AlertTriangle, ArrowRight, Check, RotateCcw, X } from "lucide-react";
 import type { ExerciseQuestion, ExerciseSection } from "@/core/types";
-import { gradeFillBlank, gradeWordOrder } from "@/core/quiz-grader";
+import { gradeFillBlankDetailed, gradeWordOrder } from "@/core/quiz-grader";
+import { playCompleteSfx, playCorrectSfx } from "@/core/sound-fx";
 import { getProgressRepository } from "@/core/storage/indexeddb-adapter";
 import { MarkdownLessonView } from "@/components/study/MarkdownLessonView";
+import { useStudyPreferences } from "@/state/study-preferences";
 
 interface InteractiveQuizRunnerProps {
   lessonId: number;
@@ -17,6 +20,7 @@ export function InteractiveQuizRunner({
   lessonId,
   sections,
 }: InteractiveQuizRunnerProps) {
+  const prefs = useStudyPreferences();
   const [selectedSectionId, setSelectedSectionId] = useState<string>(
     sections[0]?.id ?? ""
   );
@@ -25,6 +29,7 @@ export function InteractiveQuizRunner({
   const [wordBankSelected, setWordBankSelected] = useState<Record<string, number[]>>({});
   const [selfRevealed, setSelfRevealed] = useState<Record<string, boolean>>({});
   const [selfResult, setSelfResult] = useState<Record<string, boolean>>({});
+  const [nearMissOverrides, setNearMissOverrides] = useState<Record<string, boolean>>({});
   const [checkedSections, setCheckedSections] = useState<Record<string, boolean>>({});
   const [autoKana, setAutoKana] = useState(true);
 
@@ -74,21 +79,45 @@ export function InteractiveQuizRunner({
     });
   }
 
-  function evaluateQuestion(q: ExerciseQuestion): boolean {
+  function evaluateQuestionDetailed(q: ExerciseQuestion): {
+    isCorrect: boolean;
+    nearMiss: boolean;
+  } {
+    if (nearMissOverrides[q.id]) {
+      return { isCorrect: true, nearMiss: false };
+    }
     if (q.kind === "multiple_choice") {
-      return (mcqSelected[q.id] ?? "").toUpperCase() === q.answer.toUpperCase();
+      return {
+        isCorrect: (mcqSelected[q.id] ?? "").toUpperCase() === q.answer.toUpperCase(),
+        nearMiss: false,
+      };
     }
     if (q.kind === "fill_blank") {
       const expectedList = q.answers ?? [q.answer];
       const userList = fillInputs[q.id] ?? Array(expectedList.length).fill("");
-      return expectedList.every((exp, idx) => gradeFillBlank(userList[idx] ?? "", exp));
+      const details = expectedList.map((exp, idx) =>
+        gradeFillBlankDetailed(userList[idx] ?? "", exp)
+      );
+      const isCorrect = details.every((d) => d.isCorrect);
+      const nearMiss = !isCorrect && details.every((d) => d.isCorrect || d.nearMiss);
+      return { isCorrect, nearMiss };
     }
     if (q.kind === "word_order") {
       const idxs = wordBankSelected[q.id] ?? [];
       const chosen = idxs.map((i) => (q.tokens ?? [])[i] ?? "");
-      return gradeWordOrder(chosen, q.answer);
+      return { isCorrect: gradeWordOrder(chosen, q.answer), nearMiss: false };
     }
-    return selfResult[q.id] === true;
+    return { isCorrect: selfResult[q.id] === true, nearMiss: false };
+  }
+
+  function evaluateQuestion(q: ExerciseQuestion): boolean {
+    return evaluateQuestionDetailed(q).isCorrect;
+  }
+
+  async function handleAcceptNearMiss(qId: string) {
+    setNearMissOverrides((prev) => ({ ...prev, [qId]: true }));
+    await getProgressRepository().resolveMistake(qId);
+    playCorrectSfx(prefs.soundFxEnabled);
   }
 
   async function handleSubmitSection() {
@@ -110,6 +139,7 @@ export function InteractiveQuizRunner({
       wrongQuestionIds: wrongIds,
       completedAt: new Date().toISOString(),
     });
+    playCompleteSfx(prefs.soundFxEnabled);
   }
 
   function handleResetSection() {
@@ -119,23 +149,27 @@ export function InteractiveQuizRunner({
     const nextWb = { ...wordBankSelected };
     const nextRev = { ...selfRevealed };
     const nextRes = { ...selfResult };
+    const nextOv = { ...nearMissOverrides };
     for (const q of section.questions) {
       delete nextFill[q.id];
       delete nextMcq[q.id];
       delete nextWb[q.id];
       delete nextRev[q.id];
       delete nextRes[q.id];
+      delete nextOv[q.id];
     }
     setFillInputs(nextFill);
     setMcqSelected(nextMcq);
     setWordBankSelected(nextWb);
     setSelfRevealed(nextRev);
     setSelfResult(nextRes);
+    setNearMissOverrides(nextOv);
   }
 
   const scoreNow = isChecked
     ? section.questions.filter((q) => evaluateQuestion(q)).length
     : 0;
+  const wrongCountNow = isChecked ? section.questions.length - scoreNow : 0;
 
   return (
     <div className="space-y-5">
@@ -215,7 +249,9 @@ export function InteractiveQuizRunner({
       {/* Question List */}
       <div className="space-y-3">
         {section.questions.map((q) => {
-          const correct = isChecked ? evaluateQuestion(q) : null;
+          const evalDetail = isChecked ? evaluateQuestionDetailed(q) : null;
+          const correct = evalDetail ? evalDetail.isCorrect : null;
+          const nearMiss = evalDetail ? evalDetail.nearMiss : false;
 
           return (
             <div
@@ -226,6 +262,8 @@ export function InteractiveQuizRunner({
                 border:
                   correct === true
                     ? "1px solid var(--positive)"
+                    : nearMiss
+                    ? "1px solid #d97706"
                     : correct === false
                     ? "1px solid var(--negative)"
                     : "1px solid var(--border-hairline)",
@@ -531,10 +569,36 @@ export function InteractiveQuizRunner({
                 <div
                   className="mt-3 rounded-lg px-3.5 py-2.5 text-[13px]"
                   style={{
-                    backgroundColor: correct ? "var(--positive-soft)" : "var(--negative-soft)",
+                    backgroundColor: correct
+                      ? "var(--positive-soft)"
+                      : nearMiss
+                      ? "rgba(217, 119, 6, 0.12)"
+                      : "var(--negative-soft)",
                     color: "var(--text-primary)",
                   }}
                 >
+                  {nearMiss && (
+                    <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+                      <span
+                        className="inline-flex items-center gap-1.5 font-medium"
+                        style={{ color: "#b45309" }}
+                      >
+                        <AlertTriangle size={14} strokeWidth={1.5} />
+                        Gần đúng (sai 1 ký tự) — bạn tự quyết định:
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => handleAcceptNearMiss(q.id)}
+                        className="h-7 cursor-pointer rounded-md px-2.5 text-[12px] font-medium"
+                        style={{
+                          backgroundColor: "var(--positive)",
+                          color: "#ffffff",
+                        }}
+                      >
+                        Chấp nhận là đúng
+                      </button>
+                    </div>
+                  )}
                   <div className="font-jp font-medium">
                     Đáp án đúng: {q.answer}
                   </div>
@@ -551,7 +615,7 @@ export function InteractiveQuizRunner({
       </div>
 
       {/* Section Actions */}
-      <div className="flex items-center gap-3 pt-2">
+      <div className="flex flex-wrap items-center gap-3 pt-2">
         {!isChecked ? (
           <button
             type="button"
@@ -565,19 +629,35 @@ export function InteractiveQuizRunner({
             Chấm điểm Phần {section.sectionNum}
           </button>
         ) : (
-          <button
-            type="button"
-            onClick={handleResetSection}
-            className="flex h-10 cursor-pointer items-center gap-2 rounded-lg px-4 text-[14px] font-medium"
-            style={{
-              backgroundColor: "var(--bg-raised)",
-              color: "var(--text-primary)",
-              border: "1px solid var(--border-strong)",
-            }}
-          >
-            <RotateCcw size={15} strokeWidth={1.5} />
-            <span>Làm lại Phần {section.sectionNum}</span>
-          </button>
+          <>
+            <button
+              type="button"
+              onClick={handleResetSection}
+              className="flex h-10 cursor-pointer items-center gap-2 rounded-lg px-4 text-[14px] font-medium"
+              style={{
+                backgroundColor: "var(--bg-raised)",
+                color: "var(--text-primary)",
+                border: "1px solid var(--border-strong)",
+              }}
+            >
+              <RotateCcw size={15} strokeWidth={1.5} />
+              <span>Làm lại Phần {section.sectionNum}</span>
+            </button>
+            {wrongCountNow > 0 && (
+              <Link
+                href="/mistakes"
+                className="flex h-10 items-center gap-1.5 rounded-lg px-4 text-[14px] font-medium"
+                style={{
+                  backgroundColor: "var(--negative-soft)",
+                  color: "var(--negative)",
+                  border: "1px solid var(--border-hairline)",
+                }}
+              >
+                <span>Ôn lại {wrongCountNow} câu vừa sai</span>
+                <ArrowRight size={14} strokeWidth={1.5} />
+              </Link>
+            )}
+          </>
         )}
       </div>
     </div>

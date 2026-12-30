@@ -5,8 +5,8 @@ import { Download, Trash2, Upload } from "lucide-react";
 import { LESSONS, VOCAB_LIST } from "@/core/content";
 import { buildAnkiExportText, type AnkiCardMode } from "@/core/anki-exporter";
 import { getProgressRepository } from "@/core/storage/indexeddb-adapter";
-import type { BackupPayloadV1 } from "@/core/types";
-import { useStudyPreferences } from "@/state/study-preferences";
+import type { BackupPayload } from "@/core/types";
+import { type AutoPlayDelayMs, useStudyPreferences } from "@/state/study-preferences";
 
 function triggerDownload(filename: string, content: string, mime: string) {
   const blob = new Blob([content], { type: mime });
@@ -40,7 +40,7 @@ export default function SettingsPage() {
       "application/json;charset=utf-8"
     );
     setNotice(
-      `Đã xuất bản sao lưu gồm ${payload.srsCards.length} thẻ SRS và ${payload.reviewLogs.length} lượt ôn`
+      `Đã xuất bản sao lưu v2 gồm ${payload.srsCards.length} thẻ SRS, ${payload.studyNotes.length} ghi chú và ${payload.mistakeQueue.length} câu sai`
     );
   }
 
@@ -51,10 +51,10 @@ export default function SettingsPage() {
     if (!file) return;
     try {
       const text = await file.text();
-      const parsed = JSON.parse(text) as BackupPayloadV1;
+      const parsed = JSON.parse(text) as BackupPayload;
       await getProgressRepository().importBackup(parsed);
       setNotice(
-        `Khôi phục thành công ${parsed.srsCards.length} thẻ SRS và ${parsed.dailyActivity.length} ngày học`
+        `Khôi phục thành công (v${parsed.schemaVersion}): ${parsed.srsCards.length} thẻ SRS và ${parsed.dailyActivity.length} ngày học`
       );
     } catch (err) {
       setError(
@@ -257,36 +257,109 @@ export default function SettingsPage() {
         </div>
       </section>
 
-      {/* Audio Speed */}
+      {/* Audio Speed, Auto-Play & Micro-SFX */}
       <section
-        className="space-y-3 rounded-xl p-6"
+        className="space-y-4 rounded-xl p-6"
         style={{
           backgroundColor: "var(--bg-card)",
           border: "1px solid var(--border-hairline)",
         }}
       >
-        <h2 className="text-[16px] font-medium">Tốc độ giọng đọc tiếng Nhật (TTS)</h2>
-        <div className="flex gap-2">
-          {[0.75, 0.92, 1.1].map((rate) => (
-            <button
-              key={rate}
-              type="button"
-              onClick={() => prefs.setTtsRate(rate)}
-              className="font-mono-num h-9 cursor-pointer rounded-lg px-3.5 text-[13px]"
-              style={{
-                backgroundColor:
-                  prefs.ttsRate === rate ? "var(--bg-raised)" : "transparent",
-                color:
-                  prefs.ttsRate === rate ? "var(--text-primary)" : "var(--text-muted)",
-                border:
-                  prefs.ttsRate === rate
-                    ? "1px solid var(--accent)"
-                    : "1px solid var(--border-hairline)",
-              }}
-            >
-              {rate}x
-            </button>
-          ))}
+        <div>
+          <h2 className="text-[16px] font-medium">Âm thanh học tập (TTS & Hiệu ứng)</h2>
+          <p className="mt-1 text-[13px]" style={{ color: "var(--text-secondary)" }}>
+            Chỉnh tốc độ phát âm tiếng Nhật, độ trễ tự động đọc khi ôn thẻ và âm thanh phản hồi nhẹ.
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <div className="text-[13px] font-medium" style={{ color: "var(--text-secondary)" }}>
+            Tốc độ giọng đọc tiếng Nhật
+          </div>
+          <div className="flex gap-2">
+            {[0.75, 0.92, 1.1].map((rate) => (
+              <button
+                key={rate}
+                type="button"
+                onClick={() => prefs.setTtsRate(rate)}
+                className="font-mono-num h-9 cursor-pointer rounded-lg px-3.5 text-[13px]"
+                style={{
+                  backgroundColor:
+                    prefs.ttsRate === rate ? "var(--bg-raised)" : "transparent",
+                  color:
+                    prefs.ttsRate === rate ? "var(--text-primary)" : "var(--text-muted)",
+                  border:
+                    prefs.ttsRate === rate
+                      ? "1px solid var(--accent)"
+                      : "1px solid var(--border-hairline)",
+                }}
+              >
+                {rate}x
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="space-y-2">
+          <div className="text-[13px] font-medium" style={{ color: "var(--text-secondary)" }}>
+            Tự động đọc phát âm khi ôn Flashcard
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {(
+              [
+                { value: null as AutoPlayDelayMs, label: "Tắt" },
+                { value: 0 as AutoPlayDelayMs, label: "Ngay lập tức (0s)" },
+                { value: 500 as AutoPlayDelayMs, label: "Trễ 0.5s" },
+                { value: 1000 as AutoPlayDelayMs, label: "Trễ 1s" },
+              ] as const
+            ).map((opt) => (
+              <button
+                key={opt.label}
+                type="button"
+                onClick={() => prefs.setAutoPlayDelayMs(opt.value)}
+                className="h-9 cursor-pointer rounded-lg px-3.5 text-[13px]"
+                style={{
+                  backgroundColor:
+                    prefs.autoPlayDelayMs === opt.value ? "var(--bg-raised)" : "transparent",
+                  color:
+                    prefs.autoPlayDelayMs === opt.value
+                      ? "var(--text-primary)"
+                      : "var(--text-muted)",
+                  border:
+                    prefs.autoPlayDelayMs === opt.value
+                      ? "1px solid var(--accent)"
+                      : "1px solid var(--border-hairline)",
+                }}
+              >
+                {opt.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="flex items-center justify-between pt-1">
+          <div>
+            <div className="text-[13px] font-medium">Hiệu ứng âm thanh vi mô (Micro-SFX)</div>
+            <div className="text-[12px]" style={{ color: "var(--text-muted)" }}>
+              Phát tiếng nhẹ khi lật thẻ, trả lời đúng/sai (Web Audio API, mặc định tắt)
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={prefs.toggleSoundFx}
+            className="h-9 cursor-pointer rounded-lg px-4 text-[13px] font-medium"
+            style={{
+              backgroundColor: prefs.soundFxEnabled
+                ? "var(--accent-soft)"
+                : "var(--bg-raised)",
+              color: prefs.soundFxEnabled ? "var(--accent)" : "var(--text-secondary)",
+              border: prefs.soundFxEnabled
+                ? "1px solid var(--accent)"
+                : "1px solid var(--border-hairline)",
+            }}
+          >
+            {prefs.soundFxEnabled ? "Đang bật" : "Đang tắt"}
+          </button>
         </div>
       </section>
 

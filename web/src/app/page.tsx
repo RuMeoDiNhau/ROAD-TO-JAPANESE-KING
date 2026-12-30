@@ -2,19 +2,36 @@
 
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
-import { ArrowRight } from "lucide-react";
-import { LESSONS, MANIFEST } from "@/core/content";
-import { calculateStreak } from "@/core/srs-engine";
+import { AlertCircle, ArrowRight, Compass } from "lucide-react";
+import { EXERCISE_SECTIONS, LESSONS, MANIFEST } from "@/core/content";
+import {
+  computeLessonProgress,
+  getNextBestAction,
+} from "@/core/roadmap-engine";
+import {
+  calculateStreak,
+  getGoldenTimeSummary,
+  getMemoryDistribution,
+} from "@/core/srs-engine";
 import { getProgressRepository } from "@/core/storage/indexeddb-adapter";
-import type { DailyActivityRecord, QuizAttemptRecord, SrsCardRecord } from "@/core/types";
+import type {
+  DailyActivityRecord,
+  MistakeRecord,
+  QuizAttemptRecord,
+  SrsCardRecord,
+} from "@/core/types";
 import { ActivityHeatmap } from "@/components/dashboard/ActivityHeatmap";
+import { MemoryLevelsChart } from "@/components/dashboard/MemoryLevelsChart";
+import { useStudyPreferences } from "@/state/study-preferences";
 
 export default function DashboardPage() {
+  const prefs = useStudyPreferences();
   const [cards, setCards] = useState<SrsCardRecord[]>([]);
   const [dueCount, setDueCount] = useState(0);
   const [ghostCount, setGhostCount] = useState(0);
   const [attempts, setAttempts] = useState<QuizAttemptRecord[]>([]);
   const [activity, setActivity] = useState<DailyActivityRecord[]>([]);
+  const [mistakes, setMistakes] = useState<MistakeRecord[]>([]);
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
@@ -26,13 +43,15 @@ export default function DashboardPage() {
       repo.getDueCards(now),
       repo.getQuizAttempts(),
       repo.getDailyActivity(91),
-    ]).then(([allCards, dueCards, quizAttempts, daily]) => {
+      repo.getMistakes(),
+    ]).then(([allCards, dueCards, quizAttempts, daily, mistakeList]) => {
       if (!mounted) return;
       setCards(allCards);
       setDueCount(dueCards.length);
       setGhostCount(allCards.filter((c) => c.mistakeCount > 0).length);
       setAttempts(quizAttempts);
       setActivity(daily);
+      setMistakes(mistakeList);
       setLoaded(true);
     });
     return () => {
@@ -43,6 +62,26 @@ export default function DashboardPage() {
   const streak = calculateStreak(activity.map((a) => a.dateKey));
   const vocabActivated = cards.filter((c) => c.itemType === "vocab").length;
   const completedSections = new Set(attempts.map((a) => a.sectionId)).size;
+  const memoryDistribution = getMemoryDistribution(cards);
+  const goldenTime = getGoldenTimeSummary(cards);
+
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const todayReviews = activity.find((a) => a.dateKey === todayKey)?.reviewsCount ?? 0;
+  const dailyGoal = prefs.studyPlan.dailyReviewGoal;
+  const dailyPct = Math.min(100, Math.round((todayReviews / Math.max(1, dailyGoal)) * 100));
+  const lessonProgress = computeLessonProgress(
+    LESSONS,
+    EXERCISE_SECTIONS,
+    cards,
+    attempts,
+    mistakes
+  );
+  const nextAction = getNextBestAction(
+    prefs.studyPlan,
+    dueCount,
+    mistakes.length,
+    lessonProgress
+  );
 
   const srsByLesson = new Map<number, number>();
   for (const c of cards) {
@@ -170,9 +209,107 @@ export default function DashboardPage() {
         </div>
       </section>
 
-      {/* Asymmetric 2/3 Chart + 1/3 Lesson Progress List */}
+      {/* Study Roadmap Daily Strip */}
+      {loaded && (
+        <div
+          className="flex flex-wrap items-center justify-between gap-4 rounded-xl px-5 py-4"
+          style={{
+            backgroundColor: "var(--bg-card)",
+            border: "1px solid var(--border-strong)",
+            boxShadow: "var(--shadow-card)",
+          }}
+        >
+          <div className="flex min-w-[240px] flex-1 items-start gap-3">
+            <Compass
+              size={18}
+              strokeWidth={1.5}
+              className="mt-0.5 shrink-0"
+              style={{ color: "var(--accent)" }}
+            />
+            <div className="space-y-1">
+              <div className="flex flex-wrap items-center gap-2 text-[14px] font-medium">
+                <span>{nextAction.title}</span>
+                <span
+                  className="font-mono-num rounded px-1.5 py-0.5 text-[11px]"
+                  style={{
+                    backgroundColor: "var(--bg-raised)",
+                    color: "var(--text-secondary)",
+                  }}
+                >
+                  Hôm nay: {todayReviews}/{dailyGoal} lượt ({dailyPct}%)
+                </span>
+              </div>
+              <p className="text-[12px]" style={{ color: "var(--text-secondary)" }}>
+                {nextAction.description}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <Link
+              href="/roadmap"
+              className="flex h-8 items-center rounded-lg px-3 text-[12px]"
+              style={{
+                backgroundColor: "var(--bg-raised)",
+                color: "var(--text-secondary)",
+                border: "1px solid var(--border-hairline)",
+              }}
+            >
+              Chỉnh lộ trình
+            </Link>
+            <Link
+              href={nextAction.href}
+              className="flex h-8 items-center gap-1.5 rounded-lg px-3.5 text-[12px] font-medium"
+              style={{
+                backgroundColor: "var(--btn-primary-bg)",
+                color: "var(--btn-primary-text)",
+              }}
+            >
+              <span>{nextAction.ctaLabel}</span>
+              <ArrowRight size={13} strokeWidth={1.5} />
+            </Link>
+          </div>
+        </div>
+      )}
+
+      {/* Mistakes Queue Callout (only shown when unresolved mistakes exist) */}
+      {loaded && mistakes.length > 0 && (
+        <div
+          className="flex flex-wrap items-center justify-between gap-3 rounded-xl px-5 py-3.5"
+          style={{
+            backgroundColor: "var(--negative-soft)",
+            border: "1px solid var(--border-hairline)",
+          }}
+        >
+          <div className="flex items-center gap-2.5 text-[14px]">
+            <AlertCircle size={16} strokeWidth={1.5} style={{ color: "var(--negative)" }} />
+            <span>
+              Kho câu sai đang có{" "}
+              <strong className="font-mono-num">{mistakes.length}</strong> câu cần ôn lại
+            </span>
+          </div>
+          <Link
+            href="/mistakes"
+            className="flex h-8 items-center gap-1.5 rounded-lg px-3.5 text-[13px] font-medium"
+            style={{
+              backgroundColor: "var(--bg-card)",
+              color: "var(--text-primary)",
+              border: "1px solid var(--border-strong)",
+            }}
+          >
+            <span>Xử lý ngay</span>
+            <ArrowRight size={13} strokeWidth={1.5} />
+          </Link>
+        </div>
+      )}
+
+      {/* Asymmetric 2/3 Charts + 1/3 Lesson Progress List */}
       <section className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-        <div className="lg:col-span-2">
+        <div className="space-y-6 lg:col-span-2">
+          <MemoryLevelsChart
+            distribution={memoryDistribution}
+            goldenTime={goldenTime}
+          />
           <ActivityHeatmap records={activity} />
         </div>
 

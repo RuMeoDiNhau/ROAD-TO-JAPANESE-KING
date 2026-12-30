@@ -40,3 +40,11 @@ export function getKanjiById(id: string): KanjiItem | undefined {
 export function getExercisesByLesson(lessonId: number): ExerciseSection[] {
   return EXERCISE_SECTIONS.filter((e) => e.lessonId === lessonId);
 }
+
+export function getExerciseQuestionById(questionId: string) {
+  for (const section of EXERCISE_SECTIONS) {
+    const q = section.questions.find((item) => item.id === questionId);
+    if (q) return { section, question: q };
+  }
+  return undefined;
+}

@@ -9,7 +9,7 @@ _Archive_Plans_And_Zips/
 web/node_modules/
 web/.next/
 web/out/
-web/.app-profile/
+web/.app-profile*/
 web/.env*.local
 web/coverage/
 web/tsconfig.tsbuildinfo

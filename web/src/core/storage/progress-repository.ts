@@ -1,10 +1,13 @@
 import type {
-  BackupPayloadV1,
+  BackupPayload,
+  BackupPayloadV2,
   DailyActivityRecord,
+  MistakeRecord,
   QuizAttemptRecord,
   ReviewLogRecord,
   SrsCardRecord,
   SrsItemType,
+  StudyNoteRecord,
 } from "../types";
 
 /**
@@ -29,7 +32,17 @@ export interface ProgressRepository {
   getQuizAttempts(lessonId?: number): Promise<QuizAttemptRecord[]>;
   recordConjugationDrill(count: number, date?: Date): Promise<void>;
   getDailyActivity(days?: number): Promise<DailyActivityRecord[]>;
-  exportBackup(): Promise<BackupPayloadV1>;
-  importBackup(payload: BackupPayloadV1): Promise<void>;
+
+  // Wave 1: Personal Notes, Flags & Tags (Benkyō + CollaNote)
+  getAllNotes(): Promise<StudyNoteRecord[]>;
+  getNote(cardId: string): Promise<StudyNoteRecord | undefined>;
+  upsertNote(record: StudyNoteRecord): Promise<void>;
+
+  // Wave 1: Mistakes Queue (Duolingo)
+  getMistakes(): Promise<MistakeRecord[]>;
+  resolveMistake(questionId: string): Promise<void>;
+
+  exportBackup(): Promise<BackupPayloadV2>;
+  importBackup(payload: BackupPayload): Promise<void>;
   resetAll(): Promise<void>;
 }

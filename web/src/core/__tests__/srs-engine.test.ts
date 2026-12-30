@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import {
   calculateStreak,
   createInitialSrsCard,
+  getGoldenTimeSummary,
+  getMemoryDistribution,
+  getMemoryLevel,
   isCardDue,
   previewIntervals,
   scheduleNextReview,
@@ -47,5 +50,49 @@ describe("srs-engine", () => {
     ).toBe(3);
     expect(calculateStreak(["2026-12-28", "2026-12-29"], today)).toBe(2);
     expect(calculateStreak(["2026-12-25"], today)).toBe(0);
+  });
+
+  it("classifies 5 memory levels and summarizes golden time windows", () => {
+    const now = new Date("2026-12-30T10:00:00.000Z");
+    const c1 = createInitialSrsCard("v1", "vocab", 1, now); // New -> level 1, due now
+    const c2 = {
+      ...createInitialSrsCard("v2", "vocab", 1, now),
+      state: "Review" as const,
+      stability: 2.2,
+      due: new Date(now.getTime() + 30 * 60000).toISOString(), // +30m
+    };
+    const c3 = {
+      ...createInitialSrsCard("v3", "vocab", 1, now),
+      state: "Review" as const,
+      stability: 7.5,
+      due: new Date(now.getTime() + 3 * 3600000).toISOString(), // +3h
+    };
+    const c4 = {
+      ...createInitialSrsCard("v4", "vocab", 1, now),
+      state: "Review" as const,
+      stability: 18,
+      due: new Date(now.getTime() + 48 * 3600000).toISOString(),
+    };
+    const c5 = {
+      ...createInitialSrsCard("v5", "vocab", 1, now),
+      state: "Review" as const,
+      stability: 45,
+      due: new Date(now.getTime() + 10 * 86400000).toISOString(),
+    };
+
+    expect(getMemoryLevel(c1)).toBe(1);
+    expect(getMemoryLevel(c2)).toBe(2);
+    expect(getMemoryLevel(c3)).toBe(3);
+    expect(getMemoryLevel(c4)).toBe(4);
+    expect(getMemoryLevel(c5)).toBe(5);
+
+    const dist = getMemoryDistribution([c1, c2, c3, c4, c5]);
+    expect(dist).toEqual({ 1: 1, 2: 1, 3: 1, 4: 1, 5: 1 });
+
+    const golden = getGoldenTimeSummary([c1, c2, c3, c4, c5], now);
+    expect(golden.dueNow).toBe(1);
+    expect(golden.dueWithin1h).toBe(2);
+    expect(golden.dueToday).toBe(3);
+    expect(golden.nextDueAt).toBe(c2.due);
   });
 });

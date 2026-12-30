@@ -1,12 +1,15 @@
 import Dexie, { type Table } from "dexie";
 import { createInitialSrsCard, isCardDue, sortDueQueue } from "../srs-engine";
 import type {
-  BackupPayloadV1,
+  BackupPayload,
+  BackupPayloadV2,
   DailyActivityRecord,
+  MistakeRecord,
   QuizAttemptRecord,
   ReviewLogRecord,
   SrsCardRecord,
   SrsItemType,
+  StudyNoteRecord,
 } from "../types";
 import type { ProgressRepository } from "./progress-repository";
 
@@ -15,6 +18,8 @@ class MinnaMasterDexie extends Dexie {
   reviewLogs!: Table<ReviewLogRecord, number>;
   quizAttempts!: Table<QuizAttemptRecord, number>;
   dailyActivity!: Table<DailyActivityRecord, string>;
+  studyNotes!: Table<StudyNoteRecord, string>;
+  mistakeQueue!: Table<MistakeRecord, string>;
 
   constructor(dbName: string = "MinnaMasterDB") {
     super(dbName);
@@ -24,7 +29,44 @@ class MinnaMasterDexie extends Dexie {
       quizAttempts: "++id, lessonId, sectionId, completedAt",
       dailyActivity: "dateKey",
     });
+    this.version(2)
+      .stores({
+        srsCards: "cardId, itemType, lessonId, due, state, mistakeCount",
+        reviewLogs: "++id, cardId, reviewedAt, mode",
+        quizAttempts: "++id, lessonId, sectionId, completedAt",
+        dailyActivity: "dateKey",
+        studyNotes: "cardId, flagged, *tags, updatedAt",
+        mistakeQueue: "questionId, lessonId, sectionId, lastWrongAt",
+      })
+      .upgrade(async (tx) => {
+        // Seed mistakeQueue from existing v1 quizAttempts
+        const attempts = await tx.table("quizAttempts").toArray();
+        const seeded = buildMistakesFromAttempts(attempts as QuizAttemptRecord[]);
+        if (seeded.length > 0) {
+          await tx.table("mistakeQueue").bulkPut(seeded);
+        }
+      });
   }
+}
+
+function buildMistakesFromAttempts(attempts: QuizAttemptRecord[]): MistakeRecord[] {
+  const map = new Map<string, MistakeRecord>();
+  const sorted = [...attempts].sort(
+    (a, b) => new Date(a.completedAt).getTime() - new Date(b.completedAt).getTime()
+  );
+  for (const attempt of sorted) {
+    for (const qId of attempt.wrongQuestionIds) {
+      const existing = map.get(qId);
+      map.set(qId, {
+        questionId: qId,
+        lessonId: attempt.lessonId,
+        sectionId: attempt.sectionId,
+        wrongCount: (existing?.wrongCount ?? 0) + 1,
+        lastWrongAt: attempt.completedAt,
+      });
+    }
+  }
+  return Array.from(map.values());
 }
 
 function toDateKey(d: Date = new Date()): string {
@@ -140,6 +182,7 @@ export class IndexedDbProgressAdapter implements ProgressRepository {
       "rw",
       this.db.quizAttempts,
       this.db.dailyActivity,
+      this.db.mistakeQueue,
       async () => {
         await this.db.quizAttempts.add(attempt);
         const existing = await this.db.dailyActivity.get(dateKey);
@@ -149,6 +192,16 @@ export class IndexedDbProgressAdapter implements ProgressRepository {
           quizzesCount: (existing?.quizzesCount ?? 0) + 1,
           conjugationCount: existing?.conjugationCount ?? 0,
         });
+        for (const qId of attempt.wrongQuestionIds) {
+          const prev = await this.db.mistakeQueue.get(qId);
+          await this.db.mistakeQueue.put({
+            questionId: qId,
+            lessonId: attempt.lessonId,
+            sectionId: attempt.sectionId,
+            wrongCount: (prev?.wrongCount ?? 0) + 1,
+            lastWrongAt: attempt.completedAt,
+          });
+        }
       }
     );
   }
@@ -183,51 +236,109 @@ export class IndexedDbProgressAdapter implements ProgressRepository {
       .toArray();
   }
 
-  async exportBackup(): Promise<BackupPayloadV1> {
-    const [srsCards, reviewLogs, quizAttempts, dailyActivity] = await Promise.all([
-      this.db.srsCards.toArray(),
-      this.db.reviewLogs.toArray(),
-      this.db.quizAttempts.toArray(),
-      this.db.dailyActivity.toArray(),
-    ]);
+  async getAllNotes(): Promise<StudyNoteRecord[]> {
+    return this.db.studyNotes.toArray();
+  }
+
+  async getNote(cardId: string): Promise<StudyNoteRecord | undefined> {
+    return this.db.studyNotes.get(cardId);
+  }
+
+  async upsertNote(record: StudyNoteRecord): Promise<void> {
+    const cleanedTags = Array.from(
+      new Set(record.tags.map((t) => t.trim()).filter(Boolean))
+    );
+    const cleanedNote = record.note.trim();
+    if (!cleanedNote && !record.flagged && cleanedTags.length === 0) {
+      await this.db.studyNotes.delete(record.cardId);
+      return;
+    }
+    await this.db.studyNotes.put({
+      ...record,
+      note: cleanedNote,
+      tags: cleanedTags,
+      updatedAt: record.updatedAt || new Date().toISOString(),
+    });
+  }
+
+  async getMistakes(): Promise<MistakeRecord[]> {
+    const list = await this.db.mistakeQueue.toArray();
+    return list.sort(
+      (a, b) => new Date(b.lastWrongAt).getTime() - new Date(a.lastWrongAt).getTime()
+    );
+  }
+
+  async resolveMistake(questionId: string): Promise<void> {
+    await this.db.mistakeQueue.delete(questionId);
+  }
+
+  async exportBackup(): Promise<BackupPayloadV2> {
+    const [srsCards, reviewLogs, quizAttempts, dailyActivity, studyNotes, mistakeQueue] =
+      await Promise.all([
+        this.db.srsCards.toArray(),
+        this.db.reviewLogs.toArray(),
+        this.db.quizAttempts.toArray(),
+        this.db.dailyActivity.toArray(),
+        this.db.studyNotes.toArray(),
+        this.db.mistakeQueue.toArray(),
+      ]);
     return {
-      schemaVersion: 1,
+      schemaVersion: 2,
       exportedAt: new Date().toISOString(),
       srsCards,
       reviewLogs,
       quizAttempts,
       dailyActivity,
+      studyNotes,
+      mistakeQueue,
     };
   }
 
-  async importBackup(payload: BackupPayloadV1): Promise<void> {
+  async importBackup(payload: BackupPayload): Promise<void> {
     if (
       !payload ||
-      payload.schemaVersion !== 1 ||
+      (payload.schemaVersion !== 1 && payload.schemaVersion !== 2) ||
       !Array.isArray(payload.srsCards) ||
       !Array.isArray(payload.reviewLogs) ||
       !Array.isArray(payload.quizAttempts) ||
       !Array.isArray(payload.dailyActivity)
     ) {
-      throw new Error("File sao lưu không đúng định dạng BackupPayloadV1.");
+      throw new Error("File sao lưu không đúng định dạng BackupPayload (v1/v2).");
     }
+
+    const studyNotes =
+      payload.schemaVersion === 2 && Array.isArray(payload.studyNotes)
+        ? payload.studyNotes
+        : [];
+    const mistakeQueue =
+      payload.schemaVersion === 2 && Array.isArray(payload.mistakeQueue)
+        ? payload.mistakeQueue
+        : buildMistakesFromAttempts(payload.quizAttempts);
 
     await this.db.transaction(
       "rw",
-      this.db.srsCards,
-      this.db.reviewLogs,
-      this.db.quizAttempts,
-      this.db.dailyActivity,
+      [
+        this.db.srsCards,
+        this.db.reviewLogs,
+        this.db.quizAttempts,
+        this.db.dailyActivity,
+        this.db.studyNotes,
+        this.db.mistakeQueue,
+      ],
       async () => {
         await this.db.srsCards.clear();
         await this.db.reviewLogs.clear();
         await this.db.quizAttempts.clear();
         await this.db.dailyActivity.clear();
+        await this.db.studyNotes.clear();
+        await this.db.mistakeQueue.clear();
 
         if (payload.srsCards.length > 0) await this.db.srsCards.bulkAdd(payload.srsCards);
         if (payload.reviewLogs.length > 0) await this.db.reviewLogs.bulkAdd(payload.reviewLogs);
         if (payload.quizAttempts.length > 0) await this.db.quizAttempts.bulkAdd(payload.quizAttempts);
         if (payload.dailyActivity.length > 0) await this.db.dailyActivity.bulkAdd(payload.dailyActivity);
+        if (studyNotes.length > 0) await this.db.studyNotes.bulkAdd(studyNotes);
+        if (mistakeQueue.length > 0) await this.db.mistakeQueue.bulkAdd(mistakeQueue);
       }
     );
   }
@@ -235,15 +346,21 @@ export class IndexedDbProgressAdapter implements ProgressRepository {
   async resetAll(): Promise<void> {
     await this.db.transaction(
       "rw",
-      this.db.srsCards,
-      this.db.reviewLogs,
-      this.db.quizAttempts,
-      this.db.dailyActivity,
+      [
+        this.db.srsCards,
+        this.db.reviewLogs,
+        this.db.quizAttempts,
+        this.db.dailyActivity,
+        this.db.studyNotes,
+        this.db.mistakeQueue,
+      ],
       async () => {
         await this.db.srsCards.clear();
         await this.db.reviewLogs.clear();
         await this.db.quizAttempts.clear();
         await this.db.dailyActivity.clear();
+        await this.db.studyNotes.clear();
+        await this.db.mistakeQueue.clear();
       }
     );
   }

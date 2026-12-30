@@ -4,9 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import React, { useState } from "react";
 import {
+  AlertCircle,
   BookOpen,
+  Compass,
   Eye,
   EyeOff,
+  Gamepad2,
+  HelpCircle,
   Languages,
   LayoutGrid,
   Menu,
@@ -22,13 +26,19 @@ import { MANIFEST } from "@/core/content";
 
 const PRIMARY_NAV = [
   { href: "/", label: "Tổng quan", icon: LayoutGrid },
+  { href: "/roadmap", label: "Lộ trình", icon: Compass },
   { href: "/lessons", label: "Bài học", icon: BookOpen },
   { href: "/review", label: "Ôn tập SRS", icon: RotateCcw },
+  { href: "/mistakes", label: "Kho câu sai", icon: AlertCircle },
   { href: "/kanji", label: "Chữ Hán", icon: Languages },
   { href: "/conjugation", label: "Chia thể", icon: Repeat },
+  { href: "/practice", label: "Luyện nhanh", icon: Gamepad2 },
 ];
 
-const SYSTEM_NAV = [{ href: "/settings", label: "Sao lưu & Anki", icon: Settings }];
+const SYSTEM_NAV = [
+  { href: "/guide", label: "Hướng dẫn", icon: HelpCircle },
+  { href: "/settings", label: "Sao lưu & Anki", icon: Settings },
+];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();

@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Check, Plus, Search, Trash2, Volume2, X } from "lucide-react";
-import type { KanjiItem } from "@/core/types";
+import { Check, Flag, Plus, Search, Trash2, Volume2, X } from "lucide-react";
+import type { KanjiItem, StudyNoteRecord } from "@/core/types";
 import { speakJapanese } from "@/core/audio-tts";
 import { getProgressRepository } from "@/core/storage/indexeddb-adapter";
+import { KanjiPracticeCanvas } from "@/components/study/KanjiPracticeCanvas";
 import { useStudyPreferences } from "@/state/study-preferences";
 
 interface KanjiGridProps {
@@ -18,19 +19,77 @@ export function KanjiGrid({ items, showLessonFilter = true }: KanjiGridProps) {
   const [query, setQuery] = useState("");
   const [selectedKanji, setSelectedKanji] = useState<KanjiItem | null>(null);
   const [activeIds, setActiveIds] = useState<Set<string>>(new Set());
+  const [notesMap, setNotesMap] = useState<Map<string, StudyNoteRecord>>(new Map());
+  const [noteDraft, setNoteDraft] = useState("");
+  const [tagsDraft, setTagsDraft] = useState("");
 
   useEffect(() => {
     let mounted = true;
-    getProgressRepository()
-      .getAllCards()
-      .then((cards) => {
-        if (!mounted) return;
-        setActiveIds(new Set(cards.map((c) => c.cardId)));
-      });
+    const repo = getProgressRepository();
+    Promise.all([repo.getAllCards(), repo.getAllNotes()]).then(([cards, notes]) => {
+      if (!mounted) return;
+      setActiveIds(new Set(cards.map((c) => c.cardId)));
+      setNotesMap(new Map(notes.map((n) => [n.cardId, n])));
+    });
     return () => {
       mounted = false;
     };
   }, []);
+
+  useEffect(() => {
+    if (!selectedKanji) return;
+    const existing = notesMap.get(selectedKanji.id);
+    setNoteDraft(existing?.note ?? "");
+    setTagsDraft((existing?.tags ?? []).join(", "));
+  }, [selectedKanji, notesMap]);
+
+  async function toggleFlagKanji(k: KanjiItem) {
+    const existing = notesMap.get(k.id);
+    const nextRec: StudyNoteRecord = {
+      cardId: k.id,
+      note: existing?.note ?? "",
+      flagged: !(existing?.flagged ?? false),
+      tags: existing?.tags ?? [],
+      updatedAt: new Date().toISOString(),
+    };
+    await getProgressRepository().upsertNote(nextRec);
+    setNotesMap((prev) => {
+      const next = new Map(prev);
+      if (!nextRec.note && !nextRec.flagged && nextRec.tags.length === 0) {
+        next.delete(k.id);
+      } else {
+        next.set(k.id, nextRec);
+      }
+      return next;
+    });
+  }
+
+  async function saveKanjiNote(e: React.FormEvent) {
+    e.preventDefault();
+    if (!selectedKanji) return;
+    const existing = notesMap.get(selectedKanji.id);
+    const parsedTags = tagsDraft
+      .split(",")
+      .map((t) => t.trim())
+      .filter(Boolean);
+    const nextRec: StudyNoteRecord = {
+      cardId: selectedKanji.id,
+      note: noteDraft.trim(),
+      flagged: existing?.flagged ?? false,
+      tags: parsedTags,
+      updatedAt: new Date().toISOString(),
+    };
+    await getProgressRepository().upsertNote(nextRec);
+    setNotesMap((prev) => {
+      const next = new Map(prev);
+      if (!nextRec.note && !nextRec.flagged && nextRec.tags.length === 0) {
+        next.delete(selectedKanji.id);
+      } else {
+        next.set(selectedKanji.id, nextRec);
+      }
+      return next;
+    });
+  }
 
   const filtered = items.filter((k) => {
     const matchLesson = selectedLesson === "all" || k.kanjiLesson === selectedLesson;
@@ -169,13 +228,18 @@ export function KanjiGrid({ items, showLessonFilter = true }: KanjiGridProps) {
             >
               <div className="flex w-full items-center justify-between text-[11px]" style={{ color: "var(--text-muted)" }}>
                 <span className="font-mono-num">{k.stt}</span>
-                {inSrs && (
-                  <span
-                    className="h-1.5 w-1.5 rounded-full"
-                    style={{ backgroundColor: "var(--positive)" }}
-                    title="Đã có trong SRS"
-                  />
-                )}
+                <div className="flex items-center gap-1">
+                  {notesMap.get(k.id)?.flagged && (
+                    <Flag size={10} strokeWidth={2} style={{ color: "#b45309" }} />
+                  )}
+                  {inSrs && (
+                    <span
+                      className="h-1.5 w-1.5 rounded-full"
+                      style={{ backgroundColor: "var(--positive)" }}
+                      title="Đã có trong SRS"
+                    />
+                  )}
+                </div>
               </div>
               <span className="font-jp mt-1 text-[30px] leading-tight font-normal">
                 {k.character}
@@ -277,6 +341,22 @@ export function KanjiGrid({ items, showLessonFilter = true }: KanjiGridProps) {
                       <span>Xóa khỏi SRS</span>
                     </button>
                   )}
+                  <button
+                    type="button"
+                    onClick={() => toggleFlagKanji(selectedKanji)}
+                    className="flex h-8 cursor-pointer items-center gap-1.5 rounded-lg px-3 text-[12px] font-medium"
+                    style={{
+                      backgroundColor: notesMap.get(selectedKanji.id)?.flagged
+                        ? "rgba(217, 119, 6, 0.14)"
+                        : "var(--bg-raised)",
+                      color: notesMap.get(selectedKanji.id)?.flagged
+                        ? "#b45309"
+                        : "var(--text-secondary)",
+                    }}
+                  >
+                    <Flag size={13} strokeWidth={1.5} />
+                    <span>{notesMap.get(selectedKanji.id)?.flagged ? "Đã gắn cờ" : "Gắn cờ"}</span>
+                  </button>
                 </div>
               </div>
             </div>
@@ -292,29 +372,81 @@ export function KanjiGrid({ items, showLessonFilter = true }: KanjiGridProps) {
             </button>
           </div>
 
-          <div className="mt-5 border-t pt-4" style={{ borderColor: "var(--border-hairline)" }}>
-            <div className="mb-2 text-[13px] font-medium" style={{ color: "var(--text-secondary)" }}>
-              Từ vựng ví dụ trong Minna no Nihongo
-            </div>
-            <ul className="space-y-1.5 text-[14px]">
-              {selectedKanji.examples.map((ex, idx) => (
-                <li key={idx} className="flex items-center justify-between gap-2">
-                  <span className="font-jp">{ex}</span>
-                  <button
-                    type="button"
-                    aria-label="Nghe ví dụ"
-                    onClick={() => speakJapanese(ex.split("(")[0].trim(), prefs.ttsRate)}
-                    className="flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-md"
+          {/* Examples + Personal Note + Practice Canvas */}
+          <div
+            className="mt-5 grid grid-cols-1 gap-6 border-t pt-5 md:grid-cols-[1fr_220px]"
+            style={{ borderColor: "var(--border-hairline)" }}
+          >
+            <div className="space-y-4">
+              <div>
+                <div className="mb-2 text-[13px] font-medium" style={{ color: "var(--text-secondary)" }}>
+                  Từ vựng ví dụ trong Minna no Nihongo
+                </div>
+                <ul className="space-y-1.5 text-[14px]">
+                  {selectedKanji.examples.map((ex, idx) => (
+                    <li key={idx} className="flex items-center justify-between gap-2">
+                      <span className="font-jp">{ex}</span>
+                      <button
+                        type="button"
+                        aria-label="Nghe ví dụ"
+                        onClick={() => speakJapanese(ex.split("(")[0].trim(), prefs.ttsRate)}
+                        className="flex h-7 w-7 shrink-0 cursor-pointer items-center justify-center rounded-md"
+                        style={{
+                          backgroundColor: "var(--bg-raised)",
+                          color: "var(--text-secondary)",
+                        }}
+                      >
+                        <Volume2 size={14} strokeWidth={1.5} />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <form onSubmit={saveKanjiNote} className="space-y-2 pt-2">
+                <div className="text-[12px] font-medium" style={{ color: "var(--text-secondary)" }}>
+                  Ghi chú cá nhân & Tag (câu chuyện bộ thủ / mẹo nhớ)
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  <input
+                    type="text"
+                    value={noteDraft}
+                    onChange={(e) => setNoteDraft(e.target.value)}
+                    placeholder="Ghi chú mẹo nhớ chữ Hán này..."
+                    className="h-8 min-w-[200px] flex-1 rounded-lg px-2.5 text-[13px]"
                     style={{
-                      backgroundColor: "var(--bg-raised)",
-                      color: "var(--text-secondary)",
+                      backgroundColor: "var(--bg-page)",
+                      color: "var(--text-primary)",
+                      border: "1px solid var(--border-hairline)",
+                    }}
+                  />
+                  <input
+                    type="text"
+                    value={tagsDraft}
+                    onChange={(e) => setTagsDraft(e.target.value)}
+                    placeholder="Tag (vd: de-nham, bo-nhan)"
+                    className="h-8 w-44 rounded-lg px-2.5 text-[13px]"
+                    style={{
+                      backgroundColor: "var(--bg-page)",
+                      color: "var(--text-primary)",
+                      border: "1px solid var(--border-hairline)",
+                    }}
+                  />
+                  <button
+                    type="submit"
+                    className="h-8 cursor-pointer rounded-lg px-3 text-[12px] font-medium"
+                    style={{
+                      backgroundColor: "var(--btn-primary-bg)",
+                      color: "var(--btn-primary-text)",
                     }}
                   >
-                    <Volume2 size={14} strokeWidth={1.5} />
+                    Lưu
                   </button>
-                </li>
-              ))}
-            </ul>
+                </div>
+              </form>
+            </div>
+
+            <KanjiPracticeCanvas character={selectedKanji.character} />
           </div>
         </div>
       )}

@@ -2,8 +2,8 @@
 /**
  * Minna Master — Windows Desktop App-Mode Launcher
  * Serves the static Next.js export (web/out) on a fixed loopback origin (127.0.0.1:45890)
- * and opens Microsoft Edge / Google Chrome in standalone --app mode with an isolated
- * user-data-dir (web/.app-profile) so IndexedDB SRS progress is never wiped by browser cleanup.
+ * and opens Google Chrome in standalone --app mode with an isolated
+ * user-data-dir (web/.app-profile-chrome) so IndexedDB SRS progress is never wiped by browser cleanup.
  */
 import http from "node:http";
 import fs from "node:fs";
@@ -15,7 +15,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const WEB_DIR = path.resolve(__dirname, "..");
 const OUT_DIR = path.join(WEB_DIR, "out");
-const PROFILE_DIR = path.join(WEB_DIR, ".app-profile");
+const PROFILE_DIR = path.join(WEB_DIR, ".app-profile-chrome");
 const HOST = "127.0.0.1";
 const PORT = 45890;
 const APP_URL = `http://${HOST}:${PORT}/`;
@@ -37,12 +37,12 @@ const MIME_TYPES = {
   ".txt": "text/plain; charset=utf-8",
 };
 
-function findBrowserExecutable() {
+function findChromeExecutable() {
+  const localAppData = process.env.LOCALAPPDATA || "";
   const candidates = [
-    "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
-    "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe",
     "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
     "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
+    ...(localAppData ? [path.join(localAppData, "Google", "Chrome", "Application", "chrome.exe")] : []),
   ];
   for (const p of candidates) {
     if (fs.existsSync(p)) return p;
@@ -113,10 +113,10 @@ async function main() {
 
   fs.mkdirSync(PROFILE_DIR, { recursive: true });
   const server = await startStaticServer();
-  const browserPath = findBrowserExecutable();
+  const browserPath = findChromeExecutable();
 
   if (!browserPath) {
-    console.error("Không tìm thấy Microsoft Edge hoặc Google Chrome trên máy.");
+    console.error("Không tìm thấy Google Chrome trên máy.");
     if (server) server.close();
     process.exit(1);
   }

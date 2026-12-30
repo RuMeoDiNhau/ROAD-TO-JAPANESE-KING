@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import * as wanakana from "wanakana";
 import { RotateCcw, Volume2 } from "lucide-react";
 import { VOCAB_LIST } from "@/core/content";
@@ -18,10 +18,24 @@ import { useStudyPreferences } from "@/state/study-preferences";
 export function ConjugationWorkbench() {
   const prefs = useStudyPreferences();
   const [minLesson, setMinLesson] = useState(4);
-  const [maxLesson, setMaxLesson] = useState(10);
-  const [deck, setDeck] = useState<ConjugationPrompt[]>(() =>
-    buildConjugationDeck(VOCAB_LIST, 4, 10, 15)
+  const [maxLesson, setMaxLesson] = useState(() =>
+    Math.max(4, prefs.studyPlan.currentLessonId)
   );
+  const [deck, setDeck] = useState<ConjugationPrompt[]>(() =>
+    buildConjugationDeck(VOCAB_LIST, 4, Math.max(4, prefs.studyPlan.currentLessonId), 15)
+  );
+
+  useEffect(() => {
+    const syncedMax = Math.max(4, prefs.studyPlan.currentLessonId);
+    setMaxLesson(syncedMax);
+    setDeck(buildConjugationDeck(VOCAB_LIST, Math.min(minLesson, syncedMax), syncedMax, 15));
+    setIndex(0);
+    setAnswer("");
+    setStatus("idle");
+    setScore(0);
+    setFinished(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [prefs.studyPlan.currentLessonId]);
   const [index, setIndex] = useState(0);
   const [answer, setAnswer] = useState("");
   const [status, setStatus] = useState<"idle" | "correct" | "wrong">("idle");

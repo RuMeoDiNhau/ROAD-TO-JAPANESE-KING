@@ -88,3 +88,119 @@ export function gradeWordOrder(selectedTokens: string[], expectedSentence: strin
   const expectedVariants = expandAcceptedAnswers(expectedSentence);
   return expectedVariants.includes(joined);
 }
+
+/**
+ * Levenshtein edit distance (inspired by Duolingo's LibEditDistance).
+ */
+export function levenshteinDistance(a: string, b: string): number {
+  const m = a.length;
+  const n = b.length;
+  if (m === 0) return n;
+  if (n === 0) return m;
+
+  let prev = new Array<number>(n + 1);
+  let curr = new Array<number>(n + 1);
+  for (let j = 0; j <= n; j++) prev[j] = j;
+
+  for (let i = 1; i <= m; i++) {
+    curr[0] = i;
+    const chA = a[i - 1];
+    for (let j = 1; j <= n; j++) {
+      const cost = chA === b[j - 1] ? 0 : 1;
+      curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+    }
+    const tmp = prev;
+    prev = curr;
+    curr = tmp;
+  }
+  return prev[n];
+}
+
+export interface GradeDetail {
+  isCorrect: boolean;
+  nearMiss: boolean;
+  distance: number;
+}
+
+/**
+ * Detailed fill-blank grading.
+ * Near-miss (distance === 1) only triggers when both user input and expected answer
+ * are >= 4 normalized characters, so 1–3 char particles/short words are never treated as typos.
+ * Never auto-passes near-miss: user decides whether to override.
+ */
+export function gradeFillBlankDetailed(
+  userInput: string,
+  expectedRaw: string
+): GradeDetail {
+  const normUser = normalizeJapanese(userInput);
+  const expectedVariants = expandAcceptedAnswers(expectedRaw);
+
+  if (expectedVariants.some((v) => v === "∅" || v === "ø")) {
+    const ok = EMPTY_MARKERS.has(normUser);
+    return { isCorrect: ok, nearMiss: false, distance: ok ? 0 : normUser.length };
+  }
+
+  if (expectedVariants.includes(normUser)) {
+    return { isCorrect: true, nearMiss: false, distance: 0 };
+  }
+
+  let minDistance = Infinity;
+  let nearMiss = false;
+  for (const variant of expectedVariants) {
+    if (!variant) continue;
+    const d = levenshteinDistance(normUser, variant);
+    if (d < minDistance) minDistance = d;
+    if (d === 1 && normUser.length >= 4 && variant.length >= 4) {
+      nearMiss = true;
+    }
+  }
+
+  return {
+    isCorrect: false,
+    nearMiss,
+    distance: Number.isFinite(minDistance) ? minDistance : normUser.length,
+  };
+}
+
+export function gradeVocabTypingDetailed(
+  userInput: string,
+  kana: string,
+  kanji: string
+): GradeDetail {
+  const normUser = normalizeJapanese(userInput);
+  if (!normUser) return { isCorrect: false, nearMiss: false, distance: 0 };
+
+  const accepted = new Set<string>();
+  for (const v of expandAcceptedAnswers(kana)) {
+    if (v) accepted.add(v);
+  }
+  if (kanji) {
+    for (const v of expandAcceptedAnswers(kanji)) {
+      if (v) accepted.add(v);
+    }
+  }
+  for (const base of Array.from(accepted)) {
+    accepted.add(base.replace(/^[～~—-]+|[～~—-]+$/g, ""));
+  }
+
+  if (accepted.has(normUser)) {
+    return { isCorrect: true, nearMiss: false, distance: 0 };
+  }
+
+  let minDistance = Infinity;
+  let nearMiss = false;
+  for (const variant of accepted) {
+    if (!variant) continue;
+    const d = levenshteinDistance(normUser, variant);
+    if (d < minDistance) minDistance = d;
+    if (d === 1 && normUser.length >= 4 && variant.length >= 4) {
+      nearMiss = true;
+    }
+  }
+
+  return {
+    isCorrect: false,
+    nearMiss,
+    distance: Number.isFinite(minDistance) ? minDistance : normUser.length,
+  };
+}

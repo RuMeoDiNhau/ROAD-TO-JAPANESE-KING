@@ -7,6 +7,7 @@ import {
   type Grade,
 } from "ts-fsrs";
 import type {
+  MemoryLevel,
   ReviewRating,
   SrsCardRecord,
   SrsItemType,
@@ -153,4 +154,72 @@ export function calculateStreak(dateKeys: string[], today: Date = new Date()): n
     cursor.setDate(cursor.getDate() - 1);
   }
   return streak;
+}
+
+/**
+ * 5-level memory model inspired by MochiKanji, derived directly from FSRS stability & state.
+ */
+export function getMemoryLevel(card: SrsCardRecord): MemoryLevel {
+  if (card.state === "New" || card.state === "Relearning" || card.stability < 1) {
+    return 1;
+  }
+  if (card.stability < 3) return 2;
+  if (card.stability < 10) return 3;
+  if (card.stability < 30) return 4;
+  return 5;
+}
+
+export function getMemoryDistribution(
+  cards: SrsCardRecord[]
+): Record<MemoryLevel, number> {
+  const dist: Record<MemoryLevel, number> = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+  for (const card of cards) {
+    dist[getMemoryLevel(card)] += 1;
+  }
+  return dist;
+}
+
+export interface GoldenTimeSummary {
+  dueNow: number;
+  dueWithin1h: number;
+  dueToday: number;
+  nextDueAt: string | null;
+}
+
+export function getGoldenTimeSummary(
+  cards: SrsCardRecord[],
+  now: Date = new Date()
+): GoldenTimeSummary {
+  const nowMs = now.getTime();
+  const in1hMs = nowMs + 60 * 60 * 1000;
+  const endOfToday = new Date(now);
+  endOfToday.setHours(23, 59, 59, 999);
+  const endOfTodayMs = endOfToday.getTime();
+
+  let dueNow = 0;
+  let dueWithin1h = 0;
+  let dueToday = 0;
+  let nextFutureMs: number | null = null;
+
+  for (const card of cards) {
+    const dueMs = new Date(card.due).getTime();
+    if (dueMs <= nowMs) {
+      dueNow += 1;
+      dueWithin1h += 1;
+      dueToday += 1;
+    } else {
+      if (dueMs <= in1hMs) dueWithin1h += 1;
+      if (dueMs <= endOfTodayMs) dueToday += 1;
+      if (nextFutureMs === null || dueMs < nextFutureMs) {
+        nextFutureMs = dueMs;
+      }
+    }
+  }
+
+  return {
+    dueNow,
+    dueWithin1h,
+    dueToday,
+    nextDueAt: nextFutureMs !== null ? new Date(nextFutureMs).toISOString() : null,
+  };
 }

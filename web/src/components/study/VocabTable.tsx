@@ -1,8 +1,8 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Check, Plus, Search, Trash2, Volume2 } from "lucide-react";
-import type { VocabItem } from "@/core/types";
+import { Check, Flag, Plus, Search, StickyNote, Trash2, Volume2 } from "lucide-react";
+import type { StudyNoteRecord, VocabItem } from "@/core/types";
 import { speakJapanese } from "@/core/audio-tts";
 import { getProgressRepository } from "@/core/storage/indexeddb-adapter";
 import { useStudyPreferences } from "@/state/study-preferences";
@@ -16,20 +16,82 @@ export function VocabTable({ lessonId, items }: VocabTableProps) {
   const prefs = useStudyPreferences();
   const [query, setQuery] = useState("");
   const [activeIds, setActiveIds] = useState<Set<string>>(new Set());
+  const [notesMap, setNotesMap] = useState<Map<string, StudyNoteRecord>>(new Map());
+  const [editingNoteId, setEditingNoteId] = useState<string | null>(null);
+  const [noteDraft, setNoteDraft] = useState("");
+  const [tagsDraft, setTagsDraft] = useState("");
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
 
   useEffect(() => {
     let mounted = true;
-    getProgressRepository()
-      .getAllCards()
-      .then((cards) => {
-        if (!mounted) return;
-        setActiveIds(new Set(cards.map((c) => c.cardId)));
-      });
+    const repo = getProgressRepository();
+    Promise.all([repo.getAllCards(), repo.getAllNotes()]).then(([cards, notes]) => {
+      if (!mounted) return;
+      setActiveIds(new Set(cards.map((c) => c.cardId)));
+      setNotesMap(new Map(notes.map((n) => [n.cardId, n])));
+    });
     return () => {
       mounted = false;
     };
   }, [lessonId]);
+
+  async function handleToggleFlag(item: VocabItem) {
+    const existing = notesMap.get(item.id);
+    const nextRec: StudyNoteRecord = {
+      cardId: item.id,
+      note: existing?.note ?? "",
+      flagged: !(existing?.flagged ?? false),
+      tags: existing?.tags ?? [],
+      updatedAt: new Date().toISOString(),
+    };
+    await getProgressRepository().upsertNote(nextRec);
+    setNotesMap((prev) => {
+      const next = new Map(prev);
+      if (!nextRec.note && !nextRec.flagged && nextRec.tags.length === 0) {
+        next.delete(item.id);
+      } else {
+        next.set(item.id, nextRec);
+      }
+      return next;
+    });
+  }
+
+  function openNoteEditor(item: VocabItem) {
+    if (editingNoteId === item.id) {
+      setEditingNoteId(null);
+      return;
+    }
+    const existing = notesMap.get(item.id);
+    setNoteDraft(existing?.note ?? "");
+    setTagsDraft((existing?.tags ?? []).join(", "));
+    setEditingNoteId(item.id);
+  }
+
+  async function saveInlineNote(item: VocabItem) {
+    const existing = notesMap.get(item.id);
+    const parsedTags = tagsDraft
+      .split(",")
+      .map((t) => t.trim())
+      .filter(Boolean);
+    const nextRec: StudyNoteRecord = {
+      cardId: item.id,
+      note: noteDraft.trim(),
+      flagged: existing?.flagged ?? false,
+      tags: parsedTags,
+      updatedAt: new Date().toISOString(),
+    };
+    await getProgressRepository().upsertNote(nextRec);
+    setNotesMap((prev) => {
+      const next = new Map(prev);
+      if (!nextRec.note && !nextRec.flagged && nextRec.tags.length === 0) {
+        next.delete(item.id);
+      } else {
+        next.set(item.id, nextRec);
+      }
+      return next;
+    });
+    setEditingNoteId(null);
+  }
 
   const filtered = items.filter((it) => {
     const q = query.trim().toLowerCase();
@@ -183,15 +245,17 @@ export function VocabTable({ lessonId, items }: VocabTableProps) {
               <th className="px-4 py-2.5 font-medium">Hiragana / Katakana</th>
               {prefs.showKanji && <th className="px-4 py-2.5 font-medium">Chữ Hán</th>}
               {prefs.showMeaning && <th className="px-4 py-2.5 font-medium">Nghĩa tiếng Việt</th>}
-              <th className="w-32 px-4 py-2.5 text-right font-medium">Thao tác</th>
+              <th className="w-44 px-4 py-2.5 text-right font-medium">Thao tác</th>
             </tr>
           </thead>
           <tbody>
             {filtered.map((item) => {
               const inSrs = activeIds.has(item.id);
+              const noteRec = notesMap.get(item.id);
+              const isEditing = editingNoteId === item.id;
               return (
+                <React.Fragment key={item.id}>
                 <tr
-                  key={item.id}
                   className="transition-colors duration-150"
                   style={{ borderBottom: "1px solid var(--border-hairline)" }}
                 >
@@ -202,7 +266,21 @@ export function VocabTable({ lessonId, items }: VocabTableProps) {
                     {item.stt}
                   </td>
                   <td className="font-jp px-4 py-3 text-[15px] font-medium">
-                    {item.kana}
+                    <div>{item.kana}</div>
+                    {noteRec && (noteRec.note || noteRec.tags.length > 0) && (
+                      <div className="mt-0.5 flex flex-wrap items-center gap-1.5 font-sans text-[11px]" style={{ color: "var(--text-muted)" }}>
+                        {noteRec.tags.map((t) => (
+                          <span
+                            key={t}
+                            className="rounded px-1.5 py-0.5"
+                            style={{ backgroundColor: "var(--accent-soft)", color: "var(--accent)" }}
+                          >
+                            #{t}
+                          </span>
+                        ))}
+                        {noteRec.note && <span className="truncate max-w-[240px]">{noteRec.note}</span>}
+                      </div>
+                    )}
                   </td>
                   {prefs.showKanji && (
                     <td
@@ -219,6 +297,40 @@ export function VocabTable({ lessonId, items }: VocabTableProps) {
                   )}
                   <td className="px-4 py-3 text-right">
                     <div className="inline-flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        aria-label={`Gắn cờ ${item.kana}`}
+                        title="Gắn cờ hay nhầm"
+                        onClick={() => handleToggleFlag(item)}
+                        className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-md transition-colors duration-150"
+                        style={{
+                          backgroundColor: noteRec?.flagged
+                            ? "rgba(217, 119, 6, 0.14)"
+                            : "var(--bg-raised)",
+                          color: noteRec?.flagged ? "#b45309" : "var(--text-secondary)",
+                        }}
+                      >
+                        <Flag size={13} strokeWidth={1.5} />
+                      </button>
+                      <button
+                        type="button"
+                        aria-label={`Ghi chú ${item.kana}`}
+                        title="Ghi chú & Tag cá nhân"
+                        onClick={() => openNoteEditor(item)}
+                        className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-md transition-colors duration-150"
+                        style={{
+                          backgroundColor:
+                            noteRec?.note || (noteRec?.tags.length ?? 0) > 0
+                              ? "var(--accent-soft)"
+                              : "var(--bg-raised)",
+                          color:
+                            noteRec?.note || (noteRec?.tags.length ?? 0) > 0
+                              ? "var(--accent)"
+                              : "var(--text-secondary)",
+                        }}
+                      >
+                        <StickyNote size={13} strokeWidth={1.5} />
+                      </button>
                       <button
                         type="button"
                         aria-label={`Nghe ${item.kana}`}
@@ -262,6 +374,50 @@ export function VocabTable({ lessonId, items }: VocabTableProps) {
                     </div>
                   </td>
                 </tr>
+                {isEditing && (
+                  <tr style={{ backgroundColor: "var(--bg-page)", borderBottom: "1px solid var(--border-hairline)" }}>
+                    <td colSpan={5} className="px-4 py-3">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <input
+                          type="text"
+                          value={noteDraft}
+                          onChange={(e) => setNoteDraft(e.target.value)}
+                          placeholder="Ghi chú cá nhân / mẹo nhớ..."
+                          className="h-8 min-w-[200px] flex-1 rounded-lg px-2.5 text-[13px]"
+                          style={{
+                            backgroundColor: "var(--bg-card)",
+                            color: "var(--text-primary)",
+                            border: "1px solid var(--border-hairline)",
+                          }}
+                        />
+                        <input
+                          type="text"
+                          value={tagsDraft}
+                          onChange={(e) => setTagsDraft(e.target.value)}
+                          placeholder="Tag (vd: hay-nham, bai-5)"
+                          className="h-8 w-52 rounded-lg px-2.5 text-[13px]"
+                          style={{
+                            backgroundColor: "var(--bg-card)",
+                            color: "var(--text-primary)",
+                            border: "1px solid var(--border-hairline)",
+                          }}
+                        />
+                        <button
+                          type="button"
+                          onClick={() => saveInlineNote(item)}
+                          className="h-8 cursor-pointer rounded-lg px-3 text-[12px] font-medium"
+                          style={{
+                            backgroundColor: "var(--btn-primary-bg)",
+                            color: "var(--btn-primary-text)",
+                          }}
+                        >
+                          Lưu
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                )}
+                </React.Fragment>
               );
             })}
           </tbody>
