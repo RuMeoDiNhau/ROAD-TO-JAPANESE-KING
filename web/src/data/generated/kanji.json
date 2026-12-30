@@ -1,0 +1,2914 @@
+[
+  {
+    "id": "kanji-001",
+    "stt": 1,
+    "kanjiLesson": 1,
+    "character": "一",
+    "hanViet": "NHẤT",
+    "meaning": "một",
+    "onyomi": "イチ、イツ",
+    "kunyomi": "ひと(つ)",
+    "examples": [
+      "一人で (ひとりで — một mình) [Bài 5]",
+      "一つ (ひとつ - 1 cái) [Bài 11]",
+      "一番 (いちばん - nhất) [Bài 12]"
+    ],
+    "minnaLessons": [
+      5,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "kanji-002",
+    "stt": 2,
+    "kanjiLesson": 1,
+    "character": "二",
+    "hanViet": "NHỊ",
+    "meaning": "hai",
+    "onyomi": "ニ",
+    "kunyomi": "ふた(つ)",
+    "examples": [
+      "二つ (ふたつ - 2 cái) [Bài 11]",
+      "二十歳 (はたち - 20 tuổi) [Bài 1]"
+    ],
+    "minnaLessons": [
+      1,
+      11
+    ]
+  },
+  {
+    "id": "kanji-003",
+    "stt": 3,
+    "kanjiLesson": 1,
+    "character": "三",
+    "hanViet": "TAM",
+    "meaning": "ba",
+    "onyomi": "サン",
+    "kunyomi": "みっ(つ)、み",
+    "examples": [
+      "三つ (みっつ - 3 cái) [Bài 11]"
+    ],
+    "minnaLessons": [
+      11
+    ]
+  },
+  {
+    "id": "kanji-004",
+    "stt": 4,
+    "kanjiLesson": 1,
+    "character": "四",
+    "hanViet": "TỨ",
+    "meaning": "bốn",
+    "onyomi": "シ",
+    "kunyomi": "よん、よっ(つ)、よ",
+    "examples": [
+      "四つ (よっつ - 4 cái) [Bài 11]",
+      "四月 (しがつ - tháng 4) [Bài 5]"
+    ],
+    "minnaLessons": [
+      5,
+      11
+    ]
+  },
+  {
+    "id": "kanji-005",
+    "stt": 5,
+    "kanjiLesson": 1,
+    "character": "五",
+    "hanViet": "NGŨ",
+    "meaning": "năm",
+    "onyomi": "ゴ",
+    "kunyomi": "いつ(つ)",
+    "examples": [
+      "五つ (いつつ - 5 cái) [Bài 11]"
+    ],
+    "minnaLessons": [
+      11
+    ]
+  },
+  {
+    "id": "kanji-006",
+    "stt": 6,
+    "kanjiLesson": 1,
+    "character": "六",
+    "hanViet": "LỤC",
+    "meaning": "sáu",
+    "onyomi": "ロク、ロッ",
+    "kunyomi": "むっ(つ)、むい、む",
+    "examples": [
+      "六つ (むっつ - 6 cái) [Bài 11]",
+      "六百 (ろっぴゃく - 600) [Bài 3]"
+    ],
+    "minnaLessons": [
+      3,
+      11
+    ]
+  },
+  {
+    "id": "kanji-007",
+    "stt": 7,
+    "kanjiLesson": 1,
+    "character": "七",
+    "hanViet": "THẤT",
+    "meaning": "bảy",
+    "onyomi": "シチ",
+    "kunyomi": "なな(つ)、なの",
+    "examples": [
+      "七つ (ななつ - 7 cái) [Bài 11]",
+      "七月 (しちがつ - tháng 7) [Bài 5]"
+    ],
+    "minnaLessons": [
+      5,
+      8,
+      11
+    ]
+  },
+  {
+    "id": "kanji-008",
+    "stt": 8,
+    "kanjiLesson": 1,
+    "character": "八",
+    "hanViet": "BÁT",
+    "meaning": "tám",
+    "onyomi": "ハチ、ハッ",
+    "kunyomi": "やっ(つ)、よう、や",
+    "examples": [
+      "八つ (やっつ - 8 cái) [Bài 11]",
+      "八百屋 (やおや - tiệm rau) [Bài 11]"
+    ],
+    "minnaLessons": [
+      11
+    ]
+  },
+  {
+    "id": "kanji-009",
+    "stt": 9,
+    "kanjiLesson": 1,
+    "character": "九",
+    "hanViet": "CỬU",
+    "meaning": "chín",
+    "onyomi": "キュウ、ク",
+    "kunyomi": "ここの(つ)",
+    "examples": [
+      "九つ (ここのつ - 9 cái) [Bài 11]",
+      "九月 (くがつ - tháng 9) [Bài 5]"
+    ],
+    "minnaLessons": [
+      5,
+      11
+    ]
+  },
+  {
+    "id": "kanji-010",
+    "stt": 10,
+    "kanjiLesson": 1,
+    "character": "十",
+    "hanViet": "THẬP",
+    "meaning": "mười",
+    "onyomi": "ジュウ、ジッ、ジュッ",
+    "kunyomi": "とお、と",
+    "examples": [
+      "十分 (じゅっぷん - 10 phút) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4
+    ]
+  },
+  {
+    "id": "kanji-011",
+    "stt": 11,
+    "kanjiLesson": 1,
+    "character": "百",
+    "hanViet": "BÁCH",
+    "meaning": "trăm",
+    "onyomi": "ヒャク、ビャク、ピャク",
+    "kunyomi": "—",
+    "examples": [
+      "百 (ひゃく — trăm) [Bài 3]",
+      "三百 (さんびゃく - 300) [Bài 3]",
+      "八百 (はっぴゃく - 800) [Bài 3]"
+    ],
+    "minnaLessons": [
+      3
+    ]
+  },
+  {
+    "id": "kanji-012",
+    "stt": 12,
+    "kanjiLesson": 1,
+    "character": "千",
+    "hanViet": "THIÊN",
+    "meaning": "nghìn",
+    "onyomi": "セン、ゼン",
+    "kunyomi": "ち",
+    "examples": [
+      "千 (せん — nghìn) [Bài 3]",
+      "三千 (さんぜん - 3.000) [Bài 3]",
+      "八千 (はっせん - 8.000) [Bài 3]"
+    ],
+    "minnaLessons": [
+      3,
+      10
+    ]
+  },
+  {
+    "id": "kanji-013",
+    "stt": 13,
+    "kanjiLesson": 1,
+    "character": "万",
+    "hanViet": "VẠN",
+    "meaning": "mười nghìn",
+    "onyomi": "マン、バン",
+    "kunyomi": "—",
+    "examples": [
+      "万 (まん — vạn (mười nghìn)) [Bài 3]",
+      "一万 (いちまん - 10.000) [Bài 3]"
+    ],
+    "minnaLessons": [
+      3
+    ]
+  },
+  {
+    "id": "kanji-014",
+    "stt": 14,
+    "kanjiLesson": 1,
+    "character": "円",
+    "hanViet": "VIÊN",
+    "meaning": "tiền Yên / hình tròn",
+    "onyomi": "エン",
+    "kunyomi": "まる(い)",
+    "examples": [
+      "—円 (—えん — — yên) [Bài 3]",
+      "丸い (まるい - tròn) [Bài 16]"
+    ],
+    "minnaLessons": [
+      3,
+      16
+    ]
+  },
+  {
+    "id": "kanji-015",
+    "stt": 15,
+    "kanjiLesson": 1,
+    "character": "口",
+    "hanViet": "KHẨU",
+    "meaning": "miệng / cửa",
+    "onyomi": "コウ、ク",
+    "kunyomi": "くち、ぐち",
+    "examples": [
+      "入り口 (いりぐち - lối vào) [Bài 15]",
+      "出口 (でぐち - lối ra) [Bài 15]"
+    ],
+    "minnaLessons": [
+      15
+    ]
+  },
+  {
+    "id": "kanji-016",
+    "stt": 16,
+    "kanjiLesson": 1,
+    "character": "目",
+    "hanViet": "MỤC",
+    "meaning": "mắt / thứ tự",
+    "onyomi": "モク、ボク",
+    "kunyomi": "め、ま",
+    "examples": [
+      "目 (め - mắt) [Bài 16]",
+      "～番目 (～ばんめ - thứ ~) [Bài 11]"
+    ],
+    "minnaLessons": [
+      10,
+      11,
+      16
+    ]
+  },
+  {
+    "id": "kanji-017",
+    "stt": 17,
+    "kanjiLesson": 2,
+    "character": "日",
+    "hanViet": "NHẬT",
+    "meaning": "ngày / mặt trời",
+    "onyomi": "ニチ、ニッ、ジツ",
+    "kunyomi": "び、か、ひ",
+    "examples": [
+      "日本 (にほん — Nhật Bản) [Bài 1]",
+      "日本語 (にほんご — tiếng Nhật) [Bài 2]",
+      "毎日 (まいにち — hàng ngày, mỗi ngày) [Bài 4]"
+    ],
+    "minnaLessons": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "kanji-018",
+    "stt": 18,
+    "kanjiLesson": 2,
+    "character": "月",
+    "hanViet": "NGUYỆT",
+    "meaning": "tháng / mặt trăng",
+    "onyomi": "ガツ、ゲツ",
+    "kunyomi": "つき",
+    "examples": [
+      "月曜日 (げつようび — thứ hai) [Bài 4]",
+      "先月 (せんげつ — tháng trước) [Bài 5]",
+      "今月 (こんげつ — tháng này) [Bài 5]",
+      "一か月 (いっかげつ - 1 tháng) [Bài 11]"
+    ],
+    "minnaLessons": [
+      4,
+      5,
+      11
+    ]
+  },
+  {
+    "id": "kanji-019",
+    "stt": 19,
+    "kanjiLesson": 2,
+    "character": "火",
+    "hanViet": "HỎA",
+    "meaning": "lửa",
+    "onyomi": "カ",
+    "kunyomi": "ひ、び、ほ",
+    "examples": [
+      "火曜日 (かようび — thứ ba) [Bài 4]",
+      "火事 (かじ - hỏa hoạn) [Bài 20]"
+    ],
+    "minnaLessons": [
+      4,
+      20
+    ]
+  },
+  {
+    "id": "kanji-020",
+    "stt": 20,
+    "kanjiLesson": 2,
+    "character": "水",
+    "hanViet": "THỦY",
+    "meaning": "nước",
+    "onyomi": "スイ",
+    "kunyomi": "みず",
+    "examples": [
+      "水曜日 (すいようび — thứ tư) [Bài 4]",
+      "水 (みず — nước) [Bài 6]",
+      "水泳 (すいえい - bơi lội) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "kanji-021",
+    "stt": 21,
+    "kanjiLesson": 2,
+    "character": "木",
+    "hanViet": "MỘC",
+    "meaning": "cây / gỗ",
+    "onyomi": "モク、ボク",
+    "kunyomi": "き、こ",
+    "examples": [
+      "木曜日 (もくようび — thứ năm) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4,
+      10
+    ]
+  },
+  {
+    "id": "kanji-022",
+    "stt": 22,
+    "kanjiLesson": 2,
+    "character": "金",
+    "hanViet": "KIM",
+    "meaning": "vàng / tiền",
+    "onyomi": "キン、コン",
+    "kunyomi": "かね、かな",
+    "examples": [
+      "金曜日 (きんようび — thứ sáu) [Bài 4]",
+      "お金 (おかね — tiền) [Bài 7]",
+      "お金持ち (おかねもち - người giàu) [Bài 16]"
+    ],
+    "minnaLessons": [
+      4,
+      7,
+      8,
+      9,
+      16
+    ]
+  },
+  {
+    "id": "kanji-023",
+    "stt": 23,
+    "kanjiLesson": 2,
+    "character": "土",
+    "hanViet": "THỔ",
+    "meaning": "đất",
+    "onyomi": "ド、ト",
+    "kunyomi": "つち",
+    "examples": [
+      "土曜日 (どようび — thứ bảy) [Bài 4]",
+      "お土産 (おみやげ — quà lưu niệm) [Bài 7]"
+    ],
+    "minnaLessons": [
+      4,
+      7
+    ]
+  },
+  {
+    "id": "kanji-024",
+    "stt": 24,
+    "kanjiLesson": 2,
+    "character": "曜",
+    "hanViet": "DIỆU",
+    "meaning": "ngày trong tuần",
+    "onyomi": "ヨウ",
+    "kunyomi": "—",
+    "examples": [
+      "月曜日 (げつようび — thứ hai) [Bài 4]",
+      "火曜日 (かようび — thứ ba) [Bài 4]",
+      "水曜日 (すいようび — thứ tư) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4
+    ]
+  },
+  {
+    "id": "kanji-025",
+    "stt": 25,
+    "kanjiLesson": 2,
+    "character": "本",
+    "hanViet": "BẢN",
+    "meaning": "sách / gốc / Nhật",
+    "onyomi": "ホン、ボン、ポン",
+    "kunyomi": "もと",
+    "examples": [
+      "日本 (にほん — Nhật Bản) [Bài 1]",
+      "本 (ほん — sách) [Bài 2]",
+      "日本語 (にほんご — tiếng Nhật) [Bài 2]",
+      "一本 (いっぽん - 1 cái dài) [Bài 11]"
+    ],
+    "minnaLessons": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "kanji-026",
+    "stt": 26,
+    "kanjiLesson": 2,
+    "character": "人",
+    "hanViet": "NHÂN",
+    "meaning": "người",
+    "onyomi": "ジン、ニン",
+    "kunyomi": "ひと",
+    "examples": [
+      "あの人 (あのひと — người kia, người đó) [Bài 1]",
+      "～人 (～じん — người (nước) ～) [Bài 1]",
+      "人 (ひと — người) [Bài 5]",
+      "外国人 (がいこくじん - người nước ngoài) [Bài 11]"
+    ],
+    "minnaLessons": [
+      1,
+      5,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "kanji-027",
+    "stt": 27,
+    "kanjiLesson": 2,
+    "character": "今",
+    "hanViet": "KIM",
+    "meaning": "hiện tại / bây giờ",
+    "onyomi": "コン、キン",
+    "kunyomi": "いま",
+    "examples": [
+      "今 (いま — bây giờ) [Bài 4]",
+      "今晩 (こんばん — tối nay) [Bài 4]",
+      "今週 (こんしゅう — tuần này) [Bài 5]",
+      "今度 (こんど - lần tới) [Bài 9]"
+    ],
+    "minnaLessons": [
+      4,
+      5,
+      9
+    ]
+  },
+  {
+    "id": "kanji-028",
+    "stt": 28,
+    "kanjiLesson": 2,
+    "character": "寺",
+    "hanViet": "TỰ",
+    "meaning": "chùa",
+    "onyomi": "ジ",
+    "kunyomi": "てら、でら",
+    "examples": [
+      "お寺 (おてら — chùa) [Bài 7]"
+    ],
+    "minnaLessons": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "kanji-029",
+    "stt": 29,
+    "kanjiLesson": 2,
+    "character": "時",
+    "hanViet": "THỜI",
+    "meaning": "giờ / thời gian",
+    "onyomi": "ジ",
+    "kunyomi": "とき",
+    "examples": [
+      "時計 (とけい — đồng hồ) [Bài 2]",
+      "—時 (—じ — — giờ) [Bài 4]",
+      "何時 (なんじ — mấy giờ) [Bài 4]",
+      "時間 (じかん - thời gian) [Bài 11]"
+    ],
+    "minnaLessons": [
+      2,
+      4,
+      6,
+      8,
+      9,
+      11
+    ]
+  },
+  {
+    "id": "kanji-030",
+    "stt": 30,
+    "kanjiLesson": 2,
+    "character": "半",
+    "hanViet": "BÁN",
+    "meaning": "một nửa / rưỡi",
+    "onyomi": "ハン",
+    "kunyomi": "なか(ば)",
+    "examples": [
+      "半 (はん — rưỡi, nửa) [Bài 4]",
+      "半分 (はんぶん - một nửa) [Bài 19]"
+    ],
+    "minnaLessons": [
+      4,
+      19
+    ]
+  },
+  {
+    "id": "kanji-031",
+    "stt": 31,
+    "kanjiLesson": 2,
+    "character": "刀",
+    "hanViet": "ĐAO",
+    "meaning": "thanh kiếm / dao",
+    "onyomi": "トウ",
+    "kunyomi": "かたな",
+    "examples": [
+      "刀 (かたな - kiếm Nhật) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-032",
+    "stt": 32,
+    "kanjiLesson": 2,
+    "character": "分",
+    "hanViet": "PHÂN",
+    "meaning": "phút / chia / hiểu",
+    "onyomi": "フン、プン、ブン",
+    "kunyomi": "わ(かる)",
+    "examples": [
+      "—分 (—ふん（—ぷん） — — phút) [Bài 4]",
+      "何分 (なんぷん — mấy phút) [Bài 4]",
+      "分かります (わかります - hiểu) [Bài 9]",
+      "半分 (はんぶん - một nửa) [Bài 19]"
+    ],
+    "minnaLessons": [
+      4,
+      9,
+      19
+    ]
+  },
+  {
+    "id": "kanji-033",
+    "stt": 33,
+    "kanjiLesson": 3,
+    "character": "上",
+    "hanViet": "THƯỢNG",
+    "meaning": "trên / giỏi",
+    "onyomi": "ジョウ、ショウ",
+    "kunyomi": "うえ、あ(げる)、うわ、かみ、のぼ(る)",
+    "examples": [
+      "上 (うえ - trên) [Bài 10]",
+      "上手な (じょうずな - giỏi) [Bài 9]"
+    ],
+    "minnaLessons": [
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "kanji-034",
+    "stt": 34,
+    "kanjiLesson": 3,
+    "character": "下",
+    "hanViet": "HẠ",
+    "meaning": "dưới / kém",
+    "onyomi": "カ、ゲ",
+    "kunyomi": "した、さ(げる)、くだ(さる)、お(ろす)、しも、もと",
+    "examples": [
+      "地下 (ちか — tầng hầm, dưới mặt đất) [Bài 3]",
+      "地下鉄 (ちかてつ — tàu điện ngầm) [Bài 5]",
+      "下手な (へたな - kém) [Bài 9]"
+    ],
+    "minnaLessons": [
+      3,
+      5,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "kanji-035",
+    "stt": 35,
+    "kanjiLesson": 3,
+    "character": "中",
+    "hanViet": "TRUNG",
+    "meaning": "giữa / bên trong",
+    "onyomi": "チュウ、ジュウ",
+    "kunyomi": "なか",
+    "examples": [
+      "中国 (ちゅうごく — Trung Quốc) [Bài 1]",
+      "～中 (～じゅう - suốt ~) [Bài 12]"
+    ],
+    "minnaLessons": [
+      1,
+      10,
+      12
+    ]
+  },
+  {
+    "id": "kanji-036",
+    "stt": 36,
+    "kanjiLesson": 3,
+    "character": "外",
+    "hanViet": "NGOẠI",
+    "meaning": "bên ngoài",
+    "onyomi": "ガイ、ゲ",
+    "kunyomi": "そと、ほか、はず(す)",
+    "examples": [
+      "外 (そと - bên ngoài) [Bài 10]",
+      "外国 (がいこく - nước ngoài) [Bài 11]"
+    ],
+    "minnaLessons": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "kanji-037",
+    "stt": 37,
+    "kanjiLesson": 3,
+    "character": "右",
+    "hanViet": "HỮU",
+    "meaning": "bên phải",
+    "onyomi": "ユウ、ウ",
+    "kunyomi": "みぎ",
+    "examples": [
+      "右 (みぎ - bên phải) [Bài 14]"
+    ],
+    "minnaLessons": [
+      10,
+      14
+    ]
+  },
+  {
+    "id": "kanji-038",
+    "stt": 38,
+    "kanjiLesson": 3,
+    "character": "工",
+    "hanViet": "CÔNG",
+    "meaning": "công nghiệp / thợ",
+    "onyomi": "コウ、ク",
+    "kunyomi": "—",
+    "examples": [
+      "工場 (こうじょう - nhà máy) [Bài 16]",
+      "工事 (こうじ - thi công) [Bài 23]"
+    ],
+    "minnaLessons": [
+      16,
+      23
+    ]
+  },
+  {
+    "id": "kanji-039",
+    "stt": 39,
+    "kanjiLesson": 3,
+    "character": "左",
+    "hanViet": "TẢ",
+    "meaning": "bên trái",
+    "onyomi": "サ",
+    "kunyomi": "ひだり",
+    "examples": [
+      "左 (ひだり - bên trái) [Bài 14]"
+    ],
+    "minnaLessons": [
+      10,
+      14
+    ]
+  },
+  {
+    "id": "kanji-040",
+    "stt": 40,
+    "kanjiLesson": 3,
+    "character": "前",
+    "hanViet": "TIỀN",
+    "meaning": "trước",
+    "onyomi": "ゼン",
+    "kunyomi": "まえ",
+    "examples": [
+      "お名前は？ (おなまえは？ — Tên anh/chị là gì?) [Bài 1]",
+      "午前 (ごぜん — trước mười hai giờ trưa, sáng) [Bài 4]",
+      "～年前 (～ねんまえ - ~ năm trước) [Bài 18]"
+    ],
+    "minnaLessons": [
+      1,
+      4,
+      10,
+      18
+    ]
+  },
+  {
+    "id": "kanji-041",
+    "stt": 41,
+    "kanjiLesson": 3,
+    "character": "後",
+    "hanViet": "HẬU",
+    "meaning": "sau",
+    "onyomi": "ゴ、コウ",
+    "kunyomi": "うし(ろ)、あと、のち、おく(れる)",
+    "examples": [
+      "午後 (ごご — sau mười hai giờ trưa, chiều) [Bài 4]",
+      "後ろ (うしろ - phía sau) [Bài 10]",
+      "後で (あとで - sau đó) [Bài 14]"
+    ],
+    "minnaLessons": [
+      4,
+      10,
+      14
+    ]
+  },
+  {
+    "id": "kanji-042",
+    "stt": 42,
+    "kanjiLesson": 3,
+    "character": "午",
+    "hanViet": "NGỌ",
+    "meaning": "12 giờ trưa",
+    "onyomi": "ゴ",
+    "kunyomi": "—",
+    "examples": [
+      "午前 (ごぜん — trước mười hai giờ trưa, sáng) [Bài 4]",
+      "午後 (ごご — sau mười hai giờ trưa, chiều) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4
+    ]
+  },
+  {
+    "id": "kanji-043",
+    "stt": 43,
+    "kanjiLesson": 3,
+    "character": "門",
+    "hanViet": "MÔN",
+    "meaning": "cổng",
+    "onyomi": "モン",
+    "kunyomi": "かど",
+    "examples": [
+      "門 (もん - cổng) [Bài 10]",
+      "専門 (せんもん - chuyên môn) [Bài 20]"
+    ],
+    "minnaLessons": [
+      10,
+      20
+    ]
+  },
+  {
+    "id": "kanji-044",
+    "stt": 44,
+    "kanjiLesson": 3,
+    "character": "間",
+    "hanViet": "GIAN",
+    "meaning": "giữa / khoảng",
+    "onyomi": "カン、ゲン、ケン",
+    "kunyomi": "あいだ、ま",
+    "examples": [
+      "間 (あいだ - ở giữa) [Bài 10]",
+      "間に合います (まにあいます - kịp giờ) [Bài 18]"
+    ],
+    "minnaLessons": [
+      9,
+      10,
+      18
+    ]
+  },
+  {
+    "id": "kanji-045",
+    "stt": 45,
+    "kanjiLesson": 3,
+    "character": "東",
+    "hanViet": "ĐÔNG",
+    "meaning": "phía Đông",
+    "onyomi": "トウ",
+    "kunyomi": "ひがし",
+    "examples": [
+      "東 (ひがし - phía Đông) [Bài 10]",
+      "東京 (とうきょう - Tokyo) [Bài 1]"
+    ],
+    "minnaLessons": [
+      1,
+      10
+    ]
+  },
+  {
+    "id": "kanji-046",
+    "stt": 46,
+    "kanjiLesson": 3,
+    "character": "西",
+    "hanViet": "TÂY",
+    "meaning": "phía Tây",
+    "onyomi": "セイ、サイ、ザイ",
+    "kunyomi": "にし",
+    "examples": [
+      "西 (にし - phía Tây) [Bài 10]",
+      "関西 (かんさい - vùng Kansai) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      10
+    ]
+  },
+  {
+    "id": "kanji-047",
+    "stt": 47,
+    "kanjiLesson": 3,
+    "character": "南",
+    "hanViet": "NAM",
+    "meaning": "phía Nam",
+    "onyomi": "ナン、ナ",
+    "kunyomi": "みなみ",
+    "examples": [
+      "南 (みなみ - phía Nam) [Bài 10]",
+      "東南アジア (とうなんアジア - Đông Nam Á) [Bài 20]"
+    ],
+    "minnaLessons": [
+      10,
+      20
+    ]
+  },
+  {
+    "id": "kanji-048",
+    "stt": 48,
+    "kanjiLesson": 3,
+    "character": "北",
+    "hanViet": "BẮC",
+    "meaning": "phía Bắc",
+    "onyomi": "ホク、ホッ、ボク",
+    "kunyomi": "きた",
+    "examples": [
+      "北 (きた - phía Bắc) [Bài 10]",
+      "北海道 (ほっかいどう - Hokkaido) [Bài 12]"
+    ],
+    "minnaLessons": [
+      10,
+      12
+    ]
+  },
+  {
+    "id": "kanji-049",
+    "stt": 49,
+    "kanjiLesson": 4,
+    "character": "田",
+    "hanViet": "ĐIỀN",
+    "meaning": "ruộng lúa",
+    "onyomi": "デン",
+    "kunyomi": "た、だ",
+    "examples": [
+      "田舎 (いなか — quê hương, nông thôn) [Bài 7]",
+      "田中さん (たなかさん - anh/chị Tanaka) [Bài 1]",
+      "山田さん (やまださん - anh/chị Yamada) [Bài 1]"
+    ],
+    "minnaLessons": [
+      1,
+      7
+    ]
+  },
+  {
+    "id": "kanji-050",
+    "stt": 50,
+    "kanjiLesson": 4,
+    "character": "力",
+    "hanViet": "LỰC",
+    "meaning": "sức mạnh",
+    "onyomi": "リョク、リキ",
+    "kunyomi": "ちから",
+    "examples": [
+      "力 (ちから - sức mạnh) [Bài 18]"
+    ],
+    "minnaLessons": [
+      18
+    ]
+  },
+  {
+    "id": "kanji-051",
+    "stt": 51,
+    "kanjiLesson": 4,
+    "character": "男",
+    "hanViet": "NAM",
+    "meaning": "đàn ông / con trai",
+    "onyomi": "ダン、ナン",
+    "kunyomi": "おとこ",
+    "examples": [
+      "男の人 (おとこのひと - người đàn ông) [Bài 10]",
+      "男の子 (おとこのこ - bé trai) [Bài 10]"
+    ],
+    "minnaLessons": [
+      10
+    ]
+  },
+  {
+    "id": "kanji-052",
+    "stt": 52,
+    "kanjiLesson": 4,
+    "character": "女",
+    "hanViet": "NỮ",
+    "meaning": "phụ nữ / con gái",
+    "onyomi": "ジョ、ニョウ、ニョ",
+    "kunyomi": "おんな、め",
+    "examples": [
+      "彼女 (かのじょ — cô ấy, bạn gái) [Bài 5]",
+      "女の人 (おんなのひと - người phụ nữ) [Bài 10]",
+      "女の子 (おんなのこ - bé gái) [Bài 10]"
+    ],
+    "minnaLessons": [
+      5,
+      10
+    ]
+  },
+  {
+    "id": "kanji-053",
+    "stt": 53,
+    "kanjiLesson": 4,
+    "character": "子",
+    "hanViet": "TỬ",
+    "meaning": "con / đứa trẻ",
+    "onyomi": "シ、ス",
+    "kunyomi": "こ",
+    "examples": [
+      "甲子園 (こうしえん — một thị trấn ở Hyogo (nơi có sân vận động Koshien)) [Bài 5]",
+      "子ども (こども - trẻ em) [Bài 9]",
+      "女の子 (おんなのこ - bé gái) [Bài 10]"
+    ],
+    "minnaLessons": [
+      5,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "kanji-054",
+    "stt": 54,
+    "kanjiLesson": 4,
+    "character": "学",
+    "hanViet": "HỌC",
+    "meaning": "học tập",
+    "onyomi": "ガク、ガッ",
+    "kunyomi": "まな(ぶ)",
+    "examples": [
+      "学生 (がくせい — học sinh, sinh viên) [Bài 1]",
+      "大学 (だいがく — đại học, trường đại học) [Bài 1]",
+      "学校 (がっこう — trường học) [Bài 5]",
+      "小学校 (しょうがっこう - tiểu học) [Bài 16]"
+    ],
+    "minnaLessons": [
+      1,
+      5,
+      16
+    ]
+  },
+  {
+    "id": "kanji-055",
+    "stt": 55,
+    "kanjiLesson": 4,
+    "character": "生",
+    "hanViet": "SINH",
+    "meaning": "sống / sinh ra",
+    "onyomi": "セイ、ジョウ、ショウ",
+    "kunyomi": "う(まれる)、い(きる)、は(える)、なま、き",
+    "examples": [
+      "先生 (せんせい — thầy, cô giáo (không dùng cho nghề của mình)) [Bài 1]",
+      "学生 (がくせい — học sinh, sinh viên) [Bài 1]",
+      "誕生日 (たんじょうび — sinh nhật) [Bài 5]",
+      "生まれます (うまれます - sinh ra) [Bài 11]"
+    ],
+    "minnaLessons": [
+      1,
+      5,
+      8,
+      11
+    ]
+  },
+  {
+    "id": "kanji-056",
+    "stt": 56,
+    "kanjiLesson": 4,
+    "character": "先",
+    "hanViet": "TIÊN",
+    "meaning": "trước",
+    "onyomi": "セン",
+    "kunyomi": "さき",
+    "examples": [
+      "先生 (せんせい — thầy, cô giáo (không dùng cho nghề của mình)) [Bài 1]",
+      "先週 (せんしゅう — tuần trước) [Bài 5]",
+      "先月 (せんげつ — tháng trước) [Bài 5]",
+      "先輩 (せんぱい - tiền bối) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      1,
+      5
+    ]
+  },
+  {
+    "id": "kanji-057",
+    "stt": 57,
+    "kanjiLesson": 4,
+    "character": "何",
+    "hanViet": "HÀ",
+    "meaning": "cái gì",
+    "onyomi": "カ",
+    "kunyomi": "なに、なん",
+    "examples": [
+      "何歳 (なんさい（おいくつ） — mấy tuổi, bao nhiêu tuổi) [Bài 1]",
+      "何 (なん — cái gì) [Bài 2]",
+      "何階 (なんがい — tầng mấy) [Bài 3]",
+      "何か (なにか - cái gì đó) [Bài 6]"
+    ],
+    "minnaLessons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10
+    ]
+  },
+  {
+    "id": "kanji-058",
+    "stt": 58,
+    "kanjiLesson": 4,
+    "character": "父",
+    "hanViet": "PHỤ",
+    "meaning": "bố",
+    "onyomi": "フ",
+    "kunyomi": "ちち",
+    "examples": [
+      "父 (ちち — bố (của mình)) [Bài 7]",
+      "お父さん (おとうさん — bố (của người khác / gọi bố)) [Bài 7]",
+      "父母 (ふぼ - bố mẹ) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      7
+    ]
+  },
+  {
+    "id": "kanji-059",
+    "stt": 59,
+    "kanjiLesson": 4,
+    "character": "母",
+    "hanViet": "MẪU",
+    "meaning": "mẹ",
+    "onyomi": "ボ",
+    "kunyomi": "はは",
+    "examples": [
+      "母 (はは — mẹ (của mình)) [Bài 7]",
+      "お母さん (おかあさん — mẹ (của người khác / gọi mẹ)) [Bài 7]",
+      "祖母 (そぼ - bà) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      7
+    ]
+  },
+  {
+    "id": "kanji-060",
+    "stt": 60,
+    "kanjiLesson": 4,
+    "character": "年",
+    "hanViet": "NIÊN",
+    "meaning": "năm",
+    "onyomi": "ネン",
+    "kunyomi": "とし",
+    "examples": [
+      "去年 (きょねん — năm ngoái) [Bài 5]",
+      "今年 (ことし — năm nay) [Bài 5]",
+      "来年 (らいねん — sang năm, năm sau) [Bài 5]",
+      "一年 (いちねん - 1 năm) [Bài 11]"
+    ],
+    "minnaLessons": [
+      5,
+      11
+    ]
+  },
+  {
+    "id": "kanji-061",
+    "stt": 61,
+    "kanjiLesson": 4,
+    "character": "去",
+    "hanViet": "KHỨ",
+    "meaning": "quá khứ / rời đi",
+    "onyomi": "キョ、コ",
+    "kunyomi": "さ(る)",
+    "examples": [
+      "去年 (きょねん — năm ngoái) [Bài 5]",
+      "過去 (かこ - quá khứ) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      5
+    ]
+  },
+  {
+    "id": "kanji-062",
+    "stt": 62,
+    "kanjiLesson": 4,
+    "character": "毎",
+    "hanViet": "MỖI",
+    "meaning": "mỗi / hằng",
+    "onyomi": "マイ",
+    "kunyomi": "—",
+    "examples": [
+      "毎朝 (まいあさ — hàng sáng, mỗi sáng) [Bài 4]",
+      "毎晩 (まいばん — hàng tối, mỗi tối) [Bài 4]",
+      "毎日 (まいにち — hàng ngày, mỗi ngày) [Bài 4]",
+      "毎週 (まいしゅう - mỗi tuần) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4
+    ]
+  },
+  {
+    "id": "kanji-063",
+    "stt": 63,
+    "kanjiLesson": 4,
+    "character": "王",
+    "hanViet": "VƯƠNG",
+    "meaning": "vua",
+    "onyomi": "オウ",
+    "kunyomi": "—",
+    "examples": [
+      "王様 (おうさま - đức vua) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-064",
+    "stt": 64,
+    "kanjiLesson": 4,
+    "character": "国",
+    "hanViet": "QUỐC",
+    "meaning": "đất nước",
+    "onyomi": "コク、ゴク、コッ",
+    "kunyomi": "くに",
+    "examples": [
+      "韓国 (かんこく — Hàn Quốc) [Bài 1]",
+      "中国 (ちゅうごく — Trung Quốc) [Bài 1]",
+      "［お］国 (［お］くに — đất nước (của anh/chị)) [Bài 3]",
+      "外国 (がいこく - nước ngoài) [Bài 11]"
+    ],
+    "minnaLessons": [
+      1,
+      3,
+      11
+    ]
+  },
+  {
+    "id": "kanji-065",
+    "stt": 65,
+    "kanjiLesson": 5,
+    "character": "見",
+    "hanViet": "KIẾN",
+    "meaning": "xem / nhìn",
+    "onyomi": "ケン",
+    "kunyomi": "み(る)",
+    "examples": [
+      "［～を］見せてください。 (［～を］みせてください。 — Cho tôi xem [～].) [Bài 3]",
+      "伏見 (ふしみ — một khu phố ở Kyoto) [Bài 5]",
+      "見ます (みます — xem, nhìn, trông) [Bài 6]",
+      "見せます (みせます - cho xem) [Bài 14]"
+    ],
+    "minnaLessons": [
+      3,
+      5,
+      6,
+      14
+    ]
+  },
+  {
+    "id": "kanji-066",
+    "stt": 66,
+    "kanjiLesson": 5,
+    "character": "行",
+    "hanViet": "HÀNH",
+    "meaning": "đi / tổ chức",
+    "onyomi": "コウ、ギョウ、アン",
+    "kunyomi": "い(く)、ゆ(く)、おこな(う)",
+    "examples": [
+      "銀行員 (ぎんこういん — nhân viên ngân hàng) [Bài 1]",
+      "銀行 (ぎんこう — ngân hàng) [Bài 4]",
+      "行きます (いきます — đi) [Bài 5]",
+      "旅行 (りょこう - du lịch) [Bài 7]"
+    ],
+    "minnaLessons": [
+      1,
+      4,
+      5,
+      7
+    ]
+  },
+  {
+    "id": "kanji-067",
+    "stt": 67,
+    "kanjiLesson": 5,
+    "character": "米",
+    "hanViet": "MỄ",
+    "meaning": "gạo / nước Mỹ",
+    "onyomi": "ベイ、マイ",
+    "kunyomi": "こめ",
+    "examples": [
+      "お米 (おこめ - gạo) *(I Love Kanji)*",
+      "米国 (べいこく - nước Mỹ) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-068",
+    "stt": 68,
+    "kanjiLesson": 5,
+    "character": "来",
+    "hanViet": "LAI",
+    "meaning": "đến / tới",
+    "onyomi": "ライ",
+    "kunyomi": "く(る)、き(ます)、きた(る)",
+    "examples": [
+      "～から来ました。 (～からきました。 — (Tôi) đến từ ～) [Bài 1]",
+      "来ます (きます — đến) [Bài 5]",
+      "来週 (らいしゅう — tuần sau) [Bài 5]",
+      "来月 (らいげつ - tháng sau) [Bài 5]"
+    ],
+    "minnaLessons": [
+      1,
+      5
+    ]
+  },
+  {
+    "id": "kanji-069",
+    "stt": 69,
+    "kanjiLesson": 5,
+    "character": "良",
+    "hanViet": "LƯƠNG",
+    "meaning": "tốt",
+    "onyomi": "リョウ",
+    "kunyomi": "よ(い)、い(い)",
+    "examples": [
+      "いい／良い (よい - tốt) [Bài 8]",
+      "奈良 (なら - tỉnh Nara) [Bài 12]"
+    ],
+    "minnaLessons": [
+      8,
+      12
+    ]
+  },
+  {
+    "id": "kanji-070",
+    "stt": 70,
+    "kanjiLesson": 5,
+    "character": "食",
+    "hanViet": "THỰC",
+    "meaning": "ăn",
+    "onyomi": "ショク、ジキ",
+    "kunyomi": "た(べる)、く(う)",
+    "examples": [
+      "食堂 (しょくどう — nhà ăn) [Bài 3]",
+      "食べます (たべます — ăn) [Bài 6]",
+      "食べ物 (たべもの - đồ ăn) [Bài 8]",
+      "食事します (しょくじします - dùng bữa) [Bài 13]"
+    ],
+    "minnaLessons": [
+      3,
+      6,
+      8,
+      13
+    ]
+  },
+  {
+    "id": "kanji-071",
+    "stt": 71,
+    "kanjiLesson": 5,
+    "character": "飲",
+    "hanViet": "ẨM",
+    "meaning": "uống",
+    "onyomi": "イン",
+    "kunyomi": "の(む)",
+    "examples": [
+      "飲みます (のみます — uống) [Bài 6]",
+      "飲み物 (のみもの - đồ uống) [Bài 8]",
+      "飲み薬 (のみぐすり - thuốc uống) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      6,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "kanji-072",
+    "stt": 72,
+    "kanjiLesson": 5,
+    "character": "会",
+    "hanViet": "HỘI",
+    "meaning": "gặp gỡ / công ty",
+    "onyomi": "カイ、エ",
+    "kunyomi": "あ(う)",
+    "examples": [
+      "会社員 (かいしゃいん — nhân viên công ty) [Bài 1]",
+      "会議室 (かいぎしつ — phòng họp) [Bài 3]",
+      "会社 (かいしゃ — công ty) [Bài 3]",
+      "会話 (かいわ - hội thoại) [Bài 18]"
+    ],
+    "minnaLessons": [
+      1,
+      3,
+      6,
+      18
+    ]
+  },
+  {
+    "id": "kanji-073",
+    "stt": 73,
+    "kanjiLesson": 5,
+    "character": "耳",
+    "hanViet": "NHĨ",
+    "meaning": "tai",
+    "onyomi": "ジ",
+    "kunyomi": "みみ",
+    "examples": [
+      "耳 (みみ - tai) [Bài 16]"
+    ],
+    "minnaLessons": [
+      16
+    ]
+  },
+  {
+    "id": "kanji-074",
+    "stt": 74,
+    "kanjiLesson": 5,
+    "character": "聞",
+    "hanViet": "VĂN",
+    "meaning": "nghe / hỏi",
+    "onyomi": "ブン、モン",
+    "kunyomi": "き(く)",
+    "examples": [
+      "新聞 (しんぶん — báo) [Bài 2]",
+      "聞きます (ききます — nghe) [Bài 6]"
+    ],
+    "minnaLessons": [
+      2,
+      6
+    ]
+  },
+  {
+    "id": "kanji-075",
+    "stt": 75,
+    "kanjiLesson": 5,
+    "character": "言",
+    "hanViet": "NGÔN",
+    "meaning": "nói / lời",
+    "onyomi": "ゴン、ゲン",
+    "kunyomi": "い(う)、こと",
+    "examples": [
+      "言います (いいます - nói) [Bài 21]",
+      "言葉 (ことば - từ vựng/ngôn ngữ) [Bài 18]"
+    ],
+    "minnaLessons": [
+      18,
+      21
+    ]
+  },
+  {
+    "id": "kanji-076",
+    "stt": 76,
+    "kanjiLesson": 5,
+    "character": "話",
+    "hanViet": "THOẠI",
+    "meaning": "nói chuyện",
+    "onyomi": "ワ",
+    "kunyomi": "はな(す)、はなし",
+    "examples": [
+      "これからお世話になります。 (これからおせわになります。 — Từ nay rất mong nhận được sự giúp đỡ của anh/chị.) [Bài 2]",
+      "電話 (でんわ — máy điện thoại, điện thoại) [Bài 3]",
+      "話します (はなします - nói chuyện) [Bài 14]"
+    ],
+    "minnaLessons": [
+      2,
+      3,
+      14
+    ]
+  },
+  {
+    "id": "kanji-077",
+    "stt": 77,
+    "kanjiLesson": 5,
+    "character": "立",
+    "hanViet": "LẬP",
+    "meaning": "đứng",
+    "onyomi": "リツ、リッ、リュウ",
+    "kunyomi": "た(つ)",
+    "examples": [
+      "立ちます (たちます - đứng) [Bài 14]",
+      "役に立ちます (やくにたちます - có ích) [Bài 21]"
+    ],
+    "minnaLessons": [
+      14,
+      21
+    ]
+  },
+  {
+    "id": "kanji-078",
+    "stt": 78,
+    "kanjiLesson": 5,
+    "character": "待",
+    "hanViet": "ĐÃI",
+    "meaning": "đợi / chờ",
+    "onyomi": "タイ",
+    "kunyomi": "ま(つ)",
+    "examples": [
+      "待ちます (まちます - đợi) [Bài 14]"
+    ],
+    "minnaLessons": [
+      14
+    ]
+  },
+  {
+    "id": "kanji-079",
+    "stt": 79,
+    "kanjiLesson": 5,
+    "character": "周",
+    "hanViet": "CHU",
+    "meaning": "vòng quanh",
+    "onyomi": "シュウ",
+    "kunyomi": "まわ(り)",
+    "examples": [
+      "周り (まわり - xung quanh) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-080",
+    "stt": 80,
+    "kanjiLesson": 5,
+    "character": "週",
+    "hanViet": "CHU",
+    "meaning": "tuần lễ",
+    "onyomi": "シュウ",
+    "kunyomi": "—",
+    "examples": [
+      "先週 (せんしゅう — tuần trước) [Bài 5]",
+      "今週 (こんしゅう — tuần này) [Bài 5]",
+      "来週 (らいしゅう — tuần sau) [Bài 5]"
+    ],
+    "minnaLessons": [
+      5
+    ]
+  },
+  {
+    "id": "kanji-081",
+    "stt": 81,
+    "kanjiLesson": 6,
+    "character": "大",
+    "hanViet": "ĐẠI",
+    "meaning": "to / lớn",
+    "onyomi": "ダイ、タイ",
+    "kunyomi": "おお(きい)",
+    "examples": [
+      "大学 (だいがく — đại học, trường đại học) [Bài 1]",
+      "新大阪 (しんおおさか — tên một nhà ga ở Osaka) [Bài 3]",
+      "大変ですね。 (たいへんですね。 — Anh/Chị vất vả quá.) [Bài 4]",
+      "大きい (おおきい - to/lớn) [Bài 8]"
+    ],
+    "minnaLessons": [
+      1,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "kanji-082",
+    "stt": 82,
+    "kanjiLesson": 6,
+    "character": "小",
+    "hanViet": "TIỂU",
+    "meaning": "nhỏ / bé",
+    "onyomi": "ショウ",
+    "kunyomi": "ちい(さい)、こ、お",
+    "examples": [
+      "小さい (ちいさい - nhỏ/bé) [Bài 8]",
+      "小学校 (しょうがっこう - trường tiểu học) [Bài 16]"
+    ],
+    "minnaLessons": [
+      8,
+      16
+    ]
+  },
+  {
+    "id": "kanji-083",
+    "stt": 83,
+    "kanjiLesson": 6,
+    "character": "高",
+    "hanViet": "CAO",
+    "meaning": "cao / đắt",
+    "onyomi": "コウ",
+    "kunyomi": "たか(い)、だか",
+    "examples": [
+      "高い (たかい - cao/đắt) [Bài 8]",
+      "高校 (こうこう - trường cấp 3) [Bài 16]"
+    ],
+    "minnaLessons": [
+      8,
+      16
+    ]
+  },
+  {
+    "id": "kanji-084",
+    "stt": 84,
+    "kanjiLesson": 6,
+    "character": "安",
+    "hanViet": "AN",
+    "meaning": "rẻ / bình an",
+    "onyomi": "アン",
+    "kunyomi": "やす(い)",
+    "examples": [
+      "安い (やすい - rẻ) [Bài 8]",
+      "安心します (あんしんします - an tâm) [Bài 19]"
+    ],
+    "minnaLessons": [
+      8,
+      19
+    ]
+  },
+  {
+    "id": "kanji-085",
+    "stt": 85,
+    "kanjiLesson": 6,
+    "character": "新",
+    "hanViet": "TÂN",
+    "meaning": "mới",
+    "onyomi": "シン",
+    "kunyomi": "あたら(しい)、あら(た)、にい",
+    "examples": [
+      "新聞 (しんぶん — báo) [Bài 2]",
+      "新大阪 (しんおおさか — tên một nhà ga ở Osaka) [Bài 3]",
+      "新幹線 (しんかんせん — tàu siêu tốc Shinkansen) [Bài 5]",
+      "新しい (あたらしい - mới) [Bài 8]"
+    ],
+    "minnaLessons": [
+      2,
+      3,
+      5,
+      8
+    ]
+  },
+  {
+    "id": "kanji-086",
+    "stt": 86,
+    "kanjiLesson": 6,
+    "character": "古",
+    "hanViet": "CỔ",
+    "meaning": "cũ",
+    "onyomi": "コ",
+    "kunyomi": "ふる(い)",
+    "examples": [
+      "古い (ふるい - cũ) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-087",
+    "stt": 87,
+    "kanjiLesson": 6,
+    "character": "元",
+    "hanViet": "NGUYÊN",
+    "meaning": "khỏe / gốc",
+    "onyomi": "ゲン、ガン",
+    "kunyomi": "もと",
+    "examples": [
+      "元気な (げんきな - khỏe mạnh) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-088",
+    "stt": 88,
+    "kanjiLesson": 6,
+    "character": "気",
+    "hanViet": "KHÍ",
+    "meaning": "khí / tinh thần",
+    "onyomi": "キ、ケ",
+    "kunyomi": "—",
+    "examples": [
+      "電気 (でんき — điện, đèn điện) [Bài 1]",
+      "ほんの気持ちです。 (ほんのきもちです。 — Chỉ là chút lòng thành thôi.) [Bài 2]",
+      "天気 (てんき - thời tiết) [Bài 8]",
+      "気をつけます (きをつけます - cẩn thận) [Bài 23]"
+    ],
+    "minnaLessons": [
+      1,
+      2,
+      8,
+      23
+    ]
+  },
+  {
+    "id": "kanji-089",
+    "stt": 89,
+    "kanjiLesson": 6,
+    "character": "多",
+    "hanViet": "ĐA",
+    "meaning": "nhiều",
+    "onyomi": "タ",
+    "kunyomi": "おお(い)",
+    "examples": [
+      "博多 (はかた — một khu phố ở Fukuoka) [Bài 5]",
+      "多い (おおい - đông/nhiều) [Bài 12]",
+      "多分 (たぶん - có lẽ) [Bài 21]"
+    ],
+    "minnaLessons": [
+      5,
+      12,
+      21
+    ]
+  },
+  {
+    "id": "kanji-090",
+    "stt": 90,
+    "kanjiLesson": 6,
+    "character": "少",
+    "hanViet": "THIỂU",
+    "meaning": "ít",
+    "onyomi": "ショウ",
+    "kunyomi": "すこ(し)、すく(ない)",
+    "examples": [
+      "少し (すこし - một ít) [Bài 9]",
+      "少ない (すくない - ít) [Bài 12]"
+    ],
+    "minnaLessons": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "kanji-091",
+    "stt": 91,
+    "kanjiLesson": 6,
+    "character": "広",
+    "hanViet": "QUẢNG",
+    "meaning": "rộng",
+    "onyomi": "コウ",
+    "kunyomi": "ひろ(い)",
+    "examples": [
+      "広い (ひろい - rộng) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12
+    ]
+  },
+  {
+    "id": "kanji-092",
+    "stt": 92,
+    "kanjiLesson": 6,
+    "character": "早",
+    "hanViet": "TẢO",
+    "meaning": "sớm",
+    "onyomi": "ソウ、サッ",
+    "kunyomi": "はや(い)、ばや",
+    "examples": [
+      "早い (はやい - sớm) [Bài 9/12]"
+    ],
+    "minnaLessons": [
+      9
+    ]
+  },
+  {
+    "id": "kanji-093",
+    "stt": 93,
+    "kanjiLesson": 6,
+    "character": "長",
+    "hanViet": "TRƯỜNG",
+    "meaning": "dài / trưởng",
+    "onyomi": "チョウ",
+    "kunyomi": "なが(い)",
+    "examples": [
+      "長い (ながい - dài) [Bài 16]",
+      "社長 (しゃちょう - giám đốc) [Bài 24]"
+    ],
+    "minnaLessons": [
+      16,
+      24
+    ]
+  },
+  {
+    "id": "kanji-094",
+    "stt": 94,
+    "kanjiLesson": 6,
+    "character": "明",
+    "hanViet": "MINH",
+    "meaning": "sáng / rõ",
+    "onyomi": "メイ、ミョウ",
+    "kunyomi": "あか(るい)、あ(ける)、あき(らか)",
+    "examples": [
+      "明るい (あかるい - sáng sủa) [Bài 16]",
+      "説明します (せつめいします - giải thích) [Bài 23]"
+    ],
+    "minnaLessons": [
+      16,
+      23
+    ]
+  },
+  {
+    "id": "kanji-095",
+    "stt": 95,
+    "kanjiLesson": 6,
+    "character": "好",
+    "hanViet": "HẢO",
+    "meaning": "thích",
+    "onyomi": "コウ",
+    "kunyomi": "す(き)、この(む)",
+    "examples": [
+      "好きな (すきな - thích) [Bài 9]",
+      "お好み焼き (おこのみやき - bánh xèo Nhật) [Bài 12]"
+    ],
+    "minnaLessons": [
+      9,
+      12
+    ]
+  },
+  {
+    "id": "kanji-096",
+    "stt": 96,
+    "kanjiLesson": 6,
+    "character": "友",
+    "hanViet": "HỮU",
+    "meaning": "bạn bè",
+    "onyomi": "ユウ",
+    "kunyomi": "とも",
+    "examples": [
+      "友達 (ともだち — bạn, bạn bè) [Bài 5]"
+    ],
+    "minnaLessons": [
+      5
+    ]
+  },
+  {
+    "id": "kanji-097",
+    "stt": 97,
+    "kanjiLesson": 7,
+    "character": "入",
+    "hanViet": "NHẬP",
+    "meaning": "vào",
+    "onyomi": "ニュウ",
+    "kunyomi": "はい(る)、い(れる)",
+    "examples": [
+      "入ります (はいります - đi vào) [Bài 13]",
+      "入れます (いれます - cho vào) [Bài 16]"
+    ],
+    "minnaLessons": [
+      13,
+      16
+    ]
+  },
+  {
+    "id": "kanji-098",
+    "stt": 98,
+    "kanjiLesson": 7,
+    "character": "出",
+    "hanViet": "XUẤT",
+    "meaning": "ra",
+    "onyomi": "シュツ、シュッ、スイ",
+    "kunyomi": "で(る)、だ(す)",
+    "examples": [
+      "出ます (でます - đi ra) [Bài 13]",
+      "出かけます (でかけます - đi ra ngoài) [Bài 13]"
+    ],
+    "minnaLessons": [
+      13
+    ]
+  },
+  {
+    "id": "kanji-099",
+    "stt": 99,
+    "kanjiLesson": 7,
+    "character": "市",
+    "hanViet": "THỊ",
+    "meaning": "thành phố / chợ",
+    "onyomi": "シ",
+    "kunyomi": "いち",
+    "examples": [
+      "市役所 (しやくしょ - tòa thị chính) [Bài 15]",
+      "～市 (～し - thành phố ~) [Bài 15]"
+    ],
+    "minnaLessons": [
+      15
+    ]
+  },
+  {
+    "id": "kanji-100",
+    "stt": 100,
+    "kanjiLesson": 7,
+    "character": "町",
+    "hanViet": "ĐINH",
+    "meaning": "thị trấn / phố",
+    "onyomi": "チョウ",
+    "kunyomi": "まち",
+    "examples": [
+      "町 (まち - phố/thị trấn) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-101",
+    "stt": 101,
+    "kanjiLesson": 7,
+    "character": "村",
+    "hanViet": "THÔN",
+    "meaning": "làng",
+    "onyomi": "ソン",
+    "kunyomi": "むら",
+    "examples": [
+      "村 (むら - làng) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-102",
+    "stt": 102,
+    "kanjiLesson": 7,
+    "character": "雨",
+    "hanViet": "VŨ",
+    "meaning": "mưa",
+    "onyomi": "ウ",
+    "kunyomi": "あめ、あま",
+    "examples": [
+      "雨 (あめ - mưa) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12
+    ]
+  },
+  {
+    "id": "kanji-103",
+    "stt": 103,
+    "kanjiLesson": 7,
+    "character": "電",
+    "hanViet": "ĐIỆN",
+    "meaning": "điện",
+    "onyomi": "デン",
+    "kunyomi": "—",
+    "examples": [
+      "電気 (でんき — điện, đèn điện) [Bài 1]",
+      "電話 (でんわ — máy điện thoại, điện thoại) [Bài 3]",
+      "電車 (でんしゃ — tàu điện) [Bài 5]"
+    ],
+    "minnaLessons": [
+      1,
+      3,
+      5,
+      10
+    ]
+  },
+  {
+    "id": "kanji-104",
+    "stt": 104,
+    "kanjiLesson": 7,
+    "character": "車",
+    "hanViet": "XA",
+    "meaning": "xe",
+    "onyomi": "シャ",
+    "kunyomi": "くるま",
+    "examples": [
+      "自動車 (じどうしゃ — ô tô, xe hơi) [Bài 2]",
+      "電車 (でんしゃ — tàu điện) [Bài 5]",
+      "自転車 (じてんしゃ — xe đạp) [Bài 5]"
+    ],
+    "minnaLessons": [
+      2,
+      5,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "kanji-105",
+    "stt": 105,
+    "kanjiLesson": 7,
+    "character": "馬",
+    "hanViet": "MÃ",
+    "meaning": "ngựa",
+    "onyomi": "バ",
+    "kunyomi": "うま、ま",
+    "examples": [
+      "馬 (うま - con ngựa) [Bài 19]"
+    ],
+    "minnaLessons": [
+      19
+    ]
+  },
+  {
+    "id": "kanji-106",
+    "stt": 106,
+    "kanjiLesson": 7,
+    "character": "駅",
+    "hanViet": "DỊCH",
+    "meaning": "nhà ga",
+    "onyomi": "エキ",
+    "kunyomi": "—",
+    "examples": [
+      "駅 (えき — nhà ga) [Bài 5]",
+      "駅前 (えきまえ - trước nhà ga) [Bài 6]"
+    ],
+    "minnaLessons": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "kanji-107",
+    "stt": 107,
+    "kanjiLesson": 7,
+    "character": "社",
+    "hanViet": "XÃ",
+    "meaning": "công ty / đền",
+    "onyomi": "シャ、ジャ",
+    "kunyomi": "やしろ",
+    "examples": [
+      "会社員 (かいしゃいん — nhân viên công ty) [Bài 1]",
+      "社員 (しゃいん — nhân viên công ty (dùng kèm tên công ty)) [Bài 1]",
+      "会社 (かいしゃ — công ty) [Bài 3]",
+      "神社 (じんじゃ - đền Thần đạo) [Bài 7]"
+    ],
+    "minnaLessons": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kanji-108",
+    "stt": 108,
+    "kanjiLesson": 7,
+    "character": "校",
+    "hanViet": "HIỆU",
+    "meaning": "trường học",
+    "onyomi": "コウ",
+    "kunyomi": "—",
+    "examples": [
+      "学校 (がっこう — trường học) [Bài 5]",
+      "高校 (こうこう - cấp 3) [Bài 16]"
+    ],
+    "minnaLessons": [
+      5,
+      16
+    ]
+  },
+  {
+    "id": "kanji-109",
+    "stt": 109,
+    "kanjiLesson": 7,
+    "character": "店",
+    "hanViet": "ĐIẾM",
+    "meaning": "cửa hàng",
+    "onyomi": "テン",
+    "kunyomi": "みせ",
+    "examples": [
+      "店 (みせ — cửa hàng, tiệm) [Bài 6]",
+      "喫茶店 (きっさてん - quán cà phê) [Bài 13]"
+    ],
+    "minnaLessons": [
+      6,
+      10,
+      13
+    ]
+  },
+  {
+    "id": "kanji-110",
+    "stt": 110,
+    "kanjiLesson": 7,
+    "character": "銀",
+    "hanViet": "NGÂN",
+    "meaning": "bạc",
+    "onyomi": "ギン",
+    "kunyomi": "—",
+    "examples": [
+      "銀行員 (ぎんこういん — nhân viên ngân hàng) [Bài 1]",
+      "銀行 (ぎんこう — ngân hàng) [Bài 4]"
+    ],
+    "minnaLessons": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": "kanji-111",
+    "stt": 111,
+    "kanjiLesson": 7,
+    "character": "病",
+    "hanViet": "BỆNH",
+    "meaning": "bệnh tật",
+    "onyomi": "ビョウ、ヘイ、ペイ",
+    "kunyomi": "や(む)、やまい",
+    "examples": [
+      "病院 (びょういん — bệnh viện) [Bài 1]",
+      "病気 (びょうき - bị bệnh) [Bài 17]"
+    ],
+    "minnaLessons": [
+      1,
+      17
+    ]
+  },
+  {
+    "id": "kanji-112",
+    "stt": 112,
+    "kanjiLesson": 7,
+    "character": "院",
+    "hanViet": "VIỆN",
+    "meaning": "học viện / bệnh viện",
+    "onyomi": "イン",
+    "kunyomi": "—",
+    "examples": [
+      "病院 (びょういん — bệnh viện) [Bài 1]",
+      "大学院 (だいがくいん - cao học) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      1
+    ]
+  },
+  {
+    "id": "kanji-113",
+    "stt": 113,
+    "kanjiLesson": 8,
+    "character": "休",
+    "hanViet": "HƯU",
+    "meaning": "nghỉ ngơi",
+    "onyomi": "キュウ",
+    "kunyomi": "やす(む)、やす(み)",
+    "examples": [
+      "休みます (やすみます — nghỉ, nghỉ ngơi) [Bài 4]",
+      "休み (やすみ — nghỉ, nghỉ phép, ngày nghỉ) [Bài 4]",
+      "昼休み (ひるやすみ — nghỉ trưa) [Bài 4]",
+      "夏休み (なつやすみ - nghỉ hè) [Bài 12]"
+    ],
+    "minnaLessons": [
+      4,
+      12
+    ]
+  },
+  {
+    "id": "kanji-114",
+    "stt": 114,
+    "kanjiLesson": 8,
+    "character": "走",
+    "hanViet": "TẨU",
+    "meaning": "chạy",
+    "onyomi": "ソウ",
+    "kunyomi": "はし(る)",
+    "examples": [
+      "走ります (はしります - chạy) [Bài 16]"
+    ],
+    "minnaLessons": [
+      16
+    ]
+  },
+  {
+    "id": "kanji-115",
+    "stt": 115,
+    "kanjiLesson": 8,
+    "character": "起",
+    "hanViet": "KHỞI",
+    "meaning": "thức dậy",
+    "onyomi": "キ",
+    "kunyomi": "お(きる)、お(こす)、お(こる)",
+    "examples": [
+      "起きます (おきます — dậy, thức dậy) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4
+    ]
+  },
+  {
+    "id": "kanji-116",
+    "stt": 116,
+    "kanjiLesson": 8,
+    "character": "貝",
+    "hanViet": "BỐI",
+    "meaning": "vỏ sò",
+    "onyomi": "—",
+    "kunyomi": "かい、がい",
+    "examples": [
+      "貝 (かい - vỏ sò/ngao) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-117",
+    "stt": 117,
+    "kanjiLesson": 8,
+    "character": "買",
+    "hanViet": "MÃI",
+    "meaning": "mua",
+    "onyomi": "バイ",
+    "kunyomi": "か(う)",
+    "examples": [
+      "買います (かいます — mua) [Bài 6]",
+      "買い物 (かいもの - mua sắm) [Bài 13]"
+    ],
+    "minnaLessons": [
+      6,
+      13
+    ]
+  },
+  {
+    "id": "kanji-118",
+    "stt": 118,
+    "kanjiLesson": 8,
+    "character": "売",
+    "hanViet": "MẠI",
+    "meaning": "bán",
+    "onyomi": "バイ",
+    "kunyomi": "う(る)",
+    "examples": [
+      "売り場 (うりば — quầy bán (trong một bách hóa)) [Bài 3]",
+      "売ります (うります - bán) [Bài 15]"
+    ],
+    "minnaLessons": [
+      3,
+      15
+    ]
+  },
+  {
+    "id": "kanji-119",
+    "stt": 119,
+    "kanjiLesson": 8,
+    "character": "読",
+    "hanViet": "ĐỌC",
+    "meaning": "đọc",
+    "onyomi": "ドク、トウ、トク",
+    "kunyomi": "よ(む)",
+    "examples": [
+      "読みます (よみます — đọc) [Bài 6]"
+    ],
+    "minnaLessons": [
+      6
+    ]
+  },
+  {
+    "id": "kanji-120",
+    "stt": 120,
+    "kanjiLesson": 8,
+    "character": "書",
+    "hanViet": "THƯ",
+    "meaning": "viết / sách",
+    "onyomi": "ショ",
+    "kunyomi": "か(く)、が(き)",
+    "examples": [
+      "辞書 (じしょ — từ điển) [Bài 2]",
+      "図書館 (としょかん — thư viện) [Bài 4]",
+      "書きます (かきます — viết, vẽ) [Bài 6]"
+    ],
+    "minnaLessons": [
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "id": "kanji-121",
+    "stt": 121,
+    "kanjiLesson": 8,
+    "character": "帰",
+    "hanViet": "QUY",
+    "meaning": "trở về",
+    "onyomi": "キ",
+    "kunyomi": "かえ(る)、かえ(り)、がえ",
+    "examples": [
+      "帰ります (かえります — về, trở về) [Bài 5]",
+      "帰国 (きこく - về nước) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      5
+    ]
+  },
+  {
+    "id": "kanji-122",
+    "stt": 122,
+    "kanjiLesson": 8,
+    "character": "勉",
+    "hanViet": "MIỄN",
+    "meaning": "cố gắng",
+    "onyomi": "ベン",
+    "kunyomi": "—",
+    "examples": [
+      "勉強します (べんきょうします — học) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4,
+      8
+    ]
+  },
+  {
+    "id": "kanji-123",
+    "stt": 123,
+    "kanjiLesson": 8,
+    "character": "弓",
+    "hanViet": "CUNG",
+    "meaning": "cái cung",
+    "onyomi": "キュウ",
+    "kunyomi": "ゆみ",
+    "examples": [
+      "弓 (ゆみ - cái cung) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-124",
+    "stt": 124,
+    "kanjiLesson": 8,
+    "character": "虫",
+    "hanViet": "TRÙNG",
+    "meaning": "côn trùng / sâu",
+    "onyomi": "チュウ",
+    "kunyomi": "むし",
+    "examples": [
+      "虫歯 (むしば - sâu răng) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-125",
+    "stt": 125,
+    "kanjiLesson": 8,
+    "character": "強",
+    "hanViet": "CƯỜNG",
+    "meaning": "mạnh mẽ / ép",
+    "onyomi": "キョウ、ゴウ",
+    "kunyomi": "つよ(い)、し(いる)",
+    "examples": [
+      "勉強します (べんきょうします — học) [Bài 4]",
+      "強い (つよい - khỏe/mạnh) [Bài 24]"
+    ],
+    "minnaLessons": [
+      4,
+      8,
+      24
+    ]
+  },
+  {
+    "id": "kanji-126",
+    "stt": 126,
+    "kanjiLesson": 8,
+    "character": "持",
+    "hanViet": "TRÌ",
+    "meaning": "cầm / mang",
+    "onyomi": "ジ",
+    "kunyomi": "も(つ)",
+    "examples": [
+      "ほんの気持ちです。 (ほんのきもちです。 — Chỉ là chút lòng thành thôi.) [Bài 2]",
+      "持ちます (もちます - cầm/mang) [Bài 14]"
+    ],
+    "minnaLessons": [
+      2,
+      14
+    ]
+  },
+  {
+    "id": "kanji-127",
+    "stt": 127,
+    "kanjiLesson": 8,
+    "character": "名",
+    "hanViet": "DANH",
+    "meaning": "tên",
+    "onyomi": "メイ、ミョウ",
+    "kunyomi": "な",
+    "examples": [
+      "お名前は？ (おなまえは？ — Tên anh/chị là gì?) [Bài 1]",
+      "名刺 (めいし — danh thiếp) [Bài 2]",
+      "有名な (ゆうめいな - nổi tiếng) [Bài 8]"
+    ],
+    "minnaLessons": [
+      1,
+      2,
+      8
+    ]
+  },
+  {
+    "id": "kanji-128",
+    "stt": 128,
+    "kanjiLesson": 8,
+    "character": "語",
+    "hanViet": "NGỮ",
+    "meaning": "ngôn ngữ / từ",
+    "onyomi": "ゴ",
+    "kunyomi": "かた(る)",
+    "examples": [
+      "英語 (えいご — tiếng Anh) [Bài 2]",
+      "日本語 (にほんご — tiếng Nhật) [Bài 2]",
+      "～語 (～ご — tiếng ～, ngôn ngữ ～) [Bài 2]"
+    ],
+    "minnaLessons": [
+      2,
+      7
+    ]
+  },
+  {
+    "id": "kanji-129",
+    "stt": 129,
+    "kanjiLesson": 9,
+    "character": "春",
+    "hanViet": "XUÂN",
+    "meaning": "mùa xuân",
+    "onyomi": "シュン",
+    "kunyomi": "はる",
+    "examples": [
+      "春 (はる - mùa xuân) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12
+    ]
+  },
+  {
+    "id": "kanji-130",
+    "stt": 130,
+    "kanjiLesson": 9,
+    "character": "夏",
+    "hanViet": "HẠ",
+    "meaning": "mùa hè",
+    "onyomi": "カ、ゲ",
+    "kunyomi": "なつ",
+    "examples": [
+      "夏 (なつ - mùa hè) [Bài 12]",
+      "夏休み (なつやすみ - nghỉ hè) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12
+    ]
+  },
+  {
+    "id": "kanji-131",
+    "stt": 131,
+    "kanjiLesson": 9,
+    "character": "秋",
+    "hanViet": "THU",
+    "meaning": "mùa thu",
+    "onyomi": "シュウ",
+    "kunyomi": "あき",
+    "examples": [
+      "秋 (あき - mùa thu) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12
+    ]
+  },
+  {
+    "id": "kanji-132",
+    "stt": 132,
+    "kanjiLesson": 9,
+    "character": "冬",
+    "hanViet": "ĐÔNG",
+    "meaning": "mùa đông",
+    "onyomi": "トウ",
+    "kunyomi": "ふゆ",
+    "examples": [
+      "冬 (ふゆ - mùa đông) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12
+    ]
+  },
+  {
+    "id": "kanji-133",
+    "stt": 133,
+    "kanjiLesson": 9,
+    "character": "朝",
+    "hanViet": "TRIỀU",
+    "meaning": "buổi sáng",
+    "onyomi": "チョウ",
+    "kunyomi": "あさ",
+    "examples": [
+      "朝 (あさ — buổi sáng, sáng) [Bài 4]",
+      "毎朝 (まいあさ — hàng sáng, mỗi sáng) [Bài 4]",
+      "朝ごはん (あさごはん — bữa sáng, cơm sáng) [Bài 6]"
+    ],
+    "minnaLessons": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "kanji-134",
+    "stt": 134,
+    "kanjiLesson": 9,
+    "character": "昼",
+    "hanViet": "TRÚ",
+    "meaning": "buổi trưa",
+    "onyomi": "チュウ",
+    "kunyomi": "ひる",
+    "examples": [
+      "昼 (ひる — buổi trưa, trưa) [Bài 4]",
+      "昼休み (ひるやすみ — nghỉ trưa) [Bài 4]",
+      "昼ごはん (ひるごはん — bữa trưa, cơm trưa) [Bài 6]"
+    ],
+    "minnaLessons": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "kanji-135",
+    "stt": 135,
+    "kanjiLesson": 9,
+    "character": "夕",
+    "hanViet": "TỊCH",
+    "meaning": "chiều tối",
+    "onyomi": "セキ",
+    "kunyomi": "ゆう",
+    "examples": [
+      "夕方 (ゆうがた - chiều tối) [Bài 14]",
+      "夕食 (ゆうしょく - bữa tối) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      14
+    ]
+  },
+  {
+    "id": "kanji-136",
+    "stt": 136,
+    "kanjiLesson": 9,
+    "character": "方",
+    "hanViet": "PHƯƠNG",
+    "meaning": "phía / cách",
+    "onyomi": "ホウ",
+    "kunyomi": "かた、がた",
+    "examples": [
+      "あの方 (あのかた — vị kia (cách nói lịch sự của あのひと)) [Bài 1]",
+      "～方 (～かた - cách làm ~) [Bài 14]"
+    ],
+    "minnaLessons": [
+      1,
+      14
+    ]
+  },
+  {
+    "id": "kanji-137",
+    "stt": 137,
+    "kanjiLesson": 9,
+    "character": "晩",
+    "hanViet": "VÃN",
+    "meaning": "buổi tối",
+    "onyomi": "バン",
+    "kunyomi": "—",
+    "examples": [
+      "晩（夜） (ばん（よる） — buổi tối, đêm) [Bài 4]",
+      "今晩 (こんばん — tối nay) [Bài 4]",
+      "毎晩 (まいばん — hàng tối, mỗi tối) [Bài 4]"
+    ],
+    "minnaLessons": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "kanji-138",
+    "stt": 138,
+    "kanjiLesson": 9,
+    "character": "夜",
+    "hanViet": "DẠ",
+    "meaning": "đêm / tối",
+    "onyomi": "ヤ",
+    "kunyomi": "よる、よ",
+    "examples": [
+      "晩（夜） (ばん（よる） — buổi tối, đêm) [Bài 4]",
+      "今夜 (こんや - tối nay) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      4
+    ]
+  },
+  {
+    "id": "kanji-139",
+    "stt": 139,
+    "kanjiLesson": 9,
+    "character": "心",
+    "hanViet": "TÂM",
+    "meaning": "tim / tấm lòng",
+    "onyomi": "シン",
+    "kunyomi": "こころ",
+    "examples": [
+      "安心します (あんしんします - an tâm) [Bài 19]",
+      "心配します (しんぱいします - lo lắng) [Bài 17]"
+    ],
+    "minnaLessons": [
+      17,
+      19
+    ]
+  },
+  {
+    "id": "kanji-140",
+    "stt": 140,
+    "kanjiLesson": 9,
+    "character": "手",
+    "hanViet": "THỦ",
+    "meaning": "tay",
+    "onyomi": "シュ",
+    "kunyomi": "て、た",
+    "examples": [
+      "手帳 (てちょう — sổ tay) [Bài 2]",
+      "（お手洗い） (トイレ（おてあらい） — nhà vệ sinh, phòng vệ sinh, toa-lét) [Bài 3]",
+      "手紙 (てがみ — bức thư) [Bài 6]",
+      "切手 (きって - tem thư) [Bài 11]"
+    ],
+    "minnaLessons": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      11
+    ]
+  },
+  {
+    "id": "kanji-141",
+    "stt": 141,
+    "kanjiLesson": 9,
+    "character": "足",
+    "hanViet": "TÚC",
+    "meaning": "chân / đủ",
+    "onyomi": "ソク、ゾク",
+    "kunyomi": "あし、た(りる)、た(す)",
+    "examples": [
+      "足 (あし - chân) [Bài 16]",
+      "足ります (たります - đủ) [Bài 25]"
+    ],
+    "minnaLessons": [
+      16,
+      25
+    ]
+  },
+  {
+    "id": "kanji-142",
+    "stt": 142,
+    "kanjiLesson": 9,
+    "character": "体",
+    "hanViet": "THỂ",
+    "meaning": "cơ thể",
+    "onyomi": "タイ、テイ",
+    "kunyomi": "からだ",
+    "examples": [
+      "体 (からだ - cơ thể) [Bài 16]"
+    ],
+    "minnaLessons": [
+      16
+    ]
+  },
+  {
+    "id": "kanji-143",
+    "stt": 143,
+    "kanjiLesson": 9,
+    "character": "首",
+    "hanViet": "THỦ",
+    "meaning": "cổ / đầu",
+    "onyomi": "シュ",
+    "kunyomi": "くび",
+    "examples": [
+      "首 (くび - cổ) *(I Love Kanji)*",
+      "首相 (しゅしょう - thủ tướng) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-144",
+    "stt": 144,
+    "kanjiLesson": 9,
+    "character": "道",
+    "hanViet": "ĐẠO",
+    "meaning": "con đường",
+    "onyomi": "ドウ、トウ",
+    "kunyomi": "みち",
+    "examples": [
+      "道 (みち - con đường) [Bài 14]",
+      "北海道 (ほっかいどう - Hokkaido) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12,
+      14
+    ]
+  },
+  {
+    "id": "kanji-145",
+    "stt": 145,
+    "kanjiLesson": 10,
+    "character": "山",
+    "hanViet": "SƠN",
+    "meaning": "núi",
+    "onyomi": "サン、ザン",
+    "kunyomi": "やま",
+    "examples": [
+      "山 (やま - núi) [Bài 8]",
+      "富士山 (ふじさん - núi Phú Sĩ) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-146",
+    "stt": 146,
+    "kanjiLesson": 10,
+    "character": "川",
+    "hanViet": "XUYÊN",
+    "meaning": "sông",
+    "onyomi": "セン",
+    "kunyomi": "かわ、がわ",
+    "examples": [
+      "川 (かわ - sông) [Bài 16]"
+    ],
+    "minnaLessons": [
+      16
+    ]
+  },
+  {
+    "id": "kanji-147",
+    "stt": 147,
+    "kanjiLesson": 10,
+    "character": "林",
+    "hanViet": "LÂM",
+    "meaning": "rừng nhỏ",
+    "onyomi": "リン",
+    "kunyomi": "はやし、ばやし",
+    "examples": [
+      "林 (はやし - rừng thưa) *(I Love Kanji)*",
+      "小林さん (こばやしさん - anh/chị Kobayashi) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-148",
+    "stt": 148,
+    "kanjiLesson": 10,
+    "character": "森",
+    "hanViet": "SÂM",
+    "meaning": "rừng rậm",
+    "onyomi": "シン",
+    "kunyomi": "もり",
+    "examples": [
+      "森 (もり - rừng rậm) *(I Love Kanji)*",
+      "森田さん (もりたさん - anh/chị Morita) *(I Love Kanji)*"
+    ],
+    "minnaLessons": []
+  },
+  {
+    "id": "kanji-149",
+    "stt": 149,
+    "kanjiLesson": 10,
+    "character": "空",
+    "hanViet": "KHÔNG",
+    "meaning": "bầu trời / trống",
+    "onyomi": "クウ",
+    "kunyomi": "そら、から、あ(く)、ぞら",
+    "examples": [
+      "空 (そら - bầu trời) [Bài 20]",
+      "空港 (くうこう - sân bay) [Bài 12]"
+    ],
+    "minnaLessons": [
+      12,
+      20
+    ]
+  },
+  {
+    "id": "kanji-150",
+    "stt": 150,
+    "kanjiLesson": 10,
+    "character": "海",
+    "hanViet": "HẢI",
+    "meaning": "biển",
+    "onyomi": "カイ",
+    "kunyomi": "うみ",
+    "examples": [
+      "海 (うみ - biển) [Bài 12]",
+      "海外 (かいがい - nước ngoài) *(I Love Kanji)*"
+    ],
+    "minnaLessons": [
+      8,
+      12
+    ]
+  },
+  {
+    "id": "kanji-151",
+    "stt": 151,
+    "kanjiLesson": 10,
+    "character": "化",
+    "hanViet": "HÓA",
+    "meaning": "biến đổi",
+    "onyomi": "カ、ケ",
+    "kunyomi": "ば(ける)",
+    "examples": [
+      "文化 (ぶんか - văn hóa) [Bài 18]"
+    ],
+    "minnaLessons": [
+      18
+    ]
+  },
+  {
+    "id": "kanji-152",
+    "stt": 152,
+    "kanjiLesson": 10,
+    "character": "花",
+    "hanViet": "HOA",
+    "meaning": "bông hoa",
+    "onyomi": "カ",
+    "kunyomi": "はな、ばな",
+    "examples": [
+      "［お］花見 (［お］はなみ — việc ngắm hoa (～を します: ngắm hoa anh đào)) [Bài 6]",
+      "花 (はな — hoa) [Bài 7]"
+    ],
+    "minnaLessons": [
+      6,
+      7,
+      10
+    ]
+  },
+  {
+    "id": "kanji-153",
+    "stt": 153,
+    "kanjiLesson": 10,
+    "character": "天",
+    "hanViet": "THIÊN",
+    "meaning": "trời",
+    "onyomi": "テン",
+    "kunyomi": "あま、あめ",
+    "examples": [
+      "天気 (てんき - thời tiết) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-154",
+    "stt": 154,
+    "kanjiLesson": 10,
+    "character": "赤",
+    "hanViet": "XÍCH",
+    "meaning": "màu đỏ",
+    "onyomi": "セキ、シャク",
+    "kunyomi": "あか、あか(い)",
+    "examples": [
+      "赤い (あかい - màu đỏ) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-155",
+    "stt": 155,
+    "kanjiLesson": 10,
+    "character": "青",
+    "hanViet": "THANH",
+    "meaning": "màu xanh",
+    "onyomi": "セイ、ショウ",
+    "kunyomi": "あお、あお(い)",
+    "examples": [
+      "青い (あおい - màu xanh) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-156",
+    "stt": 156,
+    "kanjiLesson": 10,
+    "character": "白",
+    "hanViet": "BẠCH",
+    "meaning": "màu trắng",
+    "onyomi": "ハク、ビャク",
+    "kunyomi": "しろ、しろ(い)、しら",
+    "examples": [
+      "白い (しろい - màu trắng) [Bài 8]",
+      "面白い (おもしろい - thú vị) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-157",
+    "stt": 157,
+    "kanjiLesson": 10,
+    "character": "黒",
+    "hanViet": "HẮC",
+    "meaning": "màu đen",
+    "onyomi": "コク",
+    "kunyomi": "くろ、くろ(い)",
+    "examples": [
+      "黒い (くろい - màu đen) [Bài 8]"
+    ],
+    "minnaLessons": [
+      8
+    ]
+  },
+  {
+    "id": "kanji-158",
+    "stt": 158,
+    "kanjiLesson": 10,
+    "character": "色",
+    "hanViet": "SẮC",
+    "meaning": "màu sắc",
+    "onyomi": "シキ、ショク",
+    "kunyomi": "いろ",
+    "examples": [
+      "色 (いろ - màu sắc) [Bài 16]",
+      "色々な (いろいろな - nhiều loại) [Bài 10]"
+    ],
+    "minnaLessons": [
+      10,
+      16
+    ]
+  },
+  {
+    "id": "kanji-159",
+    "stt": 159,
+    "kanjiLesson": 10,
+    "character": "魚",
+    "hanViet": "NGƯ",
+    "meaning": "con cá",
+    "onyomi": "ギョ",
+    "kunyomi": "さかな、ざかな、うお",
+    "examples": [
+      "魚 (さかな — cá) [Bài 6]"
+    ],
+    "minnaLessons": [
+      6
+    ]
+  },
+  {
+    "id": "kanji-160",
+    "stt": 160,
+    "kanjiLesson": 10,
+    "character": "犬",
+    "hanViet": "KHUYỂN",
+    "meaning": "con chó",
+    "onyomi": "ケン",
+    "kunyomi": "いぬ",
+    "examples": [
+      "犬 (いぬ - con chó) [Bài 10]"
+    ],
+    "minnaLessons": [
+      10
+    ]
+  }
+]

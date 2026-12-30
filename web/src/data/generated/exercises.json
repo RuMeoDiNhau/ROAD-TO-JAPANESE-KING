@@ -1,0 +1,6237 @@
+[
+  {
+    "id": "b5-s1",
+    "lessonId": 5,
+    "sectionNum": 1,
+    "title": "ĐIỀN TRỢ TỪ THÍCH HỢP VÀO CHỖ TRỐNG",
+    "instruction": "Điền trợ từ thích hợp (",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b5-s1-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "わたしは あした とうきょう (   ) いきます。",
+        "blankCount": 1,
+        "answers": [
+          "へ"
+        ],
+        "answer": "へ",
+        "explanation": "Chỉ đích đến của động từ di chuyển"
+      },
+      {
+        "id": "ex-b5-s1-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "まいにち でんしゃ (   ) かいしゃへ いきます。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Chỉ phương tiện di chuyển"
+      },
+      {
+        "id": "ex-b5-s1-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "きのう だれ (   ) スーパーへ いきましたか。",
+        "blankCount": 1,
+        "answers": [
+          "と"
+        ],
+        "answer": "と",
+        "explanation": "Chỉ người cùng làm: cùng với ai"
+      },
+      {
+        "id": "ex-b5-s1-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "らいしゅう どこ (   ) いきません。うちで やすみます。",
+        "blankCount": 1,
+        "answers": [
+          "も"
+        ],
+        "answer": "も",
+        "explanation": "Cấu trúc phủ định hoàn toàn: どこ［へ］も いきません"
+      },
+      {
+        "id": "ex-b5-s1-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "えきから がっこうまで あるいて (   ) いきました。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Đi bộ là あるいて, tuyệt đối KHÔNG điền trợ từ で hay bất kỳ trợ từ nào sau あるいて"
+      },
+      {
+        "id": "ex-b5-s1-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "マイク・ミラーさんは かぞく (   ) にほんへ きました。",
+        "blankCount": 1,
+        "answers": [
+          "と"
+        ],
+        "answer": "と",
+        "explanation": "Cùng với gia đình: かぞくと"
+      },
+      {
+        "id": "ex-b5-s1-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "わたしは ひとりで (   ) きょうとへ いきます。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Một mình là phó từ ひとりで, sau nó KHÔNG thêm trợ từ と"
+      },
+      {
+        "id": "ex-b5-s1-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "あなたは いつ (   ) くにへ かえりますか。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Từ nghi vấn thời gian いつ TUYỆT ĐỐI KHÔNG đi kèm trợ từ に"
+      },
+      {
+        "id": "ex-b5-s1-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "５がつ５にち (   ) ともだちの うちへ いきます。",
+        "blankCount": 1,
+        "answers": [
+          "に"
+        ],
+        "answer": "に",
+        "explanation": "Đứng sau mốc thời gian có con số cụ thể: ngày 5 tháng 5"
+      },
+      {
+        "id": "ex-b5-s1-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "この でんしゃは こうしえん (   ) いきませんよ。",
+        "blankCount": 1,
+        "answers": [
+          "へ"
+        ],
+        "answer": "へ",
+        "explanation": "Chỉ đích đến"
+      },
+      {
+        "id": "ex-b5-s1-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "なに (   ) とうきょうへ いきますか。— しんかんせん (   ) いきます。",
+        "blankCount": 2,
+        "answers": [
+          "で",
+          "で"
+        ],
+        "answer": "で / で",
+        "explanation": "Hỏi phương tiện: なにで; Trả lời phương tiện: しんかんせんで"
+      },
+      {
+        "id": "ex-b5-s1-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "ぎんこうは ９じ (   ) ３じ (   ) です。",
+        "blankCount": 2,
+        "answers": [
+          "から",
+          "まで"
+        ],
+        "answer": "から / まで",
+        "explanation": "Từ 9 giờ đến 3 giờ"
+      },
+      {
+        "id": "ex-b5-s1-q13",
+        "num": 13,
+        "kind": "fill_blank",
+        "prompt": "おとうとは じてんしゃ (   ) えきへ いきます。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Phương tiện xe đạp: じてんしゃで"
+      },
+      {
+        "id": "ex-b5-s1-q14",
+        "num": 14,
+        "kind": "fill_blank",
+        "prompt": "たんじょうびは ６がつ１４にち (   ) です。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Trước です ở đây đã có ngày tháng đóng vai trò vị ngữ, không cần に trước です"
+      },
+      {
+        "id": "ex-b5-s1-q15",
+        "num": 15,
+        "kind": "fill_blank",
+        "prompt": "せんしゅうの にちようび、どこ (   ) いきましたか。— どこ (   ) いきませんでした。",
+        "blankCount": 2,
+        "answers": [
+          "へ",
+          "も"
+        ],
+        "answer": "へ / も",
+        "explanation": "Hỏi: どこへ; Đáp phủ định hoàn toàn: どこ［へ］も いきませんでした"
+      }
+    ]
+  },
+  {
+    "id": "b5-s2",
+    "lessonId": 5,
+    "sectionNum": 2,
+    "title": "TRẮC NGHIỆM CHỌN ĐÁP ÁN ĐÚNG",
+    "instruction": "Khoanh tròn vào chữ cái (A, B, C hoặc D) trước đáp án chính xác nhất.",
+    "kind": "multiple_choice",
+    "questions": [
+      {
+        "id": "ex-b5-s2-q1",
+        "num": 1,
+        "kind": "multiple_choice",
+        "prompt": "わたしは まいあさ がっこうへ _________ いきます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "あるいて で"
+          },
+          {
+            "key": "B",
+            "text": "あるいて"
+          },
+          {
+            "key": "C",
+            "text": "あるいて に"
+          },
+          {
+            "key": "D",
+            "text": "あるいて と"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đi bộ là `あるいて いきます`, không dùng thêm bất kỳ trợ từ nào."
+      },
+      {
+        "id": "ex-b5-s2-q2",
+        "num": 2,
+        "kind": "multiple_choice",
+        "prompt": "Q: きのう どこへ いきましたか。",
+        "options": [
+          {
+            "key": "A",
+            "text": "どこへ"
+          },
+          {
+            "key": "B",
+            "text": "どこもへ"
+          },
+          {
+            "key": "C",
+            "text": "どこも"
+          },
+          {
+            "key": "D",
+            "text": "どこで"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Phủ định hoàn toàn: `どこも いきませんでした` (hoặc `どこへも`). Không có dạng `どこもへ`."
+      },
+      {
+        "id": "ex-b5-s2-q3",
+        "num": 3,
+        "kind": "multiple_choice",
+        "prompt": "たなかさんは _________ にほんへ きましたか。— きょねんの ９がつに きました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "いつに"
+          },
+          {
+            "key": "B",
+            "text": "いつ"
+          },
+          {
+            "key": "C",
+            "text": "なんじに"
+          },
+          {
+            "key": "D",
+            "text": "なんようび"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Từ nghi vấn `いつ` không được đi kèm với `に`."
+      },
+      {
+        "id": "ex-b5-s2-q4",
+        "num": 4,
+        "kind": "multiple_choice",
+        "prompt": "あした わたしは _________ デパートへ いきます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "ひとり と"
+          },
+          {
+            "key": "B",
+            "text": "ひとりで"
+          },
+          {
+            "key": "C",
+            "text": "ひとりに"
+          },
+          {
+            "key": "D",
+            "text": "ひとりへ"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đi một mình dùng cụm cố định `ひとりで`."
+      },
+      {
+        "id": "ex-b5-s2-q5",
+        "num": 5,
+        "kind": "multiple_choice",
+        "prompt": "４月４日 đọc là gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "よんがつ よんにち"
+          },
+          {
+            "key": "B",
+            "text": "しがつ よんにち"
+          },
+          {
+            "key": "C",
+            "text": "しがつ よっか"
+          },
+          {
+            "key": "D",
+            "text": "よんがつ よっか"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Tháng 4 đọc là `しがつ`, mùng 4 đọc là `よっか`."
+      },
+      {
+        "id": "ex-b5-s2-q6",
+        "num": 6,
+        "kind": "multiple_choice",
+        "prompt": "２０日 đọc là gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "にじゅうにち"
+          },
+          {
+            "key": "B",
+            "text": "はつか"
+          },
+          {
+            "key": "C",
+            "text": "はっか"
+          },
+          {
+            "key": "D",
+            "text": "ふつか"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Ngày 20 là ngày đặc biệt đọc là `はつか`."
+      },
+      {
+        "id": "ex-b5-s2-q7",
+        "num": 7,
+        "kind": "multiple_choice",
+        "prompt": "わたしは _________ でんしゃで いきます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "７がつ"
+          },
+          {
+            "key": "B",
+            "text": "らいしゅう"
+          },
+          {
+            "key": "C",
+            "text": "らいねん"
+          },
+          {
+            "key": "D",
+            "text": "えきへ"
+          }
+        ],
+        "answer": "D",
+        "explanation": "Các đáp án A, B, C đều chỉ thời gian đứng đầu câu không hợp với trợ từ `で`, D `えきへ` chỉ đích đến kết hợp với `でんしゃで いきます`."
+      },
+      {
+        "id": "ex-b5-s2-q8",
+        "num": 8,
+        "kind": "multiple_choice",
+        "prompt": "この でんしゃは こうしえんへ いきません_________。３ばんせんですよ。",
+        "options": [
+          {
+            "key": "A",
+            "text": "か"
+          },
+          {
+            "key": "B",
+            "text": "ね"
+          },
+          {
+            "key": "C",
+            "text": "よ"
+          },
+          {
+            "key": "D",
+            "text": "の"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Trợ từ cuối câu `よ` dùng để thông báo tin tức cho người nghe (\"không đi Koshien đâu đấy nhé!\")."
+      },
+      {
+        "id": "ex-b5-s2-q9",
+        "num": 9,
+        "kind": "multiple_choice",
+        "prompt": "Q: _________ とうきょうへ いきますか。— A: しんかんせんで いきます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "なにで"
+          },
+          {
+            "key": "B",
+            "text": "だれと"
+          },
+          {
+            "key": "C",
+            "text": "どこへ"
+          },
+          {
+            "key": "D",
+            "text": "いつ"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Trả lời phương tiện (Shinkansen) thì câu hỏi phải là `なにで` (Đi bằng gì?)."
+      },
+      {
+        "id": "ex-b5-s2-q10",
+        "num": 10,
+        "kind": "multiple_choice",
+        "prompt": "14日 đọc là gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "じゅうよんにち"
+          },
+          {
+            "key": "B",
+            "text": "じゅうしにち"
+          },
+          {
+            "key": "C",
+            "text": "じゅうよっか"
+          },
+          {
+            "key": "D",
+            "text": "とおよっか"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Ngày 14 đọc là `じゅうよっか` (có âm ngắt っ)."
+      },
+      {
+        "id": "ex-b5-s2-q11",
+        "num": 11,
+        "kind": "multiple_choice",
+        "prompt": "わたしは かのじょ_________ えいがかんへ いきます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "で"
+          },
+          {
+            "key": "B",
+            "text": "へ"
+          },
+          {
+            "key": "C",
+            "text": "と"
+          },
+          {
+            "key": "D",
+            "text": "に"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Đi cùng bạn gái dùng trợ từ `と` (`かのじょと`)."
+      },
+      {
+        "id": "ex-b5-s2-q12",
+        "num": 12,
+        "kind": "multiple_choice",
+        "prompt": "９月 đọc là gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "きゅうがつ"
+          },
+          {
+            "key": "B",
+            "text": "くがつ"
+          },
+          {
+            "key": "C",
+            "text": "ここのがつ"
+          },
+          {
+            "key": "D",
+            "text": "くんがつ"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Tháng 9 luôn đọc là `くがつ` (không dùng きゅうがつ)."
+      },
+      {
+        "id": "ex-b5-s2-q13",
+        "num": 13,
+        "kind": "multiple_choice",
+        "prompt": "Q: どうも ありがとう ございました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "どういたしまして"
+          },
+          {
+            "key": "B",
+            "text": "こちらこそ"
+          },
+          {
+            "key": "C",
+            "text": "おねがいします"
+          },
+          {
+            "key": "D",
+            "text": "しつれいですが"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Đáp lại câu cảm ơn `どうもありがとうございました` là `どういたしまして` (Không có chi)."
+      },
+      {
+        "id": "ex-b5-s2-q14",
+        "num": 14,
+        "kind": "multiple_choice",
+        "prompt": "やまださんは ７じはん_________ うち_________ かえります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "に / で"
+          },
+          {
+            "key": "B",
+            "text": "に / へ"
+          },
+          {
+            "key": "C",
+            "text": "で / へ"
+          },
+          {
+            "key": "D",
+            "text": "へ / に"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Giờ cụ thể đi với `に` (7じはんに), địa điểm về đi với `へ` (うちへ)."
+      },
+      {
+        "id": "ex-b5-s2-q15",
+        "num": 15,
+        "kind": "multiple_choice",
+        "prompt": "８日 đọc là gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "ようか"
+          },
+          {
+            "key": "B",
+            "text": "よっか"
+          },
+          {
+            "key": "C",
+            "text": "いつか"
+          },
+          {
+            "key": "D",
+            "text": "むいか"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Mùng 8 đọc là `ようか` (trường âm). Khác với mùng 4 là `よっか` (âm ngắt)."
+      }
+    ]
+  },
+  {
+    "id": "b5-s3",
+    "lessonId": 5,
+    "sectionNum": 3,
+    "title": "ĐẶT CÂU HỎI CHO PHẦN GẠCH CHÂN",
+    "instruction": "Hãy dùng từ để hỏi thích hợp (`どこへ`, `なにで`, `だれと`, `いつ`, `なんがつなんにち`) để đặt câu hỏi cho phần gạch chân dưới đây.",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b5-s3-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "わたしは **とうきょうへ** いきます。",
+        "answer": "あなたは どこへ いきますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "サントスさんは **ひこうきで** くにへ かえります。",
+        "answer": "サントスさんは なにで くにへ かえりますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "わたしは **ともだちと** びじゅつかんへ いきました。",
+        "answer": "あなたは だれと びじゅつかんへ いきましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "ミラーさんは **らいしゅうの げつようびに** アメリカへ いきます。",
+        "answer": "ミラーさんは いつ アメリカへ いきますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "わたしの たんじょうびは **10月20日** です。",
+        "answer": "あなたの たんじょうびは なんがつ なんにち ですか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "おとうとは **じてんしゃで** えきへ いきます。",
+        "answer": "おとうとは なにで えきへ いきますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "きのう **だれとも** あいませんでした。（ひとりで べんきょうしました）",
+        "answer": "きのう だれと あいましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "わたしは **スーパーへ** いきます。",
+        "answer": "あなたは どこへ いきますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "かれは **らいねん** にほんへ きます。",
+        "answer": "かれは いつ にほんへ きますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s3-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "きょうとまで **しんかんせんで** いきました。",
+        "answer": "きょうとまで なにで いきましたか。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b5-s4",
+    "lessonId": 5,
+    "sectionNum": 4,
+    "title": "SẮP XẾP TỪ THÀNH CÂU HOÀN CHỈNH",
+    "instruction": "Sắp xếp các cụm từ xáo trộn thành một câu đúng ngữ pháp tiếng Nhật.",
+    "kind": "word_order",
+    "questions": [
+      {
+        "id": "ex-b5-s4-q1",
+        "num": 1,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "いきます",
+          "でんしゃで",
+          "わたしは",
+          "がっこうへ"
+        ],
+        "answer": "わたしは でんしゃで がっこうへ いきます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q2",
+        "num": 2,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ともだちと",
+          "にほんへ",
+          "せんげつ",
+          "きました",
+          "カルナさんは"
+        ],
+        "answer": "カルナさんは せんげつ ともだちと にほんへ きました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q3",
+        "num": 3,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "かえりました",
+          "あるいて",
+          "えきから",
+          "うちまで"
+        ],
+        "answer": "えきから うちまで あるいて かえりました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q4",
+        "num": 4,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "いきませんでした",
+          "にちようび",
+          "どこも",
+          "きのうの"
+        ],
+        "answer": "きのうの にちようび、どこも いきませんでした。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q5",
+        "num": 5,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "タクシーで",
+          "びょういんへ",
+          "ははと",
+          "いきました"
+        ],
+        "answer": "ははと タクシーで びょういんへ いきました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q6",
+        "num": 6,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "くにへ",
+          "かえりますか",
+          "あなたは",
+          "いつ"
+        ],
+        "answer": "あなたは いつ くにへ かえりますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q7",
+        "num": 7,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "いきませんよ",
+          "この",
+          "バスは",
+          "えきへ"
+        ],
+        "answer": "この バスは えきへ いきませんよ。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q8",
+        "num": 8,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ひとりで",
+          "デパートへ",
+          "きょう",
+          "いきました"
+        ],
+        "answer": "きょう ひとりで デパートへ いきました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q9",
+        "num": 9,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "なんばんせんですか",
+          "とうきょういきの",
+          "でんしゃは",
+          "すみません"
+        ],
+        "answer": "すみません、とうきょういきの でんしゃは なんばんせんですか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s4-q10",
+        "num": 10,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "３がつ３にち",
+          "たんじょうびは",
+          "わたしの",
+          "です"
+        ],
+        "answer": "わたしの たんじょうびは ３がつ３にち です。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b5-s5",
+    "lessonId": 5,
+    "sectionNum": 5,
+    "title": "DỊCH CÂU HAI CHIỀU (VIỆT - NHẬT & NHẬT - VIỆT)",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b5-s5-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "Ngày mai tôi sẽ đi siêu thị cùng với mẹ bằng xe đạp.",
+        "answer": "あした わたしは じてんしゃで ははと スーパーへ いきます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "Tuần trước bạn đã đi đâu vậy? — Tôi không đi đâu cả, tôi đã ở nhà.",
+        "answer": "せんしゅう どこへ いきましたか。 — どこへも いきませんでした。うちで やすみました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "Anh Miller đã đến Nhật Bản vào ngày 14 tháng 4 bằng máy bay.",
+        "answer": "ミラーさんは ４がつ１４にちに ひこうきで にほんへ きました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "Tôi đi bộ một mình từ trường về nhà.",
+        "answer": "わたしは がっこうから うちまで ひとりで あるいて かえります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "Chuyến tàu này không đi đến Osaka đâu nhé!",
+        "answer": "この でんしゃは おおさかへ いきませんよ。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "わたしは らいしゅうの どようびに かぞくと きょうとへ いきます。",
+        "answer": "Thứ Bảy tuần sau tôi sẽ đi Kyoto cùng gia đình.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "Q: なにで えきへ いきますか。 — A: バスで いきます。",
+        "answer": "Q: Bạn đi đến nhà ga bằng gì? — A: Tôi đi bằng xe buýt.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "Q: いつ くにへ かえりますか。 — A: らいねんの ８がつに かえります。",
+        "answer": "Q: Khi nào bạn sẽ về nước? — A: Tháng 8 năm sau tôi sẽ về.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "きのうは どこへも いきませんでした。うちで にほんごを べんきょうしました。",
+        "answer": "Hôm qua tôi không đi đâu cả. Tôi đã học tiếng Nhật ở nhà.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s5-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "Q: すみません、こうしえんまで なんばんせんですか。 — A: ５ばんせんですよ。",
+        "answer": "Q: Xin lỗi, tàu đi Koshien là ở sân ga số mấy ạ? — A: Sân ga số 5 đấy nhé.",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b5-s6",
+    "lessonId": 5,
+    "sectionNum": 6,
+    "title": "ĐỌC HIỂU ĐOẠN VĂN & HỘI THOẠI NGẮN",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b5-s6-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "ナムさんは いつ、なにで にほんへ きましたか。",
+        "answer": "X",
+        "explanation": "Giá vé là 480円 chứ không phải 580円"
+      },
+      {
+        "id": "ex-b5-s6-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "ナムさんは せんしゅうの にちようび、だれと どこへ いきましたか。",
+        "answer": "O",
+        "explanation": "Đi tàu ở sân ga số 3 - 3ばんせん"
+      },
+      {
+        "id": "ex-b5-s6-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "ナムさんは なにで きょうとへ いきましたか。",
+        "answer": "しんかんせんで いきました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s6-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "ナムさんは らいしゅう どこへ いきますか。",
+        "answer": "どこへも いきません。うちで やすみます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b5-s6-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "[ ... ] 横浜までの きっぷは 580円です。",
+        "answer": "X",
+        "explanation": "Giá vé là 480円 chứ không phải 580円"
+      },
+      {
+        "id": "ex-b5-s6-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "[ ... ] 横浜いきの でんしゃは 3ばんせんから でます。",
+        "answer": "O",
+        "explanation": "Đi tàu ở sân ga số 3 - 3ばんせん"
+      }
+    ]
+  },
+  {
+    "id": "b6-s1",
+    "lessonId": 6,
+    "sectionNum": 1,
+    "title": "ĐIỀN TRỢ TỪ THÍCH HỢP VÀO CHỖ TRỐNG",
+    "instruction": "Điền trợ từ thích hợp (",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b6-s1-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "わたしは まいあさ パン (          ) たべます。",
+        "blankCount": 1,
+        "answers": [
+          "を"
+        ],
+        "answer": "を",
+        "explanation": "Tân ngữ trực tiếp của hành động ăn bánh mì: パンを たべます"
+      },
+      {
+        "id": "ex-b6-s1-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "しょくどう (          ) ひるごはんを たべました。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Chỉ nơi chốn diễn ra hành động ăn cơm: しょくどうで"
+      },
+      {
+        "id": "ex-b6-s1-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "けさ なに (          ) たべませんでした。おなかが すきました。",
+        "blankCount": 1,
+        "answers": [
+          "も"
+        ],
+        "answer": "も",
+        "explanation": "Cấu trúc phủ định hoàn toàn: なにも たべませんでした - không ăn gì cả"
+      },
+      {
+        "id": "ex-b6-s1-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "あした いっしょに テニスを しません (          )。",
+        "blankCount": 1,
+        "answers": [
+          "か"
+        ],
+        "answer": "か",
+        "explanation": "Tạo mẫu câu rủ rê: テニスを しませんか"
+      },
+      {
+        "id": "ex-b6-s1-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "えきで ともだち (          ) あいました。",
+        "blankCount": 1,
+        "answers": [
+          "に"
+        ],
+        "answer": "に",
+        "explanation": "Đi với động từ gặp gỡ: ともだちに あいました"
+      },
+      {
+        "id": "ex-b6-s1-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "としょかん (          ) ほんを よみます。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Chỉ nơi chốn hành động đọc sách: としょかんで"
+      },
+      {
+        "id": "ex-b6-s1-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "にちようび どこ (          ) いきませんでした。うちで やすみました。",
+        "blankCount": 1,
+        "answers": [
+          "も"
+        ],
+        "answer": "も",
+        "explanation": "Cấu trúc phủ định di chuyển: どこ［へ］も いきませんでした"
+      },
+      {
+        "id": "ex-b6-s1-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "わたしは いつも (          ) ７じに おきます。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Phó từ tần suất いつも không đi kèm trợ từ"
+      },
+      {
+        "id": "ex-b6-s1-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "ロビーで しゃしん (          ) とりました。",
+        "blankCount": 1,
+        "answers": [
+          "を"
+        ],
+        "answer": "を",
+        "explanation": "Tân ngữ trực tiếp của hành động chụp ảnh: しゃしんを とりました"
+      },
+      {
+        "id": "ex-b6-s1-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "まいにち ９じ (          ) ５じ (          ) はたらきます。",
+        "blankCount": 2,
+        "answers": [
+          "から",
+          "まで"
+        ],
+        "answer": "から / まで",
+        "explanation": "Từ 9 giờ đến 5 giờ: 9じから 5じまで"
+      },
+      {
+        "id": "ex-b6-s1-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "なに (          ) とうきょうへ いきますか。— しんかんせん (          ) いきます。",
+        "blankCount": 2,
+        "answers": [
+          "で",
+          "で"
+        ],
+        "answer": "で / で",
+        "explanation": "Hỏi phương tiện: なにで; Phương tiện Shinkansen: しんかんせんで"
+      },
+      {
+        "id": "ex-b6-s1-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "この えいがは とても おもしろいですよ。いっしょに み (          )。",
+        "blankCount": 1,
+        "answers": [
+          "ましょう"
+        ],
+        "answer": "ましょう",
+        "explanation": "Lời đề nghị cùng làm: いっしょに みましょう"
+      },
+      {
+        "id": "ex-b6-s1-q13",
+        "num": 13,
+        "kind": "fill_blank",
+        "prompt": "デパート (          ) かばんを かいました。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Chỉ nơi diễn ra hành động mua cặp: デパートで"
+      },
+      {
+        "id": "ex-b6-s1-q14",
+        "num": 14,
+        "kind": "fill_blank",
+        "prompt": "おとうとは ときどき (          ) にわで サッカーを します。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Phó từ ときどき không đi kèm trợ từ"
+      },
+      {
+        "id": "ex-b6-s1-q15",
+        "num": 15,
+        "kind": "fill_blank",
+        "prompt": "あしたの ばん、なに (          ) しますか。— ビールを のみます。",
+        "blankCount": 1,
+        "answers": [
+          "を"
+        ],
+        "answer": "を",
+        "explanation": "Hỏi làm gì: なにを しますか"
+      }
+    ]
+  },
+  {
+    "id": "b6-s2",
+    "lessonId": 6,
+    "sectionNum": 2,
+    "title": "TRẮC NGHIỆM CHỌN ĐÁP ÁN ĐÚNG",
+    "instruction": "Khoanh tròn vào chữ cái (A, B, C hoặc D) trước đáp án chính xác nhất.",
+    "kind": "multiple_choice",
+    "questions": [
+      {
+        "id": "ex-b6-s2-q1",
+        "num": 1,
+        "kind": "multiple_choice",
+        "prompt": "わたしは まいにち レストラン_________ ひるごはんを たべます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "へ"
+          },
+          {
+            "key": "B",
+            "text": "で"
+          },
+          {
+            "key": "C",
+            "text": "に"
+          },
+          {
+            "key": "D",
+            "text": "を"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Nơi diễn ra hành động ăn cơm dùng trợ từ `で`."
+      },
+      {
+        "id": "ex-b6-s2-q2",
+        "num": 2,
+        "kind": "multiple_choice",
+        "prompt": "Q: けさ なにか たべましたか。",
+        "options": [
+          {
+            "key": "A",
+            "text": "なにを"
+          },
+          {
+            "key": "B",
+            "text": "なにへ"
+          },
+          {
+            "key": "C",
+            "text": "なにも"
+          },
+          {
+            "key": "D",
+            "text": "なにで"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Phủ định hoàn toàn \"đã không ăn gì cả\" là `なにも たべませんでした`."
+      },
+      {
+        "id": "ex-b6-s2-q3",
+        "num": 3,
+        "kind": "multiple_choice",
+        "prompt": "いっしょに ビールを _________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "のみませんか"
+          },
+          {
+            "key": "B",
+            "text": "のみません"
+          },
+          {
+            "key": "C",
+            "text": "のみますか"
+          },
+          {
+            "key": "D",
+            "text": "のみませんでした"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Rủ rê cùng uống bia dùng mẫu `のみませんか`."
+      },
+      {
+        "id": "ex-b6-s2-q4",
+        "num": 4,
+        "kind": "multiple_choice",
+        "prompt": "Q: どこ_________ その かばんを かいましたか。 — A: デパートで かいました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "へ"
+          },
+          {
+            "key": "B",
+            "text": "で"
+          },
+          {
+            "key": "C",
+            "text": "に"
+          },
+          {
+            "key": "D",
+            "text": "を"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Hỏi nơi diễn ra hành động mua sắm dùng `どこで`."
+      },
+      {
+        "id": "ex-b6-s2-q5",
+        "num": 5,
+        "kind": "multiple_choice",
+        "prompt": "あした えきで やまださん_________ あいます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "を"
+          },
+          {
+            "key": "B",
+            "text": "で"
+          },
+          {
+            "key": "C",
+            "text": "に"
+          },
+          {
+            "key": "D",
+            "text": "へ"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Gặp gỡ ai đó dùng trợ từ `に` đi với `あいます`."
+      },
+      {
+        "id": "ex-b6-s2-q6",
+        "num": 6,
+        "kind": "multiple_choice",
+        "prompt": "ちょっと やすみ_________。 — ええ、そうしましょう。",
+        "options": [
+          {
+            "key": "A",
+            "text": "ませんか"
+          },
+          {
+            "key": "B",
+            "text": "ましょう"
+          },
+          {
+            "key": "C",
+            "text": "ました"
+          },
+          {
+            "key": "D",
+            "text": "ます"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Lời đề nghị cùng nghỉ một chút: `ちょっと やすみましょう`."
+      },
+      {
+        "id": "ex-b6-s2-q7",
+        "num": 7,
+        "kind": "multiple_choice",
+        "prompt": "Từ \"何時\" đọc là gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "なにじ"
+          },
+          {
+            "key": "B",
+            "text": "なんじ"
+          },
+          {
+            "key": "C",
+            "text": "なじ"
+          },
+          {
+            "key": "D",
+            "text": "なんとき"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đứng trước lượng từ đếm giờ, chữ 何 đọc là `なん` $\\rightarrow$ `なんじ`."
+      },
+      {
+        "id": "ex-b6-s2-q8",
+        "num": 8,
+        "kind": "multiple_choice",
+        "prompt": "Từ \"何を食べますか\" chữ \"何\" đọc là gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "なに"
+          },
+          {
+            "key": "B",
+            "text": "なん"
+          },
+          {
+            "key": "C",
+            "text": "なんで"
+          },
+          {
+            "key": "D",
+            "text": "なにを"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Đứng trước trợ từ を, chữ 何 đọc là `なに` $\\rightarrow$ `なにを`."
+      },
+      {
+        "id": "ex-b6-s2-q9",
+        "num": 9,
+        "kind": "multiple_choice",
+        "prompt": "わたしは _________ あさごはんを たべます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "いつもに"
+          },
+          {
+            "key": "B",
+            "text": "いつもで"
+          },
+          {
+            "key": "C",
+            "text": "いつも"
+          },
+          {
+            "key": "D",
+            "text": "いつもを"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Phó từ `いつも` đứng độc lập, không thêm trợ từ phía sau."
+      },
+      {
+        "id": "ex-b6-s2-q10",
+        "num": 10,
+        "kind": "multiple_choice",
+        "prompt": "きのう サッカーを しました。_________ ビールを のみました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "それから"
+          },
+          {
+            "key": "B",
+            "text": "それで"
+          },
+          {
+            "key": "C",
+            "text": "そしては"
+          },
+          {
+            "key": "D",
+            "text": "ですから"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Liên từ chỉ hành động tiếp theo theo trình tự thời gian là `それから` (Sau đó)."
+      },
+      {
+        "id": "ex-b6-s2-q11",
+        "num": 11,
+        "kind": "multiple_choice",
+        "prompt": "Q: いっしょに えいがを みませんか。 — A: すみません、ちょっと_________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "いいですね"
+          },
+          {
+            "key": "B",
+            "text": "みましょう"
+          },
+          {
+            "key": "C",
+            "text": "つごうが…"
+          },
+          {
+            "key": "D",
+            "text": "…"
+          }
+        ],
+        "answer": "D",
+        "explanation": "Cách từ chối khéo lịch sự của người Nhật: `すみません、ちょっと…`."
+      },
+      {
+        "id": "ex-b6-s2-q12",
+        "num": 12,
+        "kind": "multiple_choice",
+        "prompt": "わたしは あした とうきょう_________ いきます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "で"
+          },
+          {
+            "key": "B",
+            "text": "へ"
+          },
+          {
+            "key": "C",
+            "text": "を"
+          },
+          {
+            "key": "D",
+            "text": "に"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đích đến của động từ di chuyển `いきます` dùng trợ từ `へ`."
+      },
+      {
+        "id": "ex-b6-s2-q13",
+        "num": 13,
+        "kind": "multiple_choice",
+        "prompt": "にわで しゃしん_________ とりました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "を"
+          },
+          {
+            "key": "B",
+            "text": "で"
+          },
+          {
+            "key": "C",
+            "text": "に"
+          },
+          {
+            "key": "D",
+            "text": "へ"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Chụp ảnh là ngoại động từ mang tân ngữ: `しゃしんを とります`."
+      },
+      {
+        "id": "ex-b6-s2-q14",
+        "num": 14,
+        "kind": "multiple_choice",
+        "prompt": "たばこ_________ すいますか。 — いいえ、すいません。",
+        "options": [
+          {
+            "key": "A",
+            "text": "が"
+          },
+          {
+            "key": "B",
+            "text": "で"
+          },
+          {
+            "key": "C",
+            "text": "を"
+          },
+          {
+            "key": "D",
+            "text": "に"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Hút thuốc lá: `たばこを すいます`."
+      },
+      {
+        "id": "ex-b6-s2-q15",
+        "num": 15,
+        "kind": "multiple_choice",
+        "prompt": "Q: なに_________ ほんを かいましたか。 — A: にほんごの ほんです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "の"
+          },
+          {
+            "key": "B",
+            "text": "を"
+          },
+          {
+            "key": "C",
+            "text": "で"
+          },
+          {
+            "key": "D",
+            "text": "に"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Hỏi nội dung sách: `なんの ほんですか` (Sách về cái gì)."
+      }
+    ]
+  },
+  {
+    "id": "b6-s3",
+    "lessonId": 6,
+    "sectionNum": 3,
+    "title": "CHIA ĐỘNG TỪ & BIẾN ĐỔI THỂ RỦ RÊ (`Vませんか / Vましょう`)",
+    "instruction": "Chuyển các động từ trong ngoặc theo đúng mẫu yêu cầu của hội thoại rủ rê và đề nghị.",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b6-s3-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "A: いっしょに おちゃを (のみます",
+        "answer": "のみませんか / のみましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "A: ちょっと (やすみます",
+        "answer": "やすみましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "A: にちようびに サッカーを (します",
+        "answer": "しませんか / しましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "A: あした えいがを (みます",
+        "answer": "みませんか",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "A: こんばん いっしょに レストランへ (いきます",
+        "answer": "いきませんか / いきましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "A: つぎの ふつうでんしゃに (のります",
+        "answer": "のりましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "A: こうえんで しゃしんを (とります",
+        "answer": "とりませんか / とりましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "A: ここで ひるごはんを (たべます",
+        "answer": "たべませんか / たべましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "A: もう おそいですから、(かえります",
+        "answer": "かえりましょう",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s3-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "A: どようびに テニスを (します",
+        "answer": "しませんか",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b6-s4",
+    "lessonId": 6,
+    "sectionNum": 4,
+    "title": "ĐẶT CÂU HỎI CHO PHẦN GẠCH CHÂN",
+    "instruction": "Hãy dùng từ để hỏi thích hợp (`なにを`, `どこで`, `だれと`, `だれに`, `どこへ`) để đặt câu hỏi cho phần in đậm gạch chân.",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b6-s4-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "わたしは **パンと たまごを** たべました。",
+        "answer": "あなたは なにを たべましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "ミラーさんは **しょくどうで** ひるごはんを たべます。",
+        "answer": "ミラーさんは どこで ひるごはんを たべますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "けさ **ともだちに** あいました。",
+        "answer": "けさ だれに あいましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "わたしは **としょかんで** ほんを よみました。",
+        "answer": "あなたは どこで ほんを よみましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "あした **サッカーを** します。",
+        "answer": "あした なにを しますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "さとうさんは **やまださんと** テニスを しました。",
+        "answer": "さとうさんは だれと テニスを しましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "**デパートで** その シャツを かいました。",
+        "answer": "どこで その シャツを かいましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "わたしは まいばん **テレビを** みます。",
+        "answer": "あなたは まいばん なにを みますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "きのう **どこへも** いきませんでした。",
+        "answer": "きのう どこへ いきましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s4-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "にちようび **えいがを** みました。",
+        "answer": "にちようび なにを しましたか。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b6-s5",
+    "lessonId": 6,
+    "sectionNum": 5,
+    "title": "SẮP XẾP CỤM TỪ THÀNH CÂU HOÀN CHỈNH",
+    "instruction": "Sắp xếp các cụm từ xáo trộn thành câu có nghĩa và đúng chuẩn ngữ pháp tiếng Nhật.",
+    "kind": "word_order",
+    "questions": [
+      {
+        "id": "ex-b6-s5-q1",
+        "num": 1,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "たべます",
+          "パンを",
+          "まいあさ",
+          "わたしは"
+        ],
+        "answer": "わたしは まいあさ パンを たべます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q2",
+        "num": 2,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ひるごはんを",
+          "しょくどうで",
+          "ともだちと",
+          "たべました"
+        ],
+        "answer": "しょくどうで ともだちと ひるごはんを たべました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q3",
+        "num": 3,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "のみませんか",
+          "いっしょに",
+          "おちゃを",
+          "ロビーで"
+        ],
+        "answer": "ロビーで いっしょに おちゃを のみませんか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q4",
+        "num": 4,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "あいました",
+          "えきで",
+          "きのう",
+          "かのじょに"
+        ],
+        "answer": "きのう えきで かのじょに あいました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q5",
+        "num": 5,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "たべませんでした",
+          "なにも",
+          "けさ",
+          "わたしは"
+        ],
+        "answer": "わたしは けさ なにも たべませんでした。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q6",
+        "num": 6,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "やすみましょう",
+          "つかれましたから",
+          "ちょっと"
+        ],
+        "answer": "つかれましたから、ちょっと やすみましょう。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q7",
+        "num": 7,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "かいました",
+          "スーパーで",
+          "くだものを",
+          "やさいと"
+        ],
+        "answer": "スーパーで やさいと くだものを かいました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q8",
+        "num": 8,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "テレビを",
+          "ときどき",
+          "みます",
+          "うちで"
+        ],
+        "answer": "うちで ときどき テレビを みます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q9",
+        "num": 9,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "サッカーを",
+          "あした",
+          "しませんか",
+          "こうえんで"
+        ],
+        "answer": "あした こうえんで サッカーを しませんか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s5-q10",
+        "num": 10,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "手紙を",
+          "へやで",
+          "かきました",
+          "それから",
+          "ねました"
+        ],
+        "answer": "へやで 手紙を かきました。それから ねました。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b6-s6",
+    "lessonId": 6,
+    "sectionNum": 6,
+    "title": "DỊCH CÂU HAI CHIỀU (VIỆT - NHẬT & NHẬT - VIỆT)",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b6-s6-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "Bạn có muốn cùng uống cà phê với tôi ở nhà hàng không?",
+        "answer": "レストランで いっしょに コーヒーを のみませんか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "Sáng nay tôi đã không ăn gì cả.",
+        "answer": "けさ わたしは なにも たべませんでした。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "Ngày mai chúng ta cùng nhau chụp ảnh ở vườn nhé! — Được đấy nhỉ!",
+        "answer": "あした にわで いっしょに しゃしんを とりましょう！ — ええ、いいですね！",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "Chiều hôm qua tôi đã gặp thầy giáo ở nhà ga.",
+        "answer": "きのうの ごご、えきで せんせいに あいました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "Tôi luôn luôn đọc sách ở thư viện. Sau đó tôi đi bộ về nhà.",
+        "answer": "わたしは いつも としょかんで ほんを よみます。それから あるいて うちへ かえります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "いっしょに おおさかじょうこうえんへ はなみに いきませんか。",
+        "answer": "Cùng đi ngắm hoa ở công viên lâu đài Osaka với tôi không?",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "Q: どこで その ＣＤを かいましたか。 — A: えきまえの みせで かいました。",
+        "answer": "Q: Bạn đã mua chiếc đĩa CD đó ở đâu vậy? — A: Tôi đã mua ở cửa tiệm trước nhà ga.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "きのうの ばん、なにも しませんでした。うちで おんがくを ききました。",
+        "answer": "Tối hôm qua tôi đã không làm gì cả. Tôi đã nghe nhạc ở nhà.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "ちょっと やすみましょう。それから ジュースを のみましょう。",
+        "answer": "Chúng ta hãy nghỉ ngơi một lát nào. Sau đó cùng uống nước trái cây nhé.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b6-s6-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "Q: にちようび、いっしょに テニスを しませんか。 — A: すみません、ちょっと…。",
+        "answer": "Q: Chủ Nhật này cùng chơi quần vợt với tôi không? — A: Xin lỗi, e là hơi khó ạ...",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b6-s7",
+    "lessonId": 6,
+    "sectionNum": 7,
+    "title": "ĐỌC HIỂU ĐOẠN VĂN & HỘI THOẠI TÌNH HUỐNG",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b6-s7-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "### BÀI ĐỌC 1: Ngày nghỉ của anh Miller\n> ミラーさんは 毎朝 ７時に 起きます。  \n> 朝ごはんは いつも パンと 卵を 食べます。牛乳を 飲みます。  \n> 先週の 土曜日に 友達の 田中さんと 大阪城公園へ 行きました。  \n> 公園で 写真を たくさん 撮りました。それから レストランで 昼ごはんを 食べました。  \n> 日曜日は どこへも 行きませんでした。うちで 手紙を 書きました。夜 ビデオを 見ました。\n\n**Trả lời các câu hỏi sau:**\n1. ミラーさんは 毎朝 朝ごはんに 何を 食べますか。  \n   $\\rightarrow$                                                                                                    \n2. 先週の 土曜日、誰と どこへ 行きましたか。  \n   $\\rightarrow$                                                                                                    \n3. 公園で 何を しましたか。  \n   $\\rightarrow$                                                                                                    \n4. 日曜日に どこかへ 行きましたか。何を しましたか。  \n   $\\rightarrow$                                                                                                    \n\n---\n\n### BÀI ĐỌC 2: Hội thoại rủ rê\n> **佐藤:** リーさん、あしたの 晩 ひまですか。  \n> **リー:** ええ、ひまですよ。何ですか。  \n> **佐藤:** いっしょに ビールを 飲みませんか。駅の 前に 新しい 店が ありますよ。  \n> **リー:** いいですね。飲みましょう。何時に 会いましょうか。  \n> **佐藤:** ６時半は どうですか。  \n> **リー:** わかりました。じゃ、また あした。\n\n**Đánh dấu Đúng (O) hoặc Sai (X):**\n1. [          ] 佐藤さんと リーさんは あしたの 晩 ビールを 飲みます。\n2. [          ] ２人は 会社の 食堂で 会います。\n3. [          ] ２人は ６時半に 会います。\n\n---\n---",
+        "answer": "### BÀI ĐỌC 1:\n1. **パンと 卵を 食べます。牛乳を 飲みます。** *(Ăn bánh mì, trứng và uống sữa bò)*\n2. **友達の 田中さんと 大阪城公園へ 行きました。** *(Đi công viên lâu đài Osaka cùng bạn Tanaka)*\n3. **写真を たくさん 撮りました。それから レストランで 昼ごはんを 食べました。** *(Chụp nhiều ảnh, sau đó ăn trưa ở nhà hàng)*\n4. **どこへも 行きませんでした。うちで 手紙を 書きました。夜 ビデオを 見ました。** *(Không đi đâu cả. Đã viết thư ở nhà và buổi tối xem video)*\n\n### BÀI ĐỌC 2:\n1. **O** *(Đúng, tối mai hai người sẽ cùng uống bia)*\n2. **X** *(Sai, họ gặp nhau ở quán mới trước ga chứ không phải nhà ăn công ty)*\n3. **O** *(Đúng, hẹn gặp lúc 6 giờ 30 phút)*",
+        "explanation": "",
+        "isMarkdownBlock": true
+      }
+    ]
+  },
+  {
+    "id": "b7-s1",
+    "lessonId": 7,
+    "sectionNum": 1,
+    "title": "ĐIỀN TRỢ TỪ THÍCH HỢP VÀO CHỖ TRỐNG",
+    "instruction": "Điền trợ từ thích hợp (",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b7-s1-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "わたしは はし (          ) ごはんを たべます。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Công cụ ăn cơm: はしで"
+      },
+      {
+        "id": "ex-b7-s1-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "にほんご (          ) レポートを かきました。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Ngôn ngữ viết báo cáo: にほんごで"
+      },
+      {
+        "id": "ex-b7-s1-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "わたしは きむらさん (          ) はなを あげました。",
+        "blankCount": 1,
+        "answers": [
+          "に"
+        ],
+        "answer": "に",
+        "explanation": "Người nhận hoa từ mình: きむらさんに あげました"
+      },
+      {
+        "id": "ex-b7-s1-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "わたしは やまださん (          ) シャツを もらいました。",
+        "blankCount": 1,
+        "answers": [
+          "に (hoặc から)"
+        ],
+        "answer": "に (hoặc から)",
+        "explanation": "Người trao áo sơ mi cho mình: やまださんに もらいました"
+      },
+      {
+        "id": "ex-b7-s1-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "ぎんこう (          ) おかねを かりました。",
+        "blankCount": 1,
+        "answers": [
+          "から"
+        ],
+        "answer": "から",
+        "explanation": "Nơi/tổ chức cho vay tiền: ぎんこうから かりました"
+      },
+      {
+        "id": "ex-b7-s1-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "ともだち (          ) でんわを かけました。",
+        "blankCount": 1,
+        "answers": [
+          "に"
+        ],
+        "answer": "に",
+        "explanation": "Đối tượng nhận cuộc gọi: ともだちに でんわを かけました"
+      },
+      {
+        "id": "ex-b7-s1-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "ワットせんせい (          ) えいごを ならいます。",
+        "blankCount": 1,
+        "answers": [
+          "に (hoặc から)"
+        ],
+        "answer": "に (hoặc から)",
+        "explanation": "Người dạy cho mình học: ワットせんせいに ならいます"
+      },
+      {
+        "id": "ex-b7-s1-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "はさみ (          ) かみを きります。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Công cụ cắt giấy: はさみで"
+      },
+      {
+        "id": "ex-b7-s1-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "「さようなら」 (          ) えいご (          ) なんですか。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "で"
+        ],
+        "answer": "は / で",
+        "explanation": "Chủ đề từ vựng `は`, bằng tiếng Anh `えいごで`"
+      },
+      {
+        "id": "ex-b7-s1-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "カリナさんに ＣＤ (          ) かしました。",
+        "blankCount": 1,
+        "answers": [
+          "を"
+        ],
+        "answer": "を",
+        "explanation": "Tân ngữ đĩa CD: ＣＤを かしました"
+      },
+      {
+        "id": "ex-b7-s1-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "もう (          ) ひるごはんを たべましたか。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Phó từ `もう` đứng độc lập, không có trợ từ"
+      },
+      {
+        "id": "ex-b7-s1-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "わたしは ちち (          ) パソコンを もらいました。",
+        "blankCount": 1,
+        "answers": [
+          "に (hoặc から)"
+        ],
+        "answer": "に (hoặc から)",
+        "explanation": "Nhận máy tính từ bố mình: ちちに もらいました"
+      },
+      {
+        "id": "ex-b7-s1-q13",
+        "num": 13,
+        "kind": "fill_blank",
+        "prompt": "きのう ともだちの うち (          ) ばんごはんを たべました。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Nơi diễn ra hành động ăn tối: ともだちのうちで"
+      },
+      {
+        "id": "ex-b7-s1-q14",
+        "num": 14,
+        "kind": "fill_blank",
+        "prompt": "やまださんは わたし (          ) かんじを おしえました。",
+        "blankCount": 1,
+        "answers": [
+          "に"
+        ],
+        "answer": "に",
+        "explanation": "Người được anh Yamada dạy Kanji: わたしに おしえました"
+      },
+      {
+        "id": "ex-b7-s1-q15",
+        "num": 15,
+        "kind": "fill_blank",
+        "prompt": "たなかさんは メール (          ) しゃしんを おくりました。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Phương tiện/công cụ gửi ảnh: メールで"
+      }
+    ]
+  },
+  {
+    "id": "b7-s2",
+    "lessonId": 7,
+    "sectionNum": 2,
+    "title": "TRẮC NGHIỆM CHỌN ĐÁP ÁN ĐÚNG",
+    "instruction": "Khoanh tròn vào chữ cái (A, B, C hoặc D) trước đáp án chính xác nhất.",
+    "kind": "multiple_choice",
+    "questions": [
+      {
+        "id": "ex-b7-s2-q1",
+        "num": 1,
+        "kind": "multiple_choice",
+        "prompt": "わたしは スプーン_________ カレーを たべます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "に"
+          },
+          {
+            "key": "B",
+            "text": "を"
+          },
+          {
+            "key": "C",
+            "text": "で"
+          },
+          {
+            "key": "D",
+            "text": "へ"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Công cụ ăn uống dùng trợ từ `で`: `スプーンで`."
+      },
+      {
+        "id": "ex-b7-s2-q2",
+        "num": 2,
+        "kind": "multiple_choice",
+        "prompt": "Q: もう しゅくだいを しましたか。 — A: いいえ、_________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "もう しませんでした"
+          },
+          {
+            "key": "B",
+            "text": "まだ しませんでした"
+          },
+          {
+            "key": "C",
+            "text": "まだです"
+          },
+          {
+            "key": "D",
+            "text": "しませんでした"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Phủ định cho câu hỏi `もう Vましたか` bắt buộc dùng `いいえ、まだです`."
+      },
+      {
+        "id": "ex-b7-s2-q3",
+        "num": 3,
+        "kind": "multiple_choice",
+        "prompt": "わたしは ミラーさん_________ ワインを もらいました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "を"
+          },
+          {
+            "key": "B",
+            "text": "で"
+          },
+          {
+            "key": "C",
+            "text": "へ"
+          },
+          {
+            "key": "D",
+            "text": "に"
+          }
+        ],
+        "answer": "D",
+        "explanation": "Nhận từ ai dùng `に` (hoặc `から`)."
+      },
+      {
+        "id": "ex-b7-s2-q4",
+        "num": 4,
+        "kind": "multiple_choice",
+        "prompt": "さとうさんは カリナさんに おかねを _________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "かりました"
+          },
+          {
+            "key": "B",
+            "text": "もらいました"
+          },
+          {
+            "key": "C",
+            "text": "かしました"
+          },
+          {
+            "key": "D",
+            "text": "ならいました"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Chị Sato cho chị Karina mượn tiền: `かしました`. (Nếu chọn A/B/D đều sai logic chiều cho-nhận với người nhận là Karina đi với `に`)."
+      },
+      {
+        "id": "ex-b7-s2-q5",
+        "num": 5,
+        "kind": "multiple_choice",
+        "prompt": "わたしは かいしゃ_________ パソコンを かりました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "から"
+          },
+          {
+            "key": "B",
+            "text": "を"
+          },
+          {
+            "key": "C",
+            "text": "で"
+          },
+          {
+            "key": "D",
+            "text": "へ"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Mượn/nhận từ tổ chức (công ty `かいしゃ`) dùng `から`."
+      },
+      {
+        "id": "ex-b7-s2-q6",
+        "num": 6,
+        "kind": "multiple_choice",
+        "prompt": "Q: 「Thank you」は にほんごで なんですか。 — A: _________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "「ありがとう」です"
+          },
+          {
+            "key": "B",
+            "text": "「すみません」です"
+          },
+          {
+            "key": "C",
+            "text": "「ごめんください」です"
+          },
+          {
+            "key": "D",
+            "text": "「いただきます」です"
+          }
+        ],
+        "answer": "A",
+        "explanation": "\"Thank you\" trong tiếng Nhật là `ありがとう`."
+      },
+      {
+        "id": "ex-b7-s2-q7",
+        "num": 7,
+        "kind": "multiple_choice",
+        "prompt": "わたしは わたしの _________ に とけいを もらいました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "おとうさん"
+          },
+          {
+            "key": "B",
+            "text": "ちち"
+          },
+          {
+            "key": "C",
+            "text": "おかあさん"
+          },
+          {
+            "key": "D",
+            "text": "ごしゅじん"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Nói về bố của bản thân mình (`わたしの...`) với người ngoài phải dùng từ khiêm nhường `ちち`."
+      },
+      {
+        "id": "ex-b7-s2-q8",
+        "num": 8,
+        "kind": "multiple_choice",
+        "prompt": "けさ ともだちに でんわを _________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "あげました"
+          },
+          {
+            "key": "B",
+            "text": "おくりました"
+          },
+          {
+            "key": "C",
+            "text": "かけました"
+          },
+          {
+            "key": "D",
+            "text": "しました"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Gọi điện thoại đi với động từ `かけます`: `でんわを かけました`."
+      },
+      {
+        "id": "ex-b7-s2-q9",
+        "num": 9,
+        "kind": "multiple_choice",
+        "prompt": "Câu nào sau đây **SAI** về mặt ngữ pháp trong tiếng Nhật sơ cấp?",
+        "options": [
+          {
+            "key": "A",
+            "text": "わたしは やまださんに はなを あげました。"
+          },
+          {
+            "key": "B",
+            "text": "わたしは やまださんに はなを もらいました。"
+          },
+          {
+            "key": "C",
+            "text": "やまださんは わたしに はなを あげました。"
+          },
+          {
+            "key": "D",
+            "text": "やまださんは わたしに にほんごを おしえました。"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Bẫy cốt lõi Bài 7: Không dùng `あげます` khi người khác cho bản thân mình (`わたし`). Phải đổi sang `わたしは やまださんに はなを もらいました`."
+      },
+      {
+        "id": "ex-b7-s2-q10",
+        "num": 10,
+        "kind": "multiple_choice",
+        "prompt": "Khi đến nhà bạn người Nhật và bấm chuông ở cửa, bạn nói câu gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "いらっしゃい。"
+          },
+          {
+            "key": "B",
+            "text": "ごめんください。"
+          },
+          {
+            "key": "C",
+            "text": "いただきます。"
+          },
+          {
+            "key": "D",
+            "text": "ごちそうさまでした。"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Câu chào khi đến bấm chuông/gõ cửa nhà người khác: `ごめんください`."
+      },
+      {
+        "id": "ex-b7-s2-q11",
+        "num": 11,
+        "kind": "multiple_choice",
+        "prompt": "Trước khi bắt đầu ăn cơm, người Nhật nói câu gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "ごちそうさまでした。"
+          },
+          {
+            "key": "B",
+            "text": "しつれいします。"
+          },
+          {
+            "key": "C",
+            "text": "いただきます。"
+          },
+          {
+            "key": "D",
+            "text": "いかがですか。"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Nói trước khi ăn uống: `いただきます`."
+      },
+      {
+        "id": "ex-b7-s2-q12",
+        "num": 12,
+        "kind": "multiple_choice",
+        "prompt": "Q: だれに にほんごを ならいましたか。 — A: さとうせんせいに _________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "おしえました"
+          },
+          {
+            "key": "B",
+            "text": "ならいました"
+          },
+          {
+            "key": "C",
+            "text": "もらいました"
+          },
+          {
+            "key": "D",
+            "text": "かりました"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Câu hỏi dùng `ならいましたか` (học từ ai) nên câu trả lời là `ならいました`."
+      },
+      {
+        "id": "ex-b7-s2-q13",
+        "num": 13,
+        "kind": "multiple_choice",
+        "prompt": "わたしは けしゴム_________ じを けします（tẩy chữ）。",
+        "options": [
+          {
+            "key": "A",
+            "text": "で"
+          },
+          {
+            "key": "B",
+            "text": "に"
+          },
+          {
+            "key": "C",
+            "text": "を"
+          },
+          {
+            "key": "D",
+            "text": "から"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Dùng cục tẩy làm công cụ để tẩy: `けしゴムで`."
+      },
+      {
+        "id": "ex-b7-s2-q14",
+        "num": 14,
+        "kind": "multiple_choice",
+        "prompt": "Q: もう にもつを おくりましたか。 — A: はい、_________。",
+        "options": [
+          {
+            "key": "A",
+            "text": "まだです"
+          },
+          {
+            "key": "B",
+            "text": "もう おくりました"
+          },
+          {
+            "key": "C",
+            "text": "これから おくります"
+          },
+          {
+            "key": "D",
+            "text": "おくりませんでした"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đồng ý đã gửi rồi: `はい、もう おくりました`."
+      },
+      {
+        "id": "ex-b7-s2-q15",
+        "num": 15,
+        "kind": "multiple_choice",
+        "prompt": "A: コーヒーは _________。 — B: ありがとうございます。いただきます。",
+        "options": [
+          {
+            "key": "A",
+            "text": "なんですか"
+          },
+          {
+            "key": "B",
+            "text": "どこですか"
+          },
+          {
+            "key": "C",
+            "text": "いかがですか"
+          },
+          {
+            "key": "D",
+            "text": "いくらですか"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Mời khách dùng đồ ăn/uống lịch sự: `～は いかがですか`."
+      }
+    ]
+  },
+  {
+    "id": "b7-s3",
+    "lessonId": 7,
+    "sectionNum": 3,
+    "title": "CHUYỂN ĐỔI CHIỀU CHO $\\leftrightarrow$ NHẬN (VIẾT LẠI CÂU ĐỒNG NGHĨA)",
+    "instruction": "Dựa vào câu cho sẵn, hãy viết lại câu theo hướng ngược lại (từ góc nhìn của người còn lại).",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b7-s3-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "きむらさんは カリナさんに 花を あげました。",
+        "answer": "カリナさんは きむらさんに 花を もらいました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "わたしは ともだちに ペンを かりました。",
+        "answer": "ともだちは わたしに ペンを 貸しました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "ワット先生は わたしに 英語を 教えました。",
+        "answer": "わたしは ワット先生に 英語を 習いました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "たなかさんは さとうさんに チョコレートを もらいました。",
+        "answer": "さとうさんは たなかさんに チョコレートを あげました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "わたしは 弟（おとうと）に ＣＤを 貸しました。",
+        "answer": "弟は わたしに ＣＤを 借りました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "わたしは リーさんに 中国語を 習いました。",
+        "answer": "リーさんは わたしに 中国語を 教えました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "マリアさんは 彼氏（かれし）に ネクタイを あげました。",
+        "answer": "彼氏は マリアさんに ネクタイを もらいました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "わたしは 姉（あね）に かばんを もらいました。",
+        "answer": "わたしは 姉に かばんを 借りました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s3-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "ミラーさんは 会社に お金を 返します（trả lại）。 *(Đổi ngược từ câu: ミラーさんは 会社から お金を 借りました)*",
+        "answer": "会社は ミラーさんに お金を 貸しました。",
+        "explanation": "Ở câu gốc Miller mượn từ công ty, nên ngược lại công ty cho Miller mượn"
+      },
+      {
+        "id": "ex-b7-s3-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "佐藤さんは 田中さんに ビデオを 貸しました。",
+        "answer": "田中さんは 佐藤さんに ビデオを 借りました。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b7-s4",
+    "lessonId": 7,
+    "sectionNum": 4,
+    "title": "ĐẶT CÂU HỎI CHO PHẦN GẠCH CHÂN",
+    "instruction": "Dùng từ để hỏi thích hợp (`なにで`, `だれに`, `だれから`, `なにを`, `もう`) để đặt câu hỏi cho phần in đậm.",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b7-s4-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "わたしは **はしで** ごはんを たべます。",
+        "answer": "あなたは なにで ごはんを たべますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "わたしは **ははに** 花を あげました。",
+        "answer": "あなたは だれに 花を あげましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "**ぎんこうから** おかねを かりました。",
+        "answer": "どこから（だれから） おかねを かりましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "わたしは **にほんごで** 手紙を かきました。",
+        "answer": "あなたは なにで 手紙を かきましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "**はい、もう** 昼ごはんを 食べました。",
+        "answer": "もう 昼ごはんを 食べましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "わたしは **やまださんに** **シャツを** もらいました。 *(Hỏi nhận cái gì)*",
+        "answer": "あなたは やまださんに なにを もらいましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "**「さようなら」は** 英語で **「Goodbye」** です。",
+        "answer": "「さようなら」は 英語で なんですか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "**ワット先生に** 英語を 習いました。",
+        "answer": "だれに 英語を 習いましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "いいえ、まだ 宿題を しませんでした。（いいえ、まだです。）",
+        "answer": "もう 宿題を しましたか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s4-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "**いいえ、まだ** 切符を 買いません。（いいえ、まだです。）",
+        "answer": "もう 切符を 買いましたか。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b7-s5",
+    "lessonId": 7,
+    "sectionNum": 5,
+    "title": "SẮP XẾP CỤM TỪ THÀNH CÂU HOÀN CHỈNH",
+    "instruction": "Sắp xếp các cụm từ xáo trộn thành câu đúng ngữ pháp tiếng Nhật.",
+    "kind": "word_order",
+    "questions": [
+      {
+        "id": "ex-b7-s5-q1",
+        "num": 1,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ごはんを",
+          "はしで",
+          "わたしは",
+          "食べます"
+        ],
+        "answer": "わたしは はしで ごはんを 食べます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q2",
+        "num": 2,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "もらいました",
+          "父に",
+          "パソコンを",
+          "わたしは"
+        ],
+        "answer": "わたしは 父に パソコンを もらいました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q3",
+        "num": 3,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "なんですか",
+          "「ありがとう」は",
+          "英語で"
+        ],
+        "answer": "「ありがとう」は 英語で なんですか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q4",
+        "num": 4,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "貸しました",
+          "ともだちに",
+          "お金を",
+          "きのう"
+        ],
+        "answer": "きのう ともだちに お金を 貸しました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q5",
+        "num": 5,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "習います",
+          "にほんごを",
+          "せんせいに",
+          "まいにち"
+        ],
+        "answer": "まいにち せんせいに にほんごを 習います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q6",
+        "num": 6,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "まだです",
+          "いいえ、",
+          "昼ごはんを",
+          "もう",
+          "食べましたか"
+        ],
+        "answer": "Q: もう 昼ごはんを 食べましたか。 — A: いいえ、まだです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q7",
+        "num": 7,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "送りました",
+          "ファクスで",
+          "会社へ",
+          "レポートを"
+        ],
+        "answer": "ファクスで 会社へ レポートを 送りました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q8",
+        "num": 8,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "かけます",
+          "国へ",
+          "ときどき",
+          "母に",
+          "電話を"
+        ],
+        "answer": "ときどき 国へ 母に 電話を かけます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q9",
+        "num": 9,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "切ります",
+          "かみを",
+          "はさみで"
+        ],
+        "answer": "はさみで かみを 切ります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s5-q10",
+        "num": 10,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "すてきな",
+          "それは",
+          "ですね",
+          "シャツ"
+        ],
+        "answer": "それは すてきな シャツですね。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b7-s6",
+    "lessonId": 7,
+    "sectionNum": 6,
+    "title": "DỊCH CÂU HAI CHIỀU (VIỆT - NHẬT & NHẬT - VIỆT)",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b7-s6-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "Tôi ăn cơm bằng đũa, còn anh Miller ăn bằng thìa và nĩa.",
+        "answer": "わたしは はしで ごはんを 食べます。ミラーさんは スプーンと フォークで 食べます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "Hôm qua tôi đã mượn sách từ chị Karina.",
+        "answer": "きのう わたしは カリナさんに 本を 借りました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "Bạn đã gửi hành lý chưa? — Chưa, từ bây giờ tôi mới gửi.",
+        "answer": "もう 荷物を 送りましたか。 — いいえ、まだです。これから 送ります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "Tôi học tiếng Nhật từ thầy Tanaka.",
+        "answer": "わたしは 田中先生に 日本語を 習います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "Vào dịp Giáng sinh, tôi đã nhận được một chiếc áo sơ mi đẹp từ mẹ.",
+        "answer": "クリスマスに 母に すてきな シャツを もらいました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "「すみません」は ベトナム語で なんですか。",
+        "answer": "\"Sumimasen\" trong tiếng Việt nghĩa là gì vậy?",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "わたしは ともだちに おかねを 借りました。来週 返します。",
+        "answer": "Tôi đã mượn tiền từ bạn. Tuần sau tôi sẽ trả.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "きのう 母に 電話を かけました。それから 手紙を 書きました。",
+        "answer": "Hôm qua tôi đã gọi điện cho mẹ. Sau đó tôi đã viết thư.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "ごめんください。 — いらっしゃい。どうぞ おあがりください。",
+        "answer": "Xin hỏi có ai ở nhà không ạ? — Rất vui được đón tiếp! Xin mời vào nhà.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b7-s6-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "コーヒーは いかがですか。 — ありがとうございます。いただきます。",
+        "answer": "Anh/chị dùng cà phê nhé? — Vâng, cảm ơn. Xin phép được dùng ạ.",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b7-s7",
+    "lessonId": 7,
+    "sectionNum": 7,
+    "title": "ĐỌC HIỂU ĐOẠN VĂN & HỘI THOẠI TÌNH HUỐNG",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b7-s7-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "### BÀI ĐỌC 1: Quà Giáng sinh của anh Miller\n> きのうは クリスマスでした。  \n> ミラーさんは 友達の カリナさんに 花を あげました。とても きれいな 花でした。  \n> カリナさんは ミラーさんに すてきな ネクタイを あげました。  \n> ミラーさんは とても うれしかったです。  \n> 夜、ミラーさんは アメリカの 家族に 電話を かけました。  \n> 家族と たくさん 話しました。  \n\n**Trả lời các câu hỏi sau:**\n1. ミラーさんは カリナさんに 何を あげましたか。  \n   $\\rightarrow$                                                                                                    \n2. ミラーさんは カリナさんに 何を もらいましたか。  \n   $\\rightarrow$                                                                                                    \n3. 夜、ミラーさんは 誰に 電話を かけましたか。  \n   $\\rightarrow$                                                                                                    \n\n---\n\n### BÀI ĐỌC 2: Thăm nhà thầy Yamada\n> **サントス:** ごめんください。  \n> **山田の おくさん:** あ、サントスさん、いらっしゃい。どうぞ おあがりください。  \n> **サントス:** 失礼します。これ、ブラジルの コーヒーです。どうぞ。  \n> **山田の おくさん:** どうも ありがとうございます。さあ、ケーキは いかがですか。  \n> **サントス:** ありがとうございます。いただきます。…わあ、おいしいですね。  \n> **山田:** サントスさん、もう 日本の 生活に 慣れましたか（đã quen với cuộc sống Nhật chưa?）。  \n> **サントス:** はい、もう 慣れました。会社の人と 毎日 楽しく 働いています。\n\n**Đánh dấu Đúng (O) hoặc Sai (X):**\n1. [          ] サントスさんは 山田さんの うちへ 行きました。\n2. [          ] サントスさんは おみやげに お茶を 持っていきました（mang theo）。\n3. [          ] サントスさんは 山田さんの うちで ケーキを 食べました。\n\n---\n---",
+        "answer": "### BÀI ĐỌC 1:\n1. **きれいな 花を あげました。** *(Tặng hoa đẹp cho chị Karina)*\n2. **すてきな ネクタイを もらいました。** *(Nhận được chiếc cà vạt đẹp từ chị Karina)*\n3. **アメリカの 家族に 電話を かけました。** *(Gọi điện cho gia đình ở Mỹ)*\n\n### BÀI ĐỌC 2:\n1. **O** *(Đúng, anh Santos đã đến thăm nhà anh Yamada)*\n2. **X** *(Sai, anh Santos mang cà phê Brazil `ブラジルの コーヒー` làm quà chứ không phải trà)*\n3. **O** *(Đúng, anh Santos đã ăn bánh ngọt tại nhà anh Yamada)*",
+        "explanation": "",
+        "isMarkdownBlock": true
+      }
+    ]
+  },
+  {
+    "id": "b8-s1",
+    "lessonId": 8,
+    "sectionNum": 1,
+    "title": "ĐIỀN TRỢ TỪ / YẾU TỐ NỐI THÍCH HỢP VÀO CHỖ TRỐNG",
+    "instruction": "Điền trợ từ hoặc yếu tố nối thích hợp (",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b8-s1-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "わっとせんせい (　　　　　　) しんせつ (　　　　　　) せんせいです。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "な"
+        ],
+        "answer": "は / な",
+        "explanation": "しんせつ là tính từ đuôi な nên phải thêm `な` trước danh từ `せんせい`"
+      },
+      {
+        "id": "ex-b8-s1-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "ふじさん (　　　　　　) たかい (　　　　　　) やまです。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "∅"
+        ],
+        "answer": "は / ∅",
+        "explanation": "たかい là tính từ đuôi い nên đứng thẳng trước danh từ `やま`, không thêm `な`"
+      },
+      {
+        "id": "ex-b8-s1-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "にほん (　　　　　　) たべものは おいしいです (　　　　　　)、たかいです。",
+        "blankCount": 2,
+        "answers": [
+          "の",
+          "が"
+        ],
+        "answer": "の / が",
+        "explanation": "にほんの たべもの: đồ ăn của Nhật; `が`: nhưng — nối 2 ý tương phản ngon/đắt"
+      },
+      {
+        "id": "ex-b8-s1-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "きょうと (　　　　　　) ゆうめい (　　　　　　) まちです。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "な"
+        ],
+        "answer": "は / な",
+        "explanation": "BẪY: ゆうめい là tính từ đuôi な $\\rightarrow$ `ゆうめいな まち`"
+      },
+      {
+        "id": "ex-b8-s1-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "さくらは とても (　　　　　　) きれい (　　　　　　) はなです。",
+        "blankCount": 2,
+        "answers": [
+          "∅",
+          "な"
+        ],
+        "answer": "∅ / な",
+        "explanation": "Sau phó từ `とても` không có trợ từ; BẪY: `きれい` là tính từ đuôi な $\\rightarrow$ `きれいな はな`"
+      },
+      {
+        "id": "ex-b8-s1-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "ミラーさんの かさ (　　　　　　) どれですか。— あの あおい (　　　　　　) かさです。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "∅"
+        ],
+        "answer": "は / ∅",
+        "explanation": "あおい là tính từ đuôi い $\\rightarrow$ `あおい かさ`"
+      },
+      {
+        "id": "ex-b8-s1-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "この へやは せまいです (　　　　　　)、きれいです。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "Hẹp nhưng sạch đẹp $\\rightarrow$ 2 ý tương phản dùng `が`"
+      },
+      {
+        "id": "ex-b8-s1-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "きのう レストラン (　　　　　　) おいしい (　　　　　　) りょうり (　　　　　　) たべました。",
+        "blankCount": 3,
+        "answers": [
+          "で",
+          "∅",
+          "を"
+        ],
+        "answer": "で / ∅ / を",
+        "explanation": "Nơi diễn ra hành động ăn: `レストランで`; tính từ い `おいしい` trực tiếp trước `りょうり`; tân ngữ `を`"
+      },
+      {
+        "id": "ex-b8-s1-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "ならは どんな (　　　　　　) まちですか。— しずか (　　　　　　) まちです。",
+        "blankCount": 2,
+        "answers": [
+          "∅",
+          "な"
+        ],
+        "answer": "∅ / な",
+        "explanation": "Sau `どんな` không thêm trợ từ; `しずか` là tính từ đuôi な $\\rightarrow$ `しずかな まち`"
+      },
+      {
+        "id": "ex-b8-s1-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "にほんの せいかつ (　　　　　　) どうですか。— とても (　　　　　　) たのしいです。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "∅"
+        ],
+        "answer": "は / ∅",
+        "explanation": "Chủ đề `は`; sau phó từ `とても` không thêm trợ từ"
+      },
+      {
+        "id": "ex-b8-s1-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "あの ひと (　　　　　　) ハンサム (　　　　　　) ひとですね。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "な"
+        ],
+        "answer": "は / な",
+        "explanation": "ハンサム là tính từ đuôi な $\\rightarrow$ `ハンサムな ひと`"
+      },
+      {
+        "id": "ex-b8-s1-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "しゃんはいは あまり (　　　　　　) さむくないです。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Sau phó từ `あまり` không thêm trợ từ"
+      },
+      {
+        "id": "ex-b8-s1-q13",
+        "num": 13,
+        "kind": "fill_blank",
+        "prompt": "この じしょは いいです (　　　　　　)、ちょっと たかいです。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "Tốt nhưng hơi đắt $\\rightarrow$ tương phản dùng `が`"
+      },
+      {
+        "id": "ex-b8-s1-q14",
+        "num": 14,
+        "kind": "fill_blank",
+        "prompt": "やまださん (　　　　　　) いつも げんき (　　　　　　) ひとです。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "な"
+        ],
+        "answer": "は / な",
+        "explanation": "げんき là tính từ đuôi な $\\rightarrow$ `げんきな ひと`"
+      },
+      {
+        "id": "ex-b8-s1-q15",
+        "num": 15,
+        "kind": "fill_blank",
+        "prompt": "デパート (　　　　　　) あたらしい (　　　　　　) くつ (　　　　　　) かいました。",
+        "blankCount": 3,
+        "answers": [
+          "で",
+          "∅",
+          "を"
+        ],
+        "answer": "で / ∅ / を",
+        "explanation": "Nơi mua: `デパートで`; tính từ い `あたらしい` trực tiếp trước `くつ`; tân ngữ `を`"
+      }
+    ]
+  },
+  {
+    "id": "b8-s2",
+    "lessonId": 8,
+    "sectionNum": 2,
+    "title": "CHIA TÍNH TỪ SANG THỂ PHỦ ĐỊNH HIỆN TẠI",
+    "instruction": "Chuyển các tính từ sau sang thể phủ định lịch sự (`～じゃ ありません` hoặc `～くないです`). Chú ý các bẫy `きれい`, `ゆうめい`, `いい`!",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b8-s2-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "おおきい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "おおきくないです"
+        ],
+        "answer": "おおきくないです",
+        "explanation": "Aい: bỏ い + くないです"
+      },
+      {
+        "id": "ex-b8-s2-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "しずか［な］ $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "しずかじゃ ありません"
+        ],
+        "answer": "しずかじゃ ありません",
+        "explanation": "Aな: bỏ な + じゃ ありません"
+      },
+      {
+        "id": "ex-b8-s2-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "あたらしい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "あたらしくないです"
+        ],
+        "answer": "あたらしくないです",
+        "explanation": "Aい"
+      },
+      {
+        "id": "ex-b8-s2-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "きれい［な］ $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "きれいじゃ ありません"
+        ],
+        "answer": "きれいじゃ ありません",
+        "explanation": "⚠️ BẪY: きれい là Aな, KHÔNG phải きれいくないです"
+      },
+      {
+        "id": "ex-b8-s2-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "いい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "よくないです"
+        ],
+        "answer": "よくないです",
+        "explanation": "⚠️ BẪY: いい đổi về gốc よい $\\rightarrow$ よくないです"
+      },
+      {
+        "id": "ex-b8-s2-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "ゆうめい［な］ $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "ゆうめいじゃ ありません"
+        ],
+        "answer": "ゆうめいじゃ ありません",
+        "explanation": "⚠️ BẪY: ゆうめい là Aな, KHÔNG phải ゆうめいくないです"
+      },
+      {
+        "id": "ex-b8-s2-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "さむい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "さむくないです"
+        ],
+        "answer": "さむくないです",
+        "explanation": "Aい"
+      },
+      {
+        "id": "ex-b8-s2-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "べんり［な］ $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "べんりじゃ ありません"
+        ],
+        "answer": "べんりじゃ ありません",
+        "explanation": "Aな"
+      },
+      {
+        "id": "ex-b8-s2-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "むずかしい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "むずかしくないです"
+        ],
+        "answer": "むずかしくないです",
+        "explanation": "Aい"
+      },
+      {
+        "id": "ex-b8-s2-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "ひま［な］ $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "ひまじゃ ありません"
+        ],
+        "answer": "ひまじゃ ありません",
+        "explanation": "Aな"
+      },
+      {
+        "id": "ex-b8-s2-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "おいしい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "おいしくないです"
+        ],
+        "answer": "おいしくないです",
+        "explanation": "Aい"
+      },
+      {
+        "id": "ex-b8-s2-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "にぎやか［な］ $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "にぎやかじゃ ありません"
+        ],
+        "answer": "にぎやかじゃ ありません",
+        "explanation": "Aな"
+      },
+      {
+        "id": "ex-b8-s2-q13",
+        "num": 13,
+        "kind": "fill_blank",
+        "prompt": "たかい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "たかくないです"
+        ],
+        "answer": "たかくないです",
+        "explanation": "Aい"
+      },
+      {
+        "id": "ex-b8-s2-q14",
+        "num": 14,
+        "kind": "fill_blank",
+        "prompt": "しんせつ［な］ $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "しんせつじゃ ありません"
+        ],
+        "answer": "しんせつじゃ ありません",
+        "explanation": "Aな"
+      },
+      {
+        "id": "ex-b8-s2-q15",
+        "num": 15,
+        "kind": "fill_blank",
+        "prompt": "いそがしい $\\rightarrow$ (　　　　　　　　　　　　)",
+        "blankCount": 1,
+        "answers": [
+          "いそがしくないです"
+        ],
+        "answer": "いそがしくないです",
+        "explanation": "Aい"
+      }
+    ]
+  },
+  {
+    "id": "b8-s3",
+    "lessonId": 8,
+    "sectionNum": 3,
+    "title": "TRẮC NGHIỆM CHỌN ĐÁP ÁN ĐÚNG (A, B, C, D)",
+    "instruction": "Khoanh tròn vào chữ cái trước đáp án chính xác nhất.",
+    "kind": "multiple_choice",
+    "questions": [
+      {
+        "id": "ex-b8-s3-q1",
+        "num": 1,
+        "kind": "multiple_choice",
+        "prompt": "きょうの てんきは あまり (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "いいです"
+          },
+          {
+            "key": "B",
+            "text": "いくないです"
+          },
+          {
+            "key": "C",
+            "text": "よくないです"
+          },
+          {
+            "key": "D",
+            "text": "いいじゃ ありません"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Sau `あまり` phải là phủ định; phủ định của `いい` là `よくないです`."
+      },
+      {
+        "id": "ex-b8-s3-q2",
+        "num": 2,
+        "kind": "multiple_choice",
+        "prompt": "あの へやは あまり (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "きれいくないです"
+          },
+          {
+            "key": "B",
+            "text": "きれいじゃ ありません"
+          },
+          {
+            "key": "C",
+            "text": "きれいです"
+          },
+          {
+            "key": "D",
+            "text": "きれいなです"
+          }
+        ],
+        "answer": "B",
+        "explanation": "`きれい` là tính từ đuôi な $\\rightarrow$ phủ định là `きれいじゃ ありません`."
+      },
+      {
+        "id": "ex-b8-s3-q3",
+        "num": 3,
+        "kind": "multiple_choice",
+        "prompt": "Q: ならは (　　　　　　) まちですか。 — A: ふるい まちです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "どう"
+          },
+          {
+            "key": "B",
+            "text": "どれ"
+          },
+          {
+            "key": "C",
+            "text": "どんな"
+          },
+          {
+            "key": "D",
+            "text": "なん"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Đứng ngay trước danh từ `まち` để hỏi tính chất $\\rightarrow$ dùng `どんな`."
+      },
+      {
+        "id": "ex-b8-s3-q4",
+        "num": 4,
+        "kind": "multiple_choice",
+        "prompt": "Q: にほんごの べんきょうは (　　　　　　)。 — A: むずかしいですが、おもしろいです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "どうですか"
+          },
+          {
+            "key": "B",
+            "text": "どんなですか"
+          },
+          {
+            "key": "C",
+            "text": "どれですか"
+          },
+          {
+            "key": "D",
+            "text": "だれですか"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Hỏi cảm nhận chung về việc học tiếng Nhật $\\rightarrow$ `どうですか`."
+      },
+      {
+        "id": "ex-b8-s3-q5",
+        "num": 5,
+        "kind": "multiple_choice",
+        "prompt": "この レストランは あまり (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "ゆうめいくないです"
+          },
+          {
+            "key": "B",
+            "text": "ゆうめいです"
+          },
+          {
+            "key": "C",
+            "text": "ゆうめいじゃ ありません"
+          },
+          {
+            "key": "D",
+            "text": "ゆうめいなじゃ ありません"
+          }
+        ],
+        "answer": "C",
+        "explanation": "`ゆうめい` là tính từ đuôi な $\\rightarrow$ phủ định là `ゆうめいじゃ ありません`."
+      },
+      {
+        "id": "ex-b8-s3-q6",
+        "num": 6,
+        "kind": "multiple_choice",
+        "prompt": "マリアさんは きれいです。(　　　　　　)、しんせつです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "が"
+          },
+          {
+            "key": "B",
+            "text": "そして"
+          },
+          {
+            "key": "C",
+            "text": "あまり"
+          },
+          {
+            "key": "D",
+            "text": "それから"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Nối 2 đặc điểm tích cực cùng chiều (xinh đẹp + tốt bụng) $\\rightarrow$ dùng `そして`."
+      },
+      {
+        "id": "ex-b8-s3-q7",
+        "num": 7,
+        "kind": "multiple_choice",
+        "prompt": "にほんの たべものは おいしいです(　　　　　　)、たかいです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "そして"
+          },
+          {
+            "key": "B",
+            "text": "から"
+          },
+          {
+            "key": "C",
+            "text": "が"
+          },
+          {
+            "key": "D",
+            "text": "まで"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Nối 2 đặc điểm trái ngược (ngon nhưng đắt) $\\rightarrow$ dùng `が`."
+      },
+      {
+        "id": "ex-b8-s3-q8",
+        "num": 8,
+        "kind": "multiple_choice",
+        "prompt": "Q: あなたの かばんは (　　　　　　) ですか。 — A: あの くろい かばんです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "どこ"
+          },
+          {
+            "key": "B",
+            "text": "どう"
+          },
+          {
+            "key": "C",
+            "text": "どんな"
+          },
+          {
+            "key": "D",
+            "text": "どれ"
+          }
+        ],
+        "answer": "D",
+        "explanation": "Hỏi chọn 1 trong nhiều đồ vật (\"cái nào\") $\\rightarrow$ dùng `どれ`."
+      },
+      {
+        "id": "ex-b8-s3-q9",
+        "num": 9,
+        "kind": "multiple_choice",
+        "prompt": "この コーヒーは (　　　　　　) つめたいです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "あまり"
+          },
+          {
+            "key": "B",
+            "text": "とても"
+          },
+          {
+            "key": "C",
+            "text": "もう"
+          },
+          {
+            "key": "D",
+            "text": "まだ"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Câu khẳng định `つめたいです` $\\rightarrow$ đi với `とても` (rất)."
+      },
+      {
+        "id": "ex-b8-s3-q10",
+        "num": 10,
+        "kind": "multiple_choice",
+        "prompt": "きょうは (　　　　　　) いそがしくないです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "とても"
+          },
+          {
+            "key": "B",
+            "text": "あまり"
+          },
+          {
+            "key": "C",
+            "text": "いつも"
+          },
+          {
+            "key": "D",
+            "text": "どんな"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Câu phủ định `いそがしくないです` $\\rightarrow$ đi với `あまり` (không ... lắm)."
+      },
+      {
+        "id": "ex-b8-s3-q11",
+        "num": 11,
+        "kind": "multiple_choice",
+        "prompt": "びわこは (　　　　　　) みずうみ（hồ）です。",
+        "options": [
+          {
+            "key": "A",
+            "text": "おおきいな"
+          },
+          {
+            "key": "B",
+            "text": "おおきい"
+          },
+          {
+            "key": "C",
+            "text": "おおきく"
+          },
+          {
+            "key": "D",
+            "text": "おおきいの"
+          }
+        ],
+        "answer": "B",
+        "explanation": "`おおきい` là tính từ đuôi い, đặt trực tiếp trước danh từ `みずうみ`."
+      },
+      {
+        "id": "ex-b8-s3-q12",
+        "num": 12,
+        "kind": "multiple_choice",
+        "prompt": "きんかくじは (　　　　　　) おてらです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "ゆうめい"
+          },
+          {
+            "key": "B",
+            "text": "ゆうめいの"
+          },
+          {
+            "key": "C",
+            "text": "ゆうめいな"
+          },
+          {
+            "key": "D",
+            "text": "ゆうめいに"
+          }
+        ],
+        "answer": "C",
+        "explanation": "`ゆうめい` là tính từ đuôi な $\\rightarrow$ phải có `な` trước danh từ `おてら`."
+      },
+      {
+        "id": "ex-b8-s3-q13",
+        "num": 13,
+        "kind": "multiple_choice",
+        "prompt": "A: もう いっぱい いかがですか。 — B: いいえ、(　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "いただきます"
+          },
+          {
+            "key": "B",
+            "text": "けっこうです"
+          },
+          {
+            "key": "C",
+            "text": "いらっしゃい"
+          },
+          {
+            "key": "D",
+            "text": "そうですね"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Từ chối lời mời ăn uống thêm một cách lịch sự: `いいえ、けっこうです`."
+      },
+      {
+        "id": "ex-b8-s3-q14",
+        "num": 14,
+        "kind": "multiple_choice",
+        "prompt": "Khi sắp ra về sau khi đến chơi nhà người Nhật, bạn nói câu gì?",
+        "options": [
+          {
+            "key": "A",
+            "text": "ごめんください。"
+          },
+          {
+            "key": "B",
+            "text": "また いらっしゃってください。"
+          },
+          {
+            "key": "C",
+            "text": "そろそろ しつれいします。"
+          },
+          {
+            "key": "D",
+            "text": "おげんきですか。"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Xin phép ra về lịch sự: `そろそろ しつれいします`."
+      },
+      {
+        "id": "ex-b8-s3-q15",
+        "num": 15,
+        "kind": "multiple_choice",
+        "prompt": "この くるまは ふるいです。でも、(　　　　　　) です。",
+        "options": [
+          {
+            "key": "A",
+            "text": "よく"
+          },
+          {
+            "key": "B",
+            "text": "いい"
+          },
+          {
+            "key": "C",
+            "text": "よいな"
+          },
+          {
+            "key": "D",
+            "text": "いいな"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Khẳng định của tính từ \"tốt\" là `いいです`."
+      }
+    ]
+  },
+  {
+    "id": "b8-s4",
+    "lessonId": 8,
+    "sectionNum": 4,
+    "title": "GHÉP TÍNH TỪ BỔ NGHĨA CHO DANH TỪ & HOÀN THÀNH CÂU",
+    "instruction": "Dùng từ gợi ý trong ngoặc để viết thành câu hoàn chỉnh theo mẫu `N1 は A(な/い) N2 です`.",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b8-s4-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "わっとせんせい / しんせつ / せんせい",
+        "answer": "わっとせんせいは しんせつな せんせい です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "さくら / きれい / はな",
+        "answer": "さくらは きれいな はな です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "「しちにんの さむらい」 / おもしろい / えいが",
+        "answer": "「しちにんの さむらい」は おもしろい えいが です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "とうきょう / にぎやか / まち",
+        "answer": "とうきょうは にぎやかな まち です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "わたし / くるま / あたらしい / くるま",
+        "answer": "わたしの くるまは あたらしい くるま です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "なら / しずか / ところ",
+        "answer": "ならは しずかな ところ です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "この かばん / やすい / かばん",
+        "answer": "この かばんは やすい かばん です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "カリナさん / すてき / ひと",
+        "answer": "カリナさんは すてきな ひと です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "きんかくじ / ゆうめい / おてら",
+        "answer": "きんかくじは ゆうめいな おてら です。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s4-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "あの レストラン / おいしい / レストラン",
+        "answer": "あの レストランは おいしい レストラン です。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b8-s5",
+    "lessonId": 8,
+    "sectionNum": 5,
+    "title": "SẮP XẾP CỤM TỪ THÀNH CÂU HOÀN CHỈNH",
+    "instruction": "Sắp xếp các cụm từ xáo trộn thành câu đúng ngữ pháp tiếng Nhật.",
+    "kind": "word_order",
+    "questions": [
+      {
+        "id": "ex-b8-s5-q1",
+        "num": 1,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "とても",
+          "ふじさんは",
+          "やまです",
+          "たかい"
+        ],
+        "answer": "ふじさんは とても たかい やまです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q2",
+        "num": 2,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "あまり",
+          "きょうの",
+          "よくないです",
+          "てんきは"
+        ],
+        "answer": "きょうの てんきは あまり よくないです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q3",
+        "num": 3,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "たかいです",
+          "おいしいですが、",
+          "にほんの",
+          "たべものは"
+        ],
+        "answer": "にほんの たべものは おいしいですが、たかいです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q4",
+        "num": 4,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "どんな",
+          "まちですか",
+          "きょうとは"
+        ],
+        "answer": "きょうとは どんな まちですか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q5",
+        "num": 5,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "かさは",
+          "ミラーさんの",
+          "どれですか"
+        ],
+        "answer": "ミラーさんの かさは どれですか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q6",
+        "num": 6,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "きれいじゃ",
+          "この",
+          "あまり",
+          "へやは",
+          "ありません"
+        ],
+        "answer": "この へやは あまり きれいじゃ ありません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q7",
+        "num": 7,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "たのしいです",
+          "せいかつは",
+          "とても",
+          "にほんの"
+        ],
+        "answer": "にほんの せいかつは とても たのしいです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q8",
+        "num": 8,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "そして、",
+          "ハンサムです",
+          "ミラーさんは",
+          "しんせつです"
+        ],
+        "answer": "ミラーさんは ハンサムです。そして、しんせつです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q9",
+        "num": 9,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "あおい",
+          "あの",
+          "わたしのです",
+          "かばんは"
+        ],
+        "answer": "あの あおい かばんは わたしのです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s5-q10",
+        "num": 10,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "しつれいします",
+          "もう",
+          "そろそろ",
+          "１０じですね"
+        ],
+        "answer": "もう １０じですね。そろそろ しつれいします。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b8-s6",
+    "lessonId": 8,
+    "sectionNum": 6,
+    "title": "DỊCH CÂU HAI CHIỀU (VIỆT - NHẬT & NHẬT - VIỆT)",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b8-s6-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "Quyển sách này không khó lắm, nhưng cũng không thú vị lắm.",
+        "answer": "この ほんは あまり むずかしくないですが、あまり おもしろくないです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "Cuộc sống ở Nhật thế nào? — Rất bận rộn, nhưng mà vui.",
+        "answer": "にほんの せいかつは どうですか。 — とても いそがしいですが、たのしいです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "Kyoto là một thành phố cổ kính và rất nổi tiếng.",
+        "answer": "きょうとは ふるい まちです。そして、とても ゆうめいです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "Cái ô của chị Maria là cái nào? — Là cái ô màu đỏ kia.",
+        "answer": "マリアさんの かさは どれですか。 — あの あかい かさです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "Thầy Watt là một giáo viên đẹp trai và tốt bụng.",
+        "answer": "わっとせんせいは ハンサムです。そして、しんせつな せんせいです。",
+        "explanation": "hoặc: ハンサムで しんせつな せんせいです。"
+      },
+      {
+        "id": "ex-b8-s6-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "わたしの りょうは ふるいですが、とても べんりです。",
+        "answer": "Ký túc xá của tôi tuy cũ nhưng rất tiện lợi.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "Q: あなたのおしごとは どうですか。 — A: とても いそがしいですが、おもしろいです。",
+        "answer": "Q: Công việc của bạn thế nào? — A: Rất bận rộn nhưng thú vị.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "シャンハイは にぎやかな まちです。そして、たべものが とても おいしいです。",
+        "answer": "Thượng Hải là một thành phố náo nhiệt. Hơn nữa, đồ ăn rất ngon.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "Q: もう いっぱい いかがですか。 — A: いいえ、けっこうです。もう ８じですね。そろそろ しつれいします。",
+        "answer": "Q: Bạn dùng thêm một ly nữa nhé? — A: Không, tôi đủ rồi ạ. Đã 8 giờ rồi nhỉ. Đã đến lúc tôi xin phép về ạ.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b8-s6-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "Q: きのう かった くるまは どれですか。 — A: あの しろい くるまです。",
+        "answer": "Q: Chiếc xe ô tô bạn mua hôm qua là chiếc nào? — A: Là chiếc xe màu trắng kia.",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b8-s7",
+    "lessonId": 8,
+    "sectionNum": 7,
+    "title": "ĐỌC HIỂU ĐOẠN VĂN & HỘI THOẠI TÌNH HUỐNG",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b8-s7-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "### BÀI ĐỌC 1: Cuộc sống tại Nhật của anh Nam\n> わたしは ナムです。きょねんの ４がつに にほんへ きました。  \n> にほんの せいかつは とても たのしいです。  \n> わたしの りょうは えきから ちかい（gần）ですから、とても べんりです。  \n> りょうの へやは あまり おおきくないですが、きれいです。  \n> にほんごの べんきょうは すこし むずかしいですが、とても おもしろいです。  \n> せんせいは とても しんせつな ひとです。  \n\n**Trả lời các câu hỏi sau:**\n1. ナムさんの にほんの せいかつは どうですか。  \n   $\\rightarrow$                                                                                                    \n2. ナムさんの りょうの へやは どんな へやですか。  \n   $\\rightarrow$                                                                                                    \n3. にほんごの べんきょうは どうですか。  \n   $\\rightarrow$                                                                                                    \n\n---\n\n### BÀI ĐỌC 2: Đến thăm nhà anh Yamada\n> **山田の おくさん:** マリアさん、にほんの せいかつに なれましたか。  \n> **マリア:** ええ、まいにち とても たのしいです。  \n> **山田の おくさん:** そうですか。よかったですね。コーヒー、もう いっぱい いかがですか。  \n> **マリア:** いいえ、けっこうです。あ、もう ６じですね。そろそろ しつれいします。  \n> **山田の おくさん:** そうですか。きょうは どうも ありがとう ございました。また いらっしゃってください。  \n> **マリア:** ありがとうございました。しつれいします。\n\n**Đánh dấu Đúng (O) hoặc Sai (X):**\n1. (　　　) マリアさんは もう にほんの せいかつに なれました。\n2. (　　　) マリアさんは コーヒーを もう いっぱい のみました。\n3. (　　　) マリアさんは ６じごろ うちへ かえります。\n\n---\n---",
+        "answer": "### BÀI ĐỌC 1:\n1. **とても たのしいです。** *(Rất vui vẻ)*\n2. **あまり おおきくないですが、きれいな へやです。** *(Không lớn lắm nhưng là căn phòng sạch đẹp)*\n3. **すこし むずかしいですが、とても おもしろいです。** *(Hơi khó một chút nhưng rất thú vị)*\n\n### BÀI ĐỌC 2:\n1. **O** *(Đúng, chị Maria trả lời `ええ、まいにち とても たのしいです`)*\n2. **X** *(Sai, chị Maria từ chối lịch sự `いいえ、けっこうです`)*\n3. **O** *(Đúng, chị Maria nhìn đồng hồ nói `もう ６じですね。そろそろ しつれいします`)*",
+        "explanation": "",
+        "isMarkdownBlock": true
+      }
+    ]
+  },
+  {
+    "id": "b9-s1",
+    "lessonId": 9,
+    "sectionNum": 1,
+    "title": "ĐIỀN TRỢ TỪ THÍCH HỢP VÀO CHỖ TRỐNG",
+    "instruction": "Điền trợ từ thích hợp (",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b9-s1-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "わたしは イタリアりょうり (　　　　　　) すきです。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "Đi với tính từ chỉ sở thích `すきです`"
+      },
+      {
+        "id": "ex-b9-s1-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "サントスさんは まいにち ニュース (　　　　　　) みます。",
+        "blankCount": 1,
+        "answers": [
+          "を"
+        ],
+        "answer": "を",
+        "explanation": "Đi với ngoại động từ `みます` — Bài 6"
+      },
+      {
+        "id": "ex-b9-s1-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "ミラーさんは かんじ (　　　　　　) あまり わかりません。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "Đi với động từ chỉ hiểu biết `わかりません`"
+      },
+      {
+        "id": "ex-b9-s1-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "きむらさんは りょうり (　　　　　　) とても じょうずです。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "Đi với tính từ chỉ năng lực `じょうずです`"
+      },
+      {
+        "id": "ex-b9-s1-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "きょうは こまかい おかね (　　　　　　) ありません。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "Đi với động từ chỉ sở hữu `ありません`"
+      },
+      {
+        "id": "ex-b9-s1-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "あなたは どんな スポーツ (　　　　　　) すきですか。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "Câu hỏi sở thích: `どんな スポーツが すきですか`"
+      },
+      {
+        "id": "ex-b9-s1-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "じかん (　　　　　　) ありません (　　　　　　)、しんぶん (　　　　　　) よみません。",
+        "blankCount": 3,
+        "answers": [
+          "が",
+          "から",
+          "を"
+        ],
+        "answer": "が / から / を",
+        "explanation": "`じかんが ありません` + `から` nguyên nhân + `しんぶんを よみません`"
+      },
+      {
+        "id": "ex-b9-s1-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "わたしは ぜんぜん (　　　　　　) えいご (　　　　　　) わかりません。",
+        "blankCount": 2,
+        "answers": [
+          "∅",
+          "が"
+        ],
+        "answer": "∅ / が",
+        "explanation": "Sau phó từ `ぜんぜん` không có trợ từ; `えいごが わかりません`"
+      },
+      {
+        "id": "ex-b9-s1-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "きのう ようじ (　　　　　　) ありました (　　　　　　)、はやく かえりました。",
+        "blankCount": 2,
+        "answers": [
+          "が",
+          "から"
+        ],
+        "answer": "が / から",
+        "explanation": "`ようじが ありました` + `から` vì có việc bận"
+      },
+      {
+        "id": "ex-b9-s1-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "カリナさんは え (　　　　　　) じょうず (　　　　　　) ひとです。",
+        "blankCount": 2,
+        "answers": [
+          "が",
+          "な"
+        ],
+        "answer": "が / な",
+        "explanation": "`えが じょうず` + `な` trước danh từ `ひと` vì `じょうず` là Aな"
+      },
+      {
+        "id": "ex-b9-s1-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "まいばん へや (　　　　　　) クラシック (　　　　　　) ききます。",
+        "blankCount": 2,
+        "answers": [
+          "で",
+          "を"
+        ],
+        "answer": "で / を",
+        "explanation": "Nơi nghe: `へやで`; tân ngữ của `ききます`: `クラシックを`"
+      },
+      {
+        "id": "ex-b9-s1-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "わたしは すき (　　　　　　) たべもの (　　　　　　) たくさん あります。",
+        "blankCount": 2,
+        "answers": [
+          "な",
+          "が"
+        ],
+        "answer": "な / が",
+        "explanation": "`すき` là Aな → `すきな たべもの`; đi với `あります` dùng `が`"
+      },
+      {
+        "id": "ex-b9-s1-q13",
+        "num": 13,
+        "kind": "fill_blank",
+        "prompt": "やまださんの おくさん (　　　　　　) ピアノ (　　　　　　) じょうずです。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "が"
+        ],
+        "answer": "は / が",
+        "explanation": "Chủ đề `は`; đi với `じょうずです` dùng `が`"
+      },
+      {
+        "id": "ex-b9-s1-q14",
+        "num": 14,
+        "kind": "fill_blank",
+        "prompt": "あした ともだちと やくそく (　　　　　　) あります。",
+        "blankCount": 1,
+        "answers": [
+          "が"
+        ],
+        "answer": "が",
+        "explanation": "`やくそくが あります`: có cuộc hẹn"
+      },
+      {
+        "id": "ex-b9-s1-q15",
+        "num": 15,
+        "kind": "fill_blank",
+        "prompt": "にちようび アルバイト (　　　　　　) します。",
+        "blankCount": 1,
+        "answers": [
+          "を"
+        ],
+        "answer": "を",
+        "explanation": "`アルバイトを します`: làm thêm"
+      }
+    ]
+  },
+  {
+    "id": "b9-s3",
+    "lessonId": 9,
+    "sectionNum": 3,
+    "title": "TRẮC NGHIỆM CHỌN ĐÁP ÁN ĐÚNG (A, B, C, D)",
+    "instruction": "Khoanh tròn vào chữ cái trước đáp án chính xác nhất.",
+    "kind": "multiple_choice",
+    "questions": [
+      {
+        "id": "ex-b9-s3-q1",
+        "num": 1,
+        "kind": "multiple_choice",
+        "prompt": "わたしは やきゅう (　　　　　　) すきです。",
+        "options": [
+          {
+            "key": "A",
+            "text": "を"
+          },
+          {
+            "key": "B",
+            "text": "が"
+          },
+          {
+            "key": "C",
+            "text": "に"
+          },
+          {
+            "key": "D",
+            "text": "で"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đi với `すきです` bắt buộc dùng trợ từ `が`."
+      },
+      {
+        "id": "ex-b9-s3-q2",
+        "num": 2,
+        "kind": "multiple_choice",
+        "prompt": "かんじが ぜんぜん (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "わかります"
+          },
+          {
+            "key": "B",
+            "text": "わかりました"
+          },
+          {
+            "key": "C",
+            "text": "わかりません"
+          },
+          {
+            "key": "D",
+            "text": "わかっています"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Sau `ぜんぜん` bắt buộc dùng thể phủ định `わかりません`."
+      },
+      {
+        "id": "ex-b9-s3-q3",
+        "num": 3,
+        "kind": "multiple_choice",
+        "prompt": "Q: (　　　　　　) きのう かいしゃを やすみましたか。 — A: びょうきでしたから。",
+        "options": [
+          {
+            "key": "A",
+            "text": "どう"
+          },
+          {
+            "key": "B",
+            "text": "どんな"
+          },
+          {
+            "key": "C",
+            "text": "どうして"
+          },
+          {
+            "key": "D",
+            "text": "どれ"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Hỏi lý do (\"Tại sao?\") dùng `どうして`."
+      },
+      {
+        "id": "ex-b9-s3-q4",
+        "num": 4,
+        "kind": "multiple_choice",
+        "prompt": "おかねが (　　　　　　) あります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "よく"
+          },
+          {
+            "key": "B",
+            "text": "だいたい"
+          },
+          {
+            "key": "C",
+            "text": "たくさん"
+          },
+          {
+            "key": "D",
+            "text": "ぜんぜん"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Chỉ số lượng tiền đi với `あります` khẳng định dùng `たくさん` (không dùng `よく`)."
+      },
+      {
+        "id": "ex-b9-s3-q5",
+        "num": 5,
+        "kind": "multiple_choice",
+        "prompt": "にほんごが (　　　　　　) わかります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "たくさん"
+          },
+          {
+            "key": "B",
+            "text": "よく"
+          },
+          {
+            "key": "C",
+            "text": "あまり"
+          },
+          {
+            "key": "D",
+            "text": "ぜんぜん"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Chỉ mức độ hiểu đi với `わかります` khẳng định dùng `よく` (không dùng `たくさん`)."
+      },
+      {
+        "id": "ex-b9-s3-q6",
+        "num": 6,
+        "kind": "multiple_choice",
+        "prompt": "Q: どんな おんがくが すきですか。 — A: (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "ジャズが すきです"
+          },
+          {
+            "key": "B",
+            "text": "やきゅうが すきです"
+          },
+          {
+            "key": "C",
+            "text": "すしが すきです"
+          },
+          {
+            "key": "D",
+            "text": "いいえ、すきじゃ ありません"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Hỏi thể loại âm nhạc (`どんな おんがく`) $\\rightarrow$ trả lời `ジャズが すきです`."
+      },
+      {
+        "id": "ex-b9-s3-q7",
+        "num": 7,
+        "kind": "multiple_choice",
+        "prompt": "Nói về **chồng của mình** với người ngoài, bạn dùng từ nào?",
+        "options": [
+          {
+            "key": "A",
+            "text": "ごしゅじん"
+          },
+          {
+            "key": "B",
+            "text": "おくさん"
+          },
+          {
+            "key": "C",
+            "text": "しゅじん（おっと）"
+          },
+          {
+            "key": "D",
+            "text": "かない"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Chồng của bản thân mình (khiêm nhường): `しゅじん` hoặc `おっと`."
+      },
+      {
+        "id": "ex-b9-s3-q8",
+        "num": 8,
+        "kind": "multiple_choice",
+        "prompt": "Nói về **vợ của anh Yamada**, bạn dùng từ nào?",
+        "options": [
+          {
+            "key": "A",
+            "text": "やまださんの つま"
+          },
+          {
+            "key": "B",
+            "text": "やまださんの かない"
+          },
+          {
+            "key": "C",
+            "text": "やまださんの おくさん"
+          },
+          {
+            "key": "D",
+            "text": "やまださんの ごしゅじん"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Vợ của người khác (kính trọng): `おくさん`."
+      },
+      {
+        "id": "ex-b9-s3-q9",
+        "num": 9,
+        "kind": "multiple_choice",
+        "prompt": "いそがしいです (　　　　　　)、テレビを みません。",
+        "options": [
+          {
+            "key": "A",
+            "text": "が"
+          },
+          {
+            "key": "B",
+            "text": "から"
+          },
+          {
+            "key": "C",
+            "text": "そして"
+          },
+          {
+            "key": "D",
+            "text": "まで"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Nối nguyên nhân (bận) $\\rightarrow$ kết quả (không xem TV) dùng `から`."
+      },
+      {
+        "id": "ex-b9-s3-q10",
+        "num": 10,
+        "kind": "multiple_choice",
+        "prompt": "Q: あなたは うたが じょうずですか。 — A: いいえ、(　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "とても じょうずです"
+          },
+          {
+            "key": "B",
+            "text": "あまり じょうずじゃ ありません"
+          },
+          {
+            "key": "C",
+            "text": "ぜんぜん じょうずです"
+          },
+          {
+            "key": "D",
+            "text": "じょうずくないです"
+          }
+        ],
+        "answer": "B",
+        "explanation": "`じょうず` là Aな $\\rightarrow$ phủ định là `じょうずじゃ ありません`, kết hợp `あまり`."
+      },
+      {
+        "id": "ex-b9-s3-q11",
+        "num": 11,
+        "kind": "multiple_choice",
+        "prompt": "わたしは (　　　　　　) スポーツが あります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "すき"
+          },
+          {
+            "key": "B",
+            "text": "すきの"
+          },
+          {
+            "key": "C",
+            "text": "すきな"
+          },
+          {
+            "key": "D",
+            "text": "すきに"
+          }
+        ],
+        "answer": "C",
+        "explanation": "`すき` là Aな $\\rightarrow$ bổ nghĩa danh từ `スポーツ` phải có `な` (`すきな スポーツ`)."
+      },
+      {
+        "id": "ex-b9-s3-q12",
+        "num": 12,
+        "kind": "multiple_choice",
+        "prompt": "A: こんどの にちようび、コンサートへ いっしょに いかがですか。 — B: にちようびは (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "いいですよ"
+          },
+          {
+            "key": "B",
+            "text": "ちょっと…"
+          },
+          {
+            "key": "C",
+            "text": "わかります"
+          },
+          {
+            "key": "D",
+            "text": "あります"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Cách từ chối khéo lời mời của người Nhật: `どようびは ちょっと…`."
+      },
+      {
+        "id": "ex-b9-s3-q13",
+        "num": 13,
+        "kind": "multiple_choice",
+        "prompt": "A: ざんねんですね。 — B: ええ、(　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "また こんど おねがいします"
+          },
+          {
+            "key": "B",
+            "text": "いただきます"
+          },
+          {
+            "key": "C",
+            "text": "ごめんください"
+          },
+          {
+            "key": "D",
+            "text": "おげんきですか"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Hẹn lần sau khi lỡ cuộc hẹn: `また こんど おねがいします`."
+      },
+      {
+        "id": "ex-b9-s3-q14",
+        "num": 14,
+        "kind": "multiple_choice",
+        "prompt": "わたしは えを (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "かきます"
+          },
+          {
+            "key": "B",
+            "text": "みます"
+          },
+          {
+            "key": "C",
+            "text": "わかります"
+          },
+          {
+            "key": "D",
+            "text": "あります"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Tân ngữ đi với `を` (`えを`) $\\rightarrow$ động từ vẽ tranh `かきます` (`わかります/あります` đi với `が`)."
+      },
+      {
+        "id": "ex-b9-s3-q15",
+        "num": 15,
+        "kind": "multiple_choice",
+        "prompt": "Q: どうして はやく かえりますか。 — A: ともだちと やくそくが (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "あります"
+          },
+          {
+            "key": "B",
+            "text": "ありますから"
+          },
+          {
+            "key": "C",
+            "text": "ありました"
+          },
+          {
+            "key": "D",
+            "text": "ありませんから"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Trả lời câu hỏi `どうして` phải có `～から` ở cuối câu lý do."
+      }
+    ]
+  },
+  {
+    "id": "b9-s4",
+    "lessonId": 9,
+    "sectionNum": 4,
+    "title": "NỐI 2 CÂU NGUYÊN NHÂN - KẾT QUẢ DÙNG「～から」",
+    "instruction": "Ghép câu 1 (Nguyên nhân) và câu 2 (Kết quả) thành 1 câu hoàn chỉnh dùng `～から、`.",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b9-s4-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "きょうは つまの たんじょうびです。 / はやく かえります。",
+        "answer": "きょうは つまの たんじょうびですから、はやく かえります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "おかねが ありません。 / りょこうを しません。",
+        "answer": "おかねが ありませんから、りょこうを しません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "にほんりょうりが すきです。 / よく たべます。",
+        "answer": "にほんりょうりが すきですから、よく たべます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "ようじが あります。 / コンサートへ いきません。",
+        "answer": "ようじが ありますから、コンサートへ いきません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "こまかい おかねが ありません。 / おかねを かります。",
+        "answer": "こまかい おかねが ありませんから、おかねを かります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "まいにち いそがしいです。 / テレビを ぜんぜん みません。",
+        "answer": "まいにち いそがしいですから、テレビを ぜんぜん みません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "この えいがは とても おもしろいです。 / もう いちど みます。",
+        "answer": "この えいがは とても おもしろいですから、もう いちど みます。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "きのうは あめでした。 / どこへも いきませんでした。",
+        "answer": "きのうは あめでしたから、どこへも いきませんでした。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "アルバイトが あります。 / パーティーへ いきません。",
+        "answer": "アルバイトが ありますから、パーティーへ いきません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s4-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "かんじが わかりません。 / じしょを かいます。",
+        "answer": "かんじが わかりませんから、じしょを かいます。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b9-s5",
+    "lessonId": 9,
+    "sectionNum": 5,
+    "title": "SẮP XẾP CỤM TỪ THÀNH CÂU HOÀN CHỈNH",
+    "instruction": "Sắp xếp các cụm từ xáo trộn thành câu đúng ngữ pháp tiếng Nhật.",
+    "kind": "word_order",
+    "questions": [
+      {
+        "id": "ex-b9-s5-q1",
+        "num": 1,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "すきです",
+          "イタリアりょうりが",
+          "わたしは",
+          "とても"
+        ],
+        "answer": "わたしは イタリアりょうりが とても すきです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q2",
+        "num": 2,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "わかりません",
+          "かんじが",
+          "ミラーさんは",
+          "あまり"
+        ],
+        "answer": "ミラーさんは かんじが あまり わかりません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q3",
+        "num": 3,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "どんな",
+          "すきですか",
+          "スポーツが",
+          "あなたは"
+        ],
+        "answer": "あなたは どんな スポーツが すきですか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q4",
+        "num": 4,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "じょうずです",
+          "カリナさんは",
+          "とても",
+          "えが"
+        ],
+        "answer": "カリナさんは えが とても じょうずです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q5",
+        "num": 5,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "かえりました",
+          "ようじが",
+          "はやく",
+          "ありましたから、"
+        ],
+        "answer": "ようじが ありましたから、はやく かえりました。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q6",
+        "num": 6,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ありません",
+          "ぜんぜん",
+          "じかんが",
+          "きょうは"
+        ],
+        "answer": "きょうは じかんが ぜんぜん ありません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q7",
+        "num": 7,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "かいませんか",
+          "どうして",
+          "その",
+          "とけいを"
+        ],
+        "answer": "どうして その とけいを かいませんか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q8",
+        "num": 8,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ありますから、",
+          "にちようびは",
+          "ちょっと…",
+          "やくそくが"
+        ],
+        "answer": "にちようびは やくそくが ありますから、ちょっと…。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q9",
+        "num": 9,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "だいたい",
+          "ひらがなと",
+          "わかります",
+          "かたかなが"
+        ],
+        "answer": "ひらがなと かたかなが だいたい わかります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s5-q10",
+        "num": 10,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "おねがいします",
+          "また",
+          "ざんねんですが、",
+          "こんど"
+        ],
+        "answer": "ざんねんですが、また こんど おねがいします。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b9-s6",
+    "lessonId": 9,
+    "sectionNum": 6,
+    "title": "DỊCH CÂU HAI CHIỀU (VIỆT - NHẬT & NHẬT - VIỆT)",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b9-s6-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "Tôi rất thích âm nhạc, đặc biệt là nhạc Jazz. *(Gợi ý: わたしは おんがくが とても すきです。ジャズが すきです。)*",
+        "answer": "わたしは おんがくが とても すきです。ジャズが すきです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "Anh Miller hiểu rõ chữ Hiragana và Katakana, nhưng không hiểu chữ Hán lắm.",
+        "answer": "ミラーさんは ひらがなと かたかなが よく わかりますが、かんじが あまり わかりません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "Vì hôm nay không có thời gian nên tôi không đi siêu thị.",
+        "answer": "きょうは じかんが ありませんから、スーパーへ いきません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "Tại sao tối qua bạn không học bài? — Vì tôi có việc làm thêm.",
+        "answer": "どうして きのうの ばん べんきょうしませんでしたか。 — アルバイトが ありましたから。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "Vợ của anh Yamada nấu ăn rất giỏi.",
+        "answer": "やまださんの おくさんは りょうりが とても じょうずです。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "わたしは スポーツが すきですが、あまり じょうずじゃ ありません。",
+        "answer": "Tôi thích thể thao, nhưng tôi không giỏi lắm.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "Q: こまかい おかねが ありますか。 — A: いいえ、ぜんぜん ありません。",
+        "answer": "Q: Bạn có tiền lẻ không? — A: Không, tôi hoàn toàn không có.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "きょうは こどもの たんじょうびですから、ケーキを かって はやく かえります。",
+        "answer": "Vì hôm nay là sinh nhật của con tôi nên tôi sẽ mua bánh ngọt và về nhà sớm.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "Q: こんしゅうの どようび、かぶきの チケットが あります。いっしょに いかがですか。 — A: いいですね。いきましょう。",
+        "answer": "Q: Thứ Bảy tuần này tôi có vé kịch Kabuki. Bạn cùng đi nhé? — A: Hay đấy nhỉ. Chúng ta cùng đi nào.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b9-s6-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "Q: どうして きのう パーティーへ きませんでしたか。 — A: ともだちと やくそくが ありましたから。",
+        "answer": "Q: Tại sao hôm qua bạn không đến bữa tiệc? — A: Vì tôi có cuộc hẹn với bạn.",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b9-s7",
+    "lessonId": 9,
+    "sectionNum": 7,
+    "title": "ĐỌC HIỂU ĐOẠN VĂN & HỘI THOẠI TÌNH HUỐNG",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b9-s7-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "### BÀI ĐỌC 1: Sở thích của anh Miller\n> ミラーさんは クラシックが だいすきです。  \n> まいばん へやで クラシックの ＣＤを ききます。  \n> ときどき ともだちと コンサートへ いきます。  \n> ミラーさんは ピアノも すこし じょうずです。  \n> でも、スポーツは あまり すきじゃ ありません。やきゅうも サッカーも しません。  \n> こんしゅうの にちようびは じかんが たくさん ありますから、ともだちと コンサートへ いきます。\n\n**Trả lời các câu hỏi sau:**\n1. ミラーさんは どんな おんがくが すきですか。  \n   $\\rightarrow$                                                                                                    \n2. ミラーさんは スポーツが すきですか。  \n   $\\rightarrow$                                                                                                    \n3. どうして こんしゅうの にちようび、コンサートへ いきますか。  \n   $\\rightarrow$                                                                                                    \n\n---\n\n### BÀI ĐỌC 2: Hội thoại rủ đi xem hòa nhạc\n> **木村:** ミラーさん、こんしゅうの どようび、クラシックの コンサートが あります。いっしょに いかがですか。  \n> **ミラー:** いいですね。…あ、どようびは ちょっと…。  \n> **木村:** だめですか。  \n> **ミラー:** ええ、ともだちと やくそくが ありますから。ざんねんですが…。  \n> **木村:** そうですか。じゃ、また こんど おねがいします。  \n> **ミラー:** はい、また こんど。\n\n**Đánh dấu Đúng (O) hoặc Sai (X):**\n1. (　　　) こんしゅうの どようび、クラシックの コンサートが あります。\n2. (　　　) ミラーさんは どようび、木村さんと コンサートへ いきます。\n3. (　　　) ミラーさんは どようび、ともだちと やくそくが あります。\n\n---\n---",
+        "answer": "### BÀI ĐỌC 1:\n1. **クラシックが だいすきです。** *(Rất thích nhạc cổ điển)*\n2. **いいえ、あまり すきじゃ ありません。** *(Không, không thích lắm)*\n3. **じかんが たくさん ありますから。** *(Vì có nhiều thời gian)*\n\n### BÀI ĐỌC 2:\n1. **O** *(Đúng, thứ Bảy tuần này có buổi hòa nhạc cổ điển)*\n2. **X** *(Sai, anh Miller từ chối vì có hẹn với bạn)*\n3. **O** *(Đúng, anh Miller nói `ともだちと やくそくが ありますから`)*",
+        "explanation": "",
+        "isMarkdownBlock": true
+      }
+    ]
+  },
+  {
+    "id": "b10-s1",
+    "lessonId": 10,
+    "sectionNum": 1,
+    "title": "ĐIỀN TRỢ TỪ THÍCH HỢP VÀO CHỖ TRỐNG",
+    "instruction": "Điền trợ từ thích hợp (",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b10-s1-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "へや (　　　　　　) つくえ (　　　　　　) あります。",
+        "blankCount": 2,
+        "answers": [
+          "に",
+          "が"
+        ],
+        "answer": "に / が",
+        "explanation": "Mẫu tồn tại 1: `Địa điểm に Vật が あります`"
+      },
+      {
+        "id": "ex-b10-s1-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "ミラーさん (　　　　　　) じむしょ (　　　　　　) います。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "に"
+        ],
+        "answer": "は / に",
+        "explanation": "Mẫu tồn tại 2: `Người は Địa điểm に います`"
+      },
+      {
+        "id": "ex-b10-s1-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "テーブル (　　　　　　) うえ (　　　　　　) でんちが あります。",
+        "blankCount": 2,
+        "answers": [
+          "の",
+          "に"
+        ],
+        "answer": "の / に",
+        "explanation": "`テーブルの うえ`: trên bàn + `に` chỉ vị trí tồn tại"
+      },
+      {
+        "id": "ex-b10-s1-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "ほんやは ぎんこう (　　　　　　) スーパー (　　　　　　) あいだに あります。",
+        "blankCount": 2,
+        "answers": [
+          "と",
+          "の"
+        ],
+        "answer": "と / の",
+        "explanation": "Cấu trúc cố định: `N1 と N2 の あいだ`"
+      },
+      {
+        "id": "ex-b10-s1-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "はこの なかに てがみ (　　　　　　) しゃしんなどが あります。",
+        "blankCount": 1,
+        "answers": [
+          "や"
+        ],
+        "answer": "や",
+        "explanation": "Có `など` phía sau $\\rightarrow$ liệt kê tiêu biểu dùng `や`"
+      },
+      {
+        "id": "ex-b10-s1-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "きょうしつに だれ (　　　　　　) いません。",
+        "blankCount": 1,
+        "answers": [
+          "も"
+        ],
+        "answer": "も",
+        "explanation": "Phủ định hoàn toàn người: `だれも いません`"
+      },
+      {
+        "id": "ex-b10-s1-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "れいぞうこの なかに なに (　　　　　　) ありません。",
+        "blankCount": 1,
+        "answers": [
+          "も"
+        ],
+        "answer": "も",
+        "explanation": "Phủ định hoàn toàn vật: `なにも ありません`"
+      },
+      {
+        "id": "ex-b10-s1-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "こうえん (　　　　　　) おとこのこが います。",
+        "blankCount": 1,
+        "answers": [
+          "に"
+        ],
+        "answer": "に",
+        "explanation": "Đi với động từ tồn tại `います` $\\rightarrow$ dùng `に`"
+      },
+      {
+        "id": "ex-b10-s1-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "きのう こうえん (　　　　　　) サッカーを しました。",
+        "blankCount": 1,
+        "answers": [
+          "で"
+        ],
+        "answer": "で",
+        "explanation": "Nơi diễn ra hành động chơi bóng đá `サッカーを しました` $\\rightarrow$ dùng `で`"
+      },
+      {
+        "id": "ex-b10-s1-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "あした こうえん (　　　　　　) いきます。",
+        "blankCount": 1,
+        "answers": [
+          "へ"
+        ],
+        "answer": "へ",
+        "explanation": "Đích đến của động từ di chuyển `いきます` $\\rightarrow$ dùng `へ`"
+      },
+      {
+        "id": "ex-b10-s1-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "えきの ちかく (　　　　　　) いろいろな みせ (　　　　　　) あります。",
+        "blankCount": 2,
+        "answers": [
+          "に",
+          "が"
+        ],
+        "answer": "に / が",
+        "explanation": "`えきの ちかくに` + `みせが あります`"
+      },
+      {
+        "id": "ex-b10-s1-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "スイッチは ドア (　　　　　　) みぎ (　　　　　　) あります。",
+        "blankCount": 2,
+        "answers": [
+          "の",
+          "に"
+        ],
+        "answer": "の / に",
+        "explanation": "`ドアの みぎ`: bên phải cửa + `に`"
+      },
+      {
+        "id": "ex-b10-s1-q13",
+        "num": 13,
+        "kind": "fill_blank",
+        "prompt": "とうきょうディズニーランド (　　　　　　) ちばけん (　　　　　　) あります。",
+        "blankCount": 2,
+        "answers": [
+          "は",
+          "に"
+        ],
+        "answer": "は / に",
+        "explanation": "Mẫu tồn tại 2: `N1 は Địa điểm に あります`"
+      },
+      {
+        "id": "ex-b10-s1-q14",
+        "num": 14,
+        "kind": "fill_blank",
+        "prompt": "にわの きの した (　　　　　　) ねこ (　　　　　　) います。",
+        "blankCount": 2,
+        "answers": [
+          "に",
+          "が"
+        ],
+        "answer": "に / が",
+        "explanation": "`きの したに` + `ねこが います`"
+      },
+      {
+        "id": "ex-b10-s1-q15",
+        "num": 15,
+        "kind": "fill_blank",
+        "prompt": "チリソースは いちばん (　　　　　　) したに あります。",
+        "blankCount": 1,
+        "answers": [
+          "∅"
+        ],
+        "answer": "∅",
+        "explanation": "Sau phó từ `いちばん` đứng trước danh từ vị trí `した` không dùng trợ từ"
+      }
+    ]
+  },
+  {
+    "id": "b10-s2",
+    "lessonId": 10,
+    "sectionNum": 2,
+    "title": "CHỌN「あります」HAY「います」(CHIA ĐÚNG THỂ KHẲNG ĐỊNH / PHỦ ĐỊNH / QUÁ KHỨ)",
+    "instruction": "Điền dạng đúng của `あります` hoặc `います` vào chỗ trống `(　　　　　　)`.",
+    "kind": "fill_blank",
+    "questions": [
+      {
+        "id": "ex-b10-s2-q1",
+        "num": 1,
+        "kind": "fill_blank",
+        "prompt": "にわに おおきい きが (　　　　　　)。 *(khẳng định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "あります"
+        ],
+        "answer": "あります",
+        "explanation": "BẪY: Cây cối `き` là thực vật, không tự di chuyển $\\rightarrow$ dùng `あります`"
+      },
+      {
+        "id": "ex-b10-s2-q2",
+        "num": 2,
+        "kind": "fill_blank",
+        "prompt": "いすの したに しろい ねこが (　　　　　　)。 *(khẳng định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "います"
+        ],
+        "answer": "います",
+        "explanation": "Con mèo `ねこ` là động vật $\\rightarrow$ dùng `います`"
+      },
+      {
+        "id": "ex-b10-s2-q3",
+        "num": 3,
+        "kind": "fill_blank",
+        "prompt": "かいぎしつに だれも (　　　　　　)。 *(phủ định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "いません"
+        ],
+        "answer": "いません",
+        "explanation": "Phủ định người: `だれも いません`"
+      },
+      {
+        "id": "ex-b10-s2-q4",
+        "num": 4,
+        "kind": "fill_blank",
+        "prompt": "かばんの なかに なにも (　　　　　　)。 *(phủ định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "ありません"
+        ],
+        "answer": "ありません",
+        "explanation": "Phủ định đồ vật: `なにも ありません`"
+      },
+      {
+        "id": "ex-b10-s2-q5",
+        "num": 5,
+        "kind": "fill_blank",
+        "prompt": "うちの ちかくに ゆうめいな こうえんが (　　　　　　)。 *(khẳng định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "あります"
+        ],
+        "answer": "あります",
+        "explanation": "Công viên `こうえん` là công trình $\\rightarrow$ `あります`"
+      },
+      {
+        "id": "ex-b10-s2-q6",
+        "num": 6,
+        "kind": "fill_blank",
+        "prompt": "さきほど（vừa nãy）ロビーに やまださんが (　　　　　　)。 *(quá khứ khẳng định)*",
+        "blankCount": 1,
+        "answers": [
+          "いました"
+        ],
+        "answer": "いました",
+        "explanation": "Anh Yamada là người, `さきほど` là vừa nãy $\\rightarrow$ quá khứ `いました`"
+      },
+      {
+        "id": "ex-b10-s2-q7",
+        "num": 7,
+        "kind": "fill_blank",
+        "prompt": "ちゅうしゃじょうに くるまが たくさん (　　　　　　)。 *(khẳng định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "あります"
+        ],
+        "answer": "あります",
+        "explanation": "BẪY: Xe ô tô `くるま` là đồ vật vô tri $\\rightarrow$ `あります`"
+      },
+      {
+        "id": "ex-b10-s2-q8",
+        "num": 8,
+        "kind": "fill_blank",
+        "prompt": "Q: あの へやに だれが (　　　　　　) か。 — A: おんなのこが (　　　　　　)。 *(hiện tại)*",
+        "blankCount": 2,
+        "answers": [
+          "います",
+          "います"
+        ],
+        "answer": "います / います",
+        "explanation": "Hỏi và đáp về người"
+      },
+      {
+        "id": "ex-b10-s2-q9",
+        "num": 9,
+        "kind": "fill_blank",
+        "prompt": "きのう へやに フィルムが (　　　　　　) が、きょうは (　　　　　　)。 *(quá khứ khẳng định / hiện tại phủ định)*",
+        "blankCount": 2,
+        "answers": [
+          "ありました",
+          "ありません"
+        ],
+        "answer": "ありました / ありません",
+        "explanation": "Hôm qua đã có `ありました`, hôm nay không có `ありません`"
+      },
+      {
+        "id": "ex-b10-s2-q10",
+        "num": 10,
+        "kind": "fill_blank",
+        "prompt": "こうえんに おとこのひとと いぬが (　　　　　　)。 *(khẳng định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "います"
+        ],
+        "answer": "います",
+        "explanation": "Cả người đàn ông và con chó đều là sinh vật tự di chuyển $\\rightarrow$ `います`"
+      },
+      {
+        "id": "ex-b10-s2-q11",
+        "num": 11,
+        "kind": "fill_blank",
+        "prompt": "ポストの まえに じてんしゃが (　　　　　　)。 *(khẳng định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "あります"
+        ],
+        "answer": "あります",
+        "explanation": "Xe đạp `じてんしゃ` là đồ vật $\\rightarrow$ `あります`"
+      },
+      {
+        "id": "ex-b10-s2-q12",
+        "num": 12,
+        "kind": "fill_blank",
+        "prompt": "かぞくは いま ベトナムに (　　　　　　)。 *(khẳng định hiện tại)*",
+        "blankCount": 1,
+        "answers": [
+          "います"
+        ],
+        "answer": "います",
+        "explanation": "Gia đình `かぞく` là người $\\rightarrow$ `います`"
+      }
+    ]
+  },
+  {
+    "id": "b10-s3",
+    "lessonId": 10,
+    "sectionNum": 3,
+    "title": "TRẮC NGHIỆM CHỌN ĐÁP ÁN ĐÚNG (A, B, C, D)",
+    "instruction": "Khoanh tròn vào chữ cái trước đáp án chính xác nhất.",
+    "kind": "multiple_choice",
+    "questions": [
+      {
+        "id": "ex-b10-s3-q1",
+        "num": 1,
+        "kind": "multiple_choice",
+        "prompt": "うちの にわに さくらの きが (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "います"
+          },
+          {
+            "key": "B",
+            "text": "あります"
+          },
+          {
+            "key": "C",
+            "text": "いきます"
+          },
+          {
+            "key": "D",
+            "text": "きます"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Cây anh đào (`き`) dùng `あります`, KHÔNG dùng `います`."
+      },
+      {
+        "id": "ex-b10-s3-q2",
+        "num": 2,
+        "kind": "multiple_choice",
+        "prompt": "Q: はこの なかに なにが ありますか。 — A: いいえ、(　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "なにも いません"
+          },
+          {
+            "key": "B",
+            "text": "だれも ありません"
+          },
+          {
+            "key": "C",
+            "text": "なにも ありません"
+          },
+          {
+            "key": "D",
+            "text": "なにが ありません"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Hỏi vật (`なに`) $\\rightarrow$ phủ định hoàn toàn là `なにも ありません`."
+      },
+      {
+        "id": "ex-b10-s3-q3",
+        "num": 3,
+        "kind": "multiple_choice",
+        "prompt": "ゆうびんきょくは ぎんこう (　　　　　　) ほんやの あいだに あります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "や"
+          },
+          {
+            "key": "B",
+            "text": "の"
+          },
+          {
+            "key": "C",
+            "text": "と"
+          },
+          {
+            "key": "D",
+            "text": "に"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Cấu trúc giữa 2 mốc: `N1 と N2 の あいだ`."
+      },
+      {
+        "id": "ex-b10-s3-q4",
+        "num": 4,
+        "kind": "multiple_choice",
+        "prompt": "たなの なかに ほん (　　　　　　) ノートなどが あります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "と"
+          },
+          {
+            "key": "B",
+            "text": "や"
+          },
+          {
+            "key": "C",
+            "text": "の"
+          },
+          {
+            "key": "D",
+            "text": "が"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Có `など` ở cuối $\\rightarrow$ đi với trợ từ liệt kê tiêu biểu `や`."
+      },
+      {
+        "id": "ex-b10-s3-q5",
+        "num": 5,
+        "kind": "multiple_choice",
+        "prompt": "Q: ミラーさんは どこに いますか。 — A: きっさてん (　　　　　　) います。",
+        "options": [
+          {
+            "key": "A",
+            "text": "で"
+          },
+          {
+            "key": "B",
+            "text": "へ"
+          },
+          {
+            "key": "C",
+            "text": "に"
+          },
+          {
+            "key": "D",
+            "text": "を"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Động từ tồn tại `います` đi với trợ từ địa điểm `に`."
+      },
+      {
+        "id": "ex-b10-s3-q6",
+        "num": 6,
+        "kind": "multiple_choice",
+        "prompt": "きのう きっさてん (　　　　　　) コーヒーを のみました。",
+        "options": [
+          {
+            "key": "A",
+            "text": "に"
+          },
+          {
+            "key": "B",
+            "text": "で"
+          },
+          {
+            "key": "C",
+            "text": "へ"
+          },
+          {
+            "key": "D",
+            "text": "が"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Hành động uống cà phê (`のみました`) diễn ra tại địa điểm $\\rightarrow$ dùng `で`."
+      },
+      {
+        "id": "ex-b10-s3-q7",
+        "num": 7,
+        "kind": "multiple_choice",
+        "prompt": "Q: あの へやに だれが いますか。 — A: (　　　　　　)。",
+        "options": [
+          {
+            "key": "A",
+            "text": "なにも いません"
+          },
+          {
+            "key": "B",
+            "text": "だれも ありません"
+          },
+          {
+            "key": "C",
+            "text": "だれも いません"
+          },
+          {
+            "key": "D",
+            "text": "だれが いません"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Hỏi người (`だれ`) $\\rightarrow$ phủ định hoàn toàn là `だれも いません`."
+      },
+      {
+        "id": "ex-b10-s3-q8",
+        "num": 8,
+        "kind": "multiple_choice",
+        "prompt": "わたしの へやに (　　　　　　) ものが あります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "いろいろ"
+          },
+          {
+            "key": "B",
+            "text": "いろいろの"
+          },
+          {
+            "key": "C",
+            "text": "いろいろな"
+          },
+          {
+            "key": "D",
+            "text": "いろいろに"
+          }
+        ],
+        "answer": "C",
+        "explanation": "`いろいろ` là tính từ đuôi な $\\rightarrow$ trước danh từ `もの` phải thêm `な` (`いろいろな もの`)."
+      },
+      {
+        "id": "ex-b10-s3-q9",
+        "num": 9,
+        "kind": "multiple_choice",
+        "prompt": "ほんやは パンやの (　　　　　　) に あります。（sát cạnh nhau）",
+        "options": [
+          {
+            "key": "A",
+            "text": "となり"
+          },
+          {
+            "key": "B",
+            "text": "あいだ"
+          },
+          {
+            "key": "C",
+            "text": "なか"
+          },
+          {
+            "key": "D",
+            "text": "した"
+          }
+        ],
+        "answer": "A",
+        "explanation": "Hai cửa tiệm sát cạnh nhau, cùng loại $\\rightarrow$ `となり`."
+      },
+      {
+        "id": "ex-b10-s3-q10",
+        "num": 10,
+        "kind": "multiple_choice",
+        "prompt": "スパイス・コーナーは いちばん (　　　　　　) に あります。（phía sâu trong cùng）",
+        "options": [
+          {
+            "key": "A",
+            "text": "そと"
+          },
+          {
+            "key": "B",
+            "text": "おく"
+          },
+          {
+            "key": "C",
+            "text": "まえ"
+          },
+          {
+            "key": "D",
+            "text": "となり"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Phía sâu trong cùng: `いちばん おく`."
+      },
+      {
+        "id": "ex-b10-s3-q11",
+        "num": 11,
+        "kind": "multiple_choice",
+        "prompt": "うちの (　　　　　　) に バスていが あります。（ở gần nhà）",
+        "options": [
+          {
+            "key": "A",
+            "text": "となり"
+          },
+          {
+            "key": "B",
+            "text": "なか"
+          },
+          {
+            "key": "C",
+            "text": "ちかく"
+          },
+          {
+            "key": "D",
+            "text": "あいだ"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Ở gần nhà (vùng lân cận): `うちの ちかく`."
+      },
+      {
+        "id": "ex-b10-s3-q12",
+        "num": 12,
+        "kind": "multiple_choice",
+        "prompt": "ミラーさん (　　　　　　) じむしょに います。",
+        "options": [
+          {
+            "key": "A",
+            "text": "が"
+          },
+          {
+            "key": "B",
+            "text": "は"
+          },
+          {
+            "key": "C",
+            "text": "に"
+          },
+          {
+            "key": "D",
+            "text": "で"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Chủ thể `ミラーさん` đứng đầu câu $\\rightarrow$ Mẫu 2: `ミラーさんは じむしょに います`."
+      },
+      {
+        "id": "ex-b10-s3-q13",
+        "num": 13,
+        "kind": "multiple_choice",
+        "prompt": "じむしょに ミラーさん (　　　　　　) います。",
+        "options": [
+          {
+            "key": "A",
+            "text": "は"
+          },
+          {
+            "key": "B",
+            "text": "を"
+          },
+          {
+            "key": "C",
+            "text": "が"
+          },
+          {
+            "key": "D",
+            "text": "に"
+          }
+        ],
+        "answer": "C",
+        "explanation": "Địa điểm `じむしょに` đứng đầu câu $\\rightarrow$ Mẫu 1: `じむしょに ミラーさんが います`."
+      },
+      {
+        "id": "ex-b10-s3-q14",
+        "num": 14,
+        "kind": "multiple_choice",
+        "prompt": "バスの (　　　　　　) は えきの まえに あります。",
+        "options": [
+          {
+            "key": "A",
+            "text": "うりば"
+          },
+          {
+            "key": "B",
+            "text": "のりば"
+          },
+          {
+            "key": "C",
+            "text": "ほんや"
+          },
+          {
+            "key": "D",
+            "text": "げんかん"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Bến xe / nơi lên xe buýt: `バスの のりば`."
+      },
+      {
+        "id": "ex-b10-s3-q15",
+        "num": 15,
+        "kind": "multiple_choice",
+        "prompt": "Q: すみません、チリソースは どこに ありますか。 — A: あそこの たなの うえから (　　　　　　) です。",
+        "options": [
+          {
+            "key": "A",
+            "text": "にかい"
+          },
+          {
+            "key": "B",
+            "text": "にだんめ"
+          },
+          {
+            "key": "C",
+            "text": "にばん"
+          },
+          {
+            "key": "D",
+            "text": "ににち"
+          }
+        ],
+        "answer": "B",
+        "explanation": "Đếm ngăn/tầng kệ hàng: `～だんめ` (`にだんめ`: ngăn thứ 2)."
+      }
+    ]
+  },
+  {
+    "id": "b10-s4",
+    "lessonId": 10,
+    "sectionNum": 4,
+    "title": "CHUYỂN ĐỔI QUA LẠI GIỮA 2 MẪU CÂU TỒN TẠI",
+    "instruction": "Chuyển từ mẫu `N1 に N2 が あります／います` sang `N2 は N1 に あります／います` (và ngược lại).",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b10-s4-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "つくえの うえに でんわが あります。",
+        "answer": "でんわは つくえの うえに あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "にわに いぬが います。",
+        "answer": "いぬは にわに います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "ミラーさんは かいぎしつに います。",
+        "answer": "かいぎしつに ミラーさんが います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "ポストは ほんやの まえに あります。",
+        "answer": "ほんやの まえに ポストが あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "れいぞうこの なかに ぎゅうにゅうが あります。",
+        "answer": "ぎゅうにゅうは れいぞうこの なかに あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "せんせいは きょうしつに います。",
+        "answer": "きょうしつに せんせいが います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "えきの ちかくに おおきい ビルが あります。",
+        "answer": "おおきい ビルは えきの ちかくに あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "わたしのかさは げんかんに あります。",
+        "answer": "げんかんに わたしのかさが あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "きの したに おとこのこが います。",
+        "answer": "おとこのこは きの したに います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s4-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "でんちは いちばん したの たなに あります。",
+        "answer": "いちばん したの たなに でんちが あります。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b10-s5",
+    "lessonId": 10,
+    "sectionNum": 5,
+    "title": "SẮP XẾP CỤM TỪ THÀNH CÂU HOÀN CHỈNH",
+    "instruction": "Sắp xếp các cụm từ xáo trộn thành câu đúng ngữ pháp tiếng Nhật.",
+    "kind": "word_order",
+    "questions": [
+      {
+        "id": "ex-b10-s5-q1",
+        "num": 1,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "あります",
+          "うえに",
+          "テーブルの",
+          "はなが"
+        ],
+        "answer": "テーブルの うえに はなが あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q2",
+        "num": 2,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "います",
+          "いぬが",
+          "いすの",
+          "したに"
+        ],
+        "answer": "いすの したに いぬが います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q3",
+        "num": 3,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "あいだに",
+          "はなやと",
+          "ほんやの",
+          "きっさてんは",
+          "あります"
+        ],
+        "answer": "きっさてんは はなやと ほんやの あいだに あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q4",
+        "num": 4,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "しゃしんなどが",
+          "はこの",
+          "てがみや",
+          "なかに",
+          "あります"
+        ],
+        "answer": "はこの なかに てがみや しゃしんなどが あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q5",
+        "num": 5,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ありません",
+          "れいぞうこの",
+          "なにも",
+          "なかに"
+        ],
+        "answer": "れいぞうこの なかに なにも ありません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q6",
+        "num": 6,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ちかくに",
+          "えきの",
+          "みせが",
+          "いろいろな",
+          "あります"
+        ],
+        "answer": "えきの ちかくに いろいろな みせが あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q7",
+        "num": 7,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "いますか",
+          "やまださんは",
+          "どこに"
+        ],
+        "answer": "やまださんは どこに いますか。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q8",
+        "num": 8,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "みぎに",
+          "スイッチは",
+          "ドアの",
+          "あります"
+        ],
+        "answer": "スイッチは ドアの みぎに あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q9",
+        "num": 9,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "いません",
+          "ロビーに",
+          "だれも"
+        ],
+        "answer": "ロビーに だれも いません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s5-q10",
+        "num": 10,
+        "kind": "word_order",
+        "prompt": "Sắp xếp các cụm từ thành câu hoàn chỉnh",
+        "tokens": [
+          "ちばけんに",
+          "とうきょうディズニーランドは",
+          "あります"
+        ],
+        "answer": "とうきょうディズニーランドは ちばけんに あります。",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b10-s6",
+    "lessonId": 10,
+    "sectionNum": 6,
+    "title": "DỊCH CÂU HAI CHIỀU (VIỆT - NHẬT & NHẬT - VIỆT)",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b10-s6-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "Ở trên bàn có quyển sách, cuốn vở, v.v.",
+        "answer": "つくえ（テーブル）の うえに ほんや ノートなどが あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q2",
+        "num": 2,
+        "kind": "self_check",
+        "prompt": "Hiệu sách nằm ở giữa ngân hàng và bưu điện.",
+        "answer": "ほんやは ぎんこうと ゆうびんきょくの あいだに あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q3",
+        "num": 3,
+        "kind": "self_check",
+        "prompt": "Trong phòng họp có ai không? — Không, không có ai cả.",
+        "answer": "かいぎしつに だれか いますか。（だれが いますか。） — いいえ、だれも いません。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q4",
+        "num": 4,
+        "kind": "self_check",
+        "prompt": "Bãi đỗ xe nằm ở phía sau tòa nhà.",
+        "answer": "ちゅうしゃじょうは ビルの うしろに あります。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q5",
+        "num": 5,
+        "kind": "self_check",
+        "prompt": "Con mèo đang ở dưới cái giường.",
+        "answer": "ねこは ベッドの したに います。",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q6",
+        "num": 6,
+        "kind": "self_check",
+        "prompt": "わたしの うちの ちかくに きれいな こうえんが あります。",
+        "answer": "Gần nhà tôi có một công viên đẹp.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q7",
+        "num": 7,
+        "kind": "self_check",
+        "prompt": "Q: でんちは どこに ありますか。 — A: たなの いちばん うえに あります。",
+        "answer": "Q: Pin ở đâu vậy? — A: Ở trên ngăn trên cùng của kệ.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q8",
+        "num": 8,
+        "kind": "self_check",
+        "prompt": "れいぞうこの なかに たまごや ぎゅうにゅうなどが あります。",
+        "answer": "Trong tủ lạnh có trứng, sữa bò, v.v.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q9",
+        "num": 9,
+        "kind": "self_check",
+        "prompt": "まどの そとに おおきい きが あります。きの したに おんなのこが います。",
+        "answer": "Ngoài cửa sổ có một cái cây lớn. Dưới gốc cây có một bé gái.",
+        "explanation": ""
+      },
+      {
+        "id": "ex-b10-s6-q10",
+        "num": 10,
+        "kind": "self_check",
+        "prompt": "Q: すみません、チリソースは どこに ありますか。 — A: あそこの おくの スパイス・コーナーに あります。",
+        "answer": "Q: Xin lỗi, tương ớt để ở đâu ạ? — A: Ở quầy gia vị phía sâu bên trong đằng kia ạ.",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "b10-s7",
+    "lessonId": 10,
+    "sectionNum": 7,
+    "title": "ĐỌC HIỂU ĐOẠN VĂN & HỘI THOẠI TÌNH HUỐNG",
+    "instruction": "",
+    "kind": "self_check",
+    "questions": [
+      {
+        "id": "ex-b10-s7-q1",
+        "num": 1,
+        "kind": "self_check",
+        "prompt": "### BÀI ĐỌC 1: Căn phòng của anh Nam\n> わたしの へやは りょうの ３かいに あります。  \n> へやは あまり おおきくないですが、きれいです。  \n> まどの ちかくに つくえと いすが あります。  \n> つくえの うえに パソコンや にほんごの ほんなどが あります。  \n> つくえの となりに ベッドが あります。  \n> ドアの ひだりに ちいさい れいぞうこが あります。  \n> れいぞうこの なかに ジュースや みずが ありますが、たべものは なにも ありません。\n\n**Trả lời các câu hỏi sau:**\n1. ナムさんの へやは どこに ありますか。  \n   $\\rightarrow$                                                                                                    \n2. つくえの うえに なにが ありますか。  \n   $\\rightarrow$                                                                                                    \n3. れいぞうこの なかに たべものが ありますか。  \n   $\\rightarrow$                                                                                                    \n\n---\n\n### BÀI ĐỌC 2: Tìm đồ ở siêu thị Châu Á\n> **ミラー:** すみません。アジアストアは どこですか。  \n> **おんなのひと:** アジアストアですか。あそこに しろい ビルが ありますね。あの ビルの となりに あります。  \n> **ミラー:** どうも ありがとうございます。  \n> *(Tại siêu thị Châu Á)*  \n> **ミラー:** すみません、チリソースは どこに ありますか。  \n> **てんいん:** チリソースですね。あそこの おくに スパイス・コーナーが あります。チリソースは いちばん したの たなに あります。  \n> **ミラー:** わかりました。どうも すみません。\n\n**Đánh dấu Đúng (O) hoặc Sai (X):**\n1. (　　　) アジアストアは しろい ビルの なかに あります。\n2. (　　　) スパイス・コーナーは みせの おくに あります。\n3. (　　　) チリソースは いちばん うえの たなに あります。\n\n---\n---",
+        "answer": "### BÀI ĐỌC 1:\n1. **りょうの ３かいに あります。** *(Ở tầng 3 của ký túc xá)*\n2. **パソコンや にほんごの ほんなどが あります。** *(Có máy tính cá nhân, sách tiếng Nhật, v.v.)*\n3. **いいえ、なにも ありません。** *(Không, không có đồ ăn gì cả)*\n\n### BÀI ĐỌC 2:\n1. **X** *(Sai, ở bên cạnh tòa nhà màu trắng `あの ビルの となりに あります`, không phải bên trong)*\n2. **O** *(Đúng, `あそこの おくに スパイス・コーナーが あります`)*\n3. **X** *(Sai, tương ớt nằm ở ngăn dưới cùng `いちばん したの たなに あります`, không phải trên cùng)*",
+        "explanation": "",
+        "isMarkdownBlock": true
+      }
+    ]
+  }
+]
